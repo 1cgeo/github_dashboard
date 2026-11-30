@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2026-11-30T01:54:02.758Z",
+  "lastUpdate": "2026-11-30T23:14:31.016Z",
   "repoLastUpdate": {
-    "1cgeo/ebgeo_web": "2026-11-30T00:47:10.000Z",
+    "1cgeo/ebgeo_web": "2026-11-30T23:00:48.000Z",
     "1cgeo/ebgeo_web@egbeo1.1": "2025-11-11T10:26:46.468Z",
     "1cgeo/servico_nomes_geograficos": "2026-07-26T14:30:30.000Z",
     "1cgeo/ebgeo_web_2": "2025-11-11T10:26:46.468Z",
@@ -54,22 +54,22 @@
     "1cgeo/0Bug_Report": "2024-02-01T10:32:26.000Z",
     "1cgeo/0Bug_Report@qgis4": "2026-05-15T20:55:00.000Z",
     "1cgeo/server-healthcheck": "2026-08-04T12:52:33.000Z",
-    "1cgeo/github_dashboard": "2026-10-23T21:36:38.000Z",
+    "1cgeo/github_dashboard": "2026-11-30T18:20:20.000Z",
     "1cgeo/pit_ia_2025": "2026-01-21T17:48:57.000Z",
     "1cgeo/autolabeller": "2026-11-10T10:06:18.000Z",
-    "1cgeo/chefe_dgeo": "2026-11-29T23:43:40.000Z",
+    "1cgeo/chefe_dgeo": "2026-11-30T23:01:48.000Z",
     "dsgoficial/curso_dsgtools": "2026-06-12T16:24:12.000Z",
     "1cgeo/ebgeo_backend": "2026-07-18T17:11:51.000Z",
     "1cgeo/ebgeo_web@integracao_backend": "2026-09-30T21:37:52.000Z",
     "1cgeo/fotos_aereas": "2026-10-07T22:30:16.000Z",
-    "1cgeo/ia_vegetacao": "2026-11-27T12:57:19.000Z",
+    "1cgeo/ia_vegetacao": "2026-11-30T23:02:27.000Z",
     "1cgeo/l2tools": "2026-09-09T09:31:17.000Z",
     "1cgeo/dsg_topology": "2026-10-04T09:47:16.000Z",
     "1cgeo/dsg_versioning": "2026-10-12T21:03:12.000Z",
     "1cgeo/dsg-edit": "2026-10-15T19:47:46.000Z",
-    "1cgeo/ebgeo_produtor": "2026-11-27T21:00:27.000Z",
+    "1cgeo/ebgeo_produtor": "2026-11-30T19:53:33.000Z",
     "1cgeo/sap_master": "2026-11-09T12:17:34.000Z",
-    "1cgeo/ebgeo_campo": "2026-11-30T01:41:32.000Z"
+    "1cgeo/ebgeo_campo": "2026-11-30T17:44:27.000Z"
   },
   "repoPrivate": {
     "1cgeo/ebgeo_web": true,
@@ -126,7 +126,7 @@
     "1cgeo/ebgeo_campo": true
   },
   "stats": {
-    "totalCommits": 11357,
+    "totalCommits": 11461,
     "commitsPerYear": {
       "2024": 1513,
       "2025": 1802
@@ -136,7 +136,7 @@
       "2025": 35
     },
     "commitsByRepo": {
-      "1cgeo/ebgeo_web": 3764,
+      "1cgeo/ebgeo_web": 3835,
       "1cgeo/servico_nomes_geograficos": 29,
       "1cgeo/doc_ortoimagem": 46,
       "1cgeo/doc_topografica": 120,
@@ -172,25 +172,934 @@
       "1cgeo/ebgeo_360": 69,
       "1cgeo/ebgeo_backend": 40,
       "1cgeo/ferramentas_ebgeo": 33,
-      "1cgeo/ebgeo_produtor": 94,
-      "1cgeo/ebgeo_campo": 204,
+      "1cgeo/ebgeo_produtor": 95,
+      "1cgeo/ebgeo_campo": 207,
       "1cgeo/sap_master": 44,
       "1cgeo/0Bug_Report": 3,
       "1cgeo/server-healthcheck": 4,
-      "1cgeo/github_dashboard": 63,
+      "1cgeo/github_dashboard": 64,
       "1cgeo/dsg_topology": 186,
       "1cgeo/dsg_versioning": 151,
       "1cgeo/dsg-edit": 79,
       "1cgeo/pit_ia_2025": 8,
       "1cgeo/autolabeller": 154,
-      "1cgeo/chefe_dgeo": 1555,
+      "1cgeo/chefe_dgeo": 1580,
       "1cgeo/fotos_aereas": 32,
       "1cgeo/l2tools": 102,
-      "1cgeo/ia_vegetacao": 53,
+      "1cgeo/ia_vegetacao": 56,
       "dsgoficial/curso_dsgtools": 59
     }
   },
   "commits": [
+    {
+      "repo": "1cgeo/ia_vegetacao",
+      "date": "2026-11-30T23:02:27.000Z",
+      "author": "Maj Borba",
+      "message": "OEM: 20 seeds, H1e learning curve, RGB-only classical; BigEarthNet pilot pipeline\n\n- pipeline/oem/autonomo_seeds20.sh: configs 1-6 x seeds 6-20; up to 2 of our jobs per GPU only when no other process is on it and the CPU has headroom\n- pipeline/oem/lcurva_oem.py + 05_treino/08_classico --lcurva: nested, presence-stratified image subsets per seed (D_Hier H1e protocol, reuses lcurve.py)\n- pipeline/oem/autonomo_lcurva.sh, autonomo_classico_rgb.sh; 08_classico --conjunto rgb\n- autonomo_regiao.sh: no longer waits for the learning curve; skips the job already running\n- pipeline/ben/: sample (AT/PT/LT, official split), CLC L3 -> 19 classes (official table, checked 10002/10002), caches at 10 m (windowed AEF reads + grouped HTTP cache), DINOv3, training (RGB, injection at 1/8 and 1/2), runner in parallel with OEM\n- src/veg/dataset_ben.py: BENPatchDataset\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01QDugnVjq6GNxT7pM89aY9a",
+      "sha": "c26a7b5",
+      "htmlUrl": "https://github.com/1cgeo/ia_vegetacao/commit/c26a7b547467628c0d02f7f4d69013b058d2e7f3",
+      "repoUrl": "https://github.com/1cgeo/ia_vegetacao"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T23:01:48.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (cont. 22, EBGeo, marketing): apresentação com 55 slides, sem as seções \"Em equipe\" e \"Na operação\", com a carta terminando no PDF; estado do projeto e decisão do chefe\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLmvPorfwHvAAu5KeV",
+      "sha": "6305e79",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/6305e791d3c551e01640258f8bbe1e3d4f0d1d8a",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T23:00:48.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação de 10 minutos: 55 slides, sem as seções \"Em equipe\" e \"Na operação\"\n\nQuarta rodada do chefe, sobre a versão publicada de 57 slides:\n- \"Em equipe\" deixa de ser seção: as três cenas ficam dentro do Planejar;\n- \"Na operação\" sai: o vídeo de SARP e as câmeras vão para o fim do\n  Reconhecer;\n- o Analisar abre no mesmo padrão dos outros tópicos (a lista dos oito\n  empregos saiu; a frase ficou na abertura);\n- a carta termina mostrando o PDF exportado: a tomada apr-3-carta exporta a\n  folha fora da gravação, e o pecas_da_pagina.py faz o apr-3-carta-folha.mp4.\n\nPublicada em dsgoficial/ebgeo-apresentacao (9a0ea05). O DECISOES.md registra\ntambém que dois servidores do Vite no mesmo frontend/ brigam pelo cache de\ndependências: a bancada parou de abrir a página depois do servidor híbrido.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLmvPorfwHvAAu5KeV",
+      "sha": "fd09fcd",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/fd09fcd0bbba66e375c68bca3b8f5819033157bc",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T22:23:23.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (cont. 21, EBGeo, marketing): apresentação de 10 minutos refeita no desenho da anterior e republicada (57 slides); estado do projeto, decisão do chefe, três linhas no livro-razão (a peça aprovada refeita do zero, a pasta regerada durante a revisão, a falha \"intermitente\" que tinha causa na tela) e, no learnings da gravar-video-ebgeo, a cena com conta em EBGeo local, as duas réguas de vídeo liso e os agentes que escrevem a tomada para a fila gravar\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLmvPorfwHvAAu5KeV",
+      "sha": "a1f60d4",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/a1f60d474dcaf302163ac52c85f53fdc4ee18402",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T22:20:10.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação de 10 minutos refeita no desenho da versão anterior, com as tomadas regravadas\n\nO chefe viu a versão de 51 passos publicada e reprovou: \"você mexeu coisa\ndemais e muita coisa piorou\". A página voltou ao desenho da versão de 15\ncenas e ganhou o que ele pediu por cima. Publicada em\ndsgoficial/ebgeo-apresentacao (42fe190), com 57 slides.\n\nPágina (montar_pagina.py, roteiro.py):\n- cada capacidade numa janela, com o título da parte e, ao lado, o \"1 de 4\",\n  o nome e a explicação; só a abertura em tela cheia, com a cota subindo;\n- passos com clique (a pilha, os dois pontos do problema, o acervo, a\n  comparação) e a cena de três passos do bloco EBGeo, em que a marca encolhe\n  para o canto;\n- a janela que encolhe para a miniatura do mesmo vídeo; a grade das oito\n  análises; o acervo com os três números; um slide de abertura por tópico;\n- a barra de baixo permanente e discreta, com o número do slide e o\n  andamento do vídeo;\n- a comparação de custo no fim; \"emprego\" no lugar de \"especialidade\"; os\n  textos que ele vetou fora do slide e da fala.\n\nTomadas regravadas (marketing/bancada):\n- a carta com o ponteiro escondido andando, para a barra de coordenadas; o\n  modelo 3D sem cursor; a fotografia 360° do vídeo de 1 minuto;\n- a manobra no tempo com as companhias andando (trajetória por feição);\n- o briefing de cinco slides, com figura e ortoimagem;\n- a carta com título, grade alfanumérica e legenda com fundo;\n- a QBRN com a camada de vento ligada, só as partículas;\n- as três cenas de equipe, com os mapas por escalão e a janela de\n  permissões ampliada.\n\nA falha do calco de 15 peças tinha causa: a extração do arroio é recusada\nna vista afastada (\"Aproxime o mapa e tente de novo\"). Quando a tomada não é\ngravada, o apres-planejar extrai de perto.\n\nCenas com conta logada sem senha de produção: video/servidor/\nvite.hibrido.config.mjs serve o frontend com os dados da produção (só\nleitura, sem credencial) e as contas num backend local;\nmarketing/bancada/equipe-local.mjs cria o banco e as contas de teste.\n\nVídeo liso: medir_travamento.py (quadros repetidos em movimento),\nmedir_reproducao.mjs (partida e quadros caídos por HTTP), o vídeo seguinte\ncarregado antes de ser pedido e teto de 6 Mbit/s no site.\n\nO manual de quem continua é marketing/apresentacao/DECISOES.md.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLmvPorfwHvAAu5KeV",
+      "sha": "ac6ac67",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/ac6ac67fd6d74b8f07f33eb0f8ad78242054bd25",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T20:21:55.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (cont. 20, EBGeo Produtor 0.4.7): a 0.4.6 saiu sem as credenciais da DJI e a 0.4.7 traz a trava no afterPack, servida no 1º CGEO e na DSG; nenhum repositório da DGEO usa GitHub Actions (norma do chefe no núcleo); Decisions (cont. 20) e livro-razão\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "132d272",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/132d2723e420a065f24640d7c692776151046432",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_produtor",
+      "date": "2026-11-30T19:53:33.000Z",
+      "author": "Maj Diniz",
+      "message": "0.4.7: a 0.4.6 com as credenciais da DJI no instalador, e a trava que reprova o build sem elas\n\nO instalador da 0.4.6 saiu sem resources/dji: o `npx electron-builder` direto (a receita do\nantivírus que intercepta o TLS) pula o dji/gravar.mjs, e o extraResources não reclama do\narquivo que falta. O código do app é o da 0.4.6.\n\n- dji/conferir.mjs no afterPack do electron-builder: confere resources/dji/credenciais.json já\n  copiado, com appId, appKey e licenca, e reprova o build por qualquer caminho, sem pôr valor na\n  saída. Controle negativo: reprova a saída real do instalador 0.4.6.\n- As três chaves no .env da raiz, sem outro .env; o .gitignore recusa .env* (menos o\n  .env.example), e o .env.example lista as chaves da DJI.\n- docs/desenvolvimento.md: a trava e o `npm run instalador` como receita do antivírus.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "4611905",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_produtor/commit/461190555169d4321cbd3e96de29c8decddc80f9",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_produtor"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T18:49:11.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (cont. 19, RPCMTec de novembro): 2.3, 5.1, 5.2 e 8.4 gravadas na edição 11 e a 4.6 com as NE 348 a 350 aguardando entrega; Decisions (cont. 19); relatorios-mensais com setembro e outubro assinados e novembro aberto; learnings da lancar-rpcmtec (NODE_USE_ENV_PROXY, authorMapping, 5.2 em GiB, 4.6 pelo ND 449052) com split para o detalhado; montar_material.mjs com --remoto\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "8da7fb2",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/8da7fb2d6a596afd17ffcfeedcaa3728eff6144a",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T18:36:36.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (EBGeo, marketing): apresentação de 10 minutos publicada no GitHub Pages; estado do projeto, decisão (cont. 18), método da apresentação por passos no learnings da gravar-video-ebgeo e seis correções no livro-razão\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLmvPorfwHvAAu5KeV",
+      "sha": "2286552",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/2286552b07a7b94399331d51b0186ac0fc6602d4",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T18:34:15.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação de 10 minutos: o manual diz como a QBRN foi gravada (ponte do vento, Rio Grande) e o que o revisor apontou e ficou\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLmvPorfwHvAAu5KeV",
+      "sha": "60d6e21",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/60d6e210f67d049af54422fb118f3d8464ed2793",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T18:33:50.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação de 10 minutos: roteiro falado, 44 tomadas num padrão único de janela e a página nova\n\nO roteiro.py é a fonte: dele saem o ROTEIRO.md, a página (montar_pagina.py), a conta do tempo e a versão\npublicada (site_10min.py). Um roteiro de captura por bloco em marketing/bancada/apres-*.mjs, todos na janela\nde 1536 x 864 (padrao.mjs recusa gravar fora dela), com o calco de um exemplo só, na UHE Dona Francisca.\nclipes_novos.py fecha os clipes pelas marcas de cada tomada, ajuste.py mede cada vídeo contra a fala do\npasso e conferir_pagina.mjs fotografa e confere cada passo. As cenas de equipe rodam pelo executor do curso\n(apresentacao-equipe.mjs), com as contas fictícias. O DECISOES.md é o manual para quem pegar sem contexto.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLmvPorfwHvAAu5KeV",
+      "sha": "072aae1",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/072aae1262ec74d60c723aa10465fcb3db515349",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/github_dashboard",
+      "date": "2026-11-30T18:20:20.000Z",
+      "author": "Maj Diniz",
+      "message": "authorMapping: ventura vira 1º Ten Ventura (autor do doc_dgeo em novembro de 2026)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "8c9312d",
+      "htmlUrl": "https://github.com/1cgeo/github_dashboard/commit/8c9312d238024b0fd83bbfd45b724c54093fbb79",
+      "repoUrl": "https://github.com/1cgeo/github_dashboard"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T17:56:02.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (EBGeo Terreno, leitor de relevo, quem vê e desenfiado): estado do projeto com a obra do dia nos dois repositórios (leitor que atravessa a costura no Web e no app, leitor de zoom fixo, quem vê em workers com a mesma grade, desenfiado endurecido, as seis cópias atrasadas); decisão do chefe de 2026-11-30 (cont. 15) e a de 2026-11-29 (cont. 4) corrigida, porque a rota que foge da vista já existia como itinerário desenfiado; no learnings da planejar-mudanca-sistema, procurar a capacidade no código vivo antes de chamá-la de nova, a igualdade bit a bit provada nas pontas, a bancada que mede o piso e o caminho de reserva calado, com a décima sexta leva para a camada de detalhe; livro-razão do erro\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "550b150",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/550b1508dacc1a28b0eeec6e2ff541637e62f2cb",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T17:49:38.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-importacao-exportacao 2026-11-30 (cont. 14): três decisões do chefe pela ferramenta de pergunta, acolhida a recomendação: GeoPackage sem conferência com visada, rota, visibilidade antiga e alcance pela geometria da tabela e contagem na frase; feição sem classe no estilo padrão do QGIS; @napi-rs/canvas travado em 1.1.0 no lockfile do GeoPDF\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RmSQcSV2jnEfkVgQG",
+      "sha": "7aaa9fd",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/7aaa9fdaaf26553b73a585e4726b061eed9debb8",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_campo",
+      "date": "2026-11-30T17:44:27.000Z",
+      "author": "Maj Diniz",
+      "message": "EBGeo Terreno: as seis cópias que estavam atrás do EBGeo Web, o dem-tile do leitor de zoom fixo e as vias do Deslocamento, conferidas no 9bf5275aa\n\nO que muda (autorização do chefe de 2026-11-30, \"Atualizar as seis\"):\n- as seis cópias trazidas da ponta da main do Web (9bf5275aa; nenhuma delas mudou entre o 69b815f52 e ele): radar-coverage-sweep (293d1fbbe, 6013bd15b), deslocamento-motor (98ca3d77e a 8b46f4ee8), deslocamento-parametros (4ee8e9e88, cbf6988ae), deslocamento-cobertura (81278aad9, 66815f950, 8b46f4ee8), radio.model (d28e5e1bc) e radio-coverage-sweep (7a20747f6);\n- o deslocamento-vias.model.js entra como cópia nova, presa no copias-do-web.test.mjs: o motor importa dele o BIT_DA_CLASSE;\n- o dem-tile.model.js no 9bf5275aa: a conta da costura sai do leitorDosTiles para a lerBilinearAtravesDaCostura exportada, com a mesma resposta;\n- o rádio (terreno/radio.ts) na API nova do Web: a varredura no pixel do relevo, e não na célula da grade, a célula pela bilinear das amostras (buracosDaEstacao e combinarEstacoes no lugar do classificarCobertura, que saiu), e o chão da antena no zoom mais fino do pacote (cotaAntena, lido pela altitudeNoPonto na tela, telas/rota.ts), como o lerCotasNoRelevoFino do Web;\n- a rota (terreno/rota.ts) não muda de código: a malha sai sem a grade de vias, e o motor sem ela faz a mesma busca. O comentário diz por quê.\n\nA prova (log da obra no scratchpad): tsc limpo; teste-app numa rodada com o EBGEO_WEB numa worktree no 9bf5275aa, 323 testes e 323 passando, as cópias todas iguais à ponta do Web; o build do Vite; o e2e com 65 passos ok, a rota e o rádio entre eles (a primeira rodada parou antes do terreno, no passo dos pacotes, com a sonda do app pelo retransmissor, SO_PELA_VPN; a segunda, com o simulado de novo, passou inteira). Controle negativo: um byte mudado em cada uma das oito cópias faz o teste de cópia reprovar. A bancada no Node, antes e depois intercalados, mediana de 3 processos: a rota dá a mesma linha, a distância e o tempo nos cinco casos (pacote de teste e pacote de 13 km, a pé, motorizado e lagartas, com e sem caminho), no mesmo tempo (71 a 73 ms na mais longa); o rádio de 1 e de 3 km dá o mesmo resultado; o de 5 km muda em 0,1 a 0,3% das células do disco, toda a diferença da leitura bilinear da célula (a varredura nova lida na amostra mais perto refaz a grade de antes célula a célula), no mesmo tempo; o de 20 km muda em 0,1% e passa de 1,5 s a 2,5 s, porque a varredura vai ao pixel de 33 m (perfil a 25 m, 400 amostras) em vez da célula engrossada de 52 m. O quem vê dá a mesma grade de antes, em série e em 4 partes, no pacote de teste e nos tiles sintéticos de z12 e z14 (1 a 5 km), e a régua reprova o leitor sem a costura. O APK não se publica.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "2ebe84a",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_campo/commit/2ebe84a06d38b61ce2a3ff3af38c5a9b284c5614",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_campo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T17:31:52.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(terreno): o leitor de zoom fixo lê a bilinear através da costura dos tiles, com a conta do leitorDosTiles\n\nO cota de criarLeitorDemFixo (Linha de Visada, perfil de linha, Enlace, maior cota da rota do Sobrevoo,\nperfil do mapa do QAN, feições do mapa no 360, cota do cursor, panorama da Visibilidade quando a caixa não\ncarrega, grudar no alto ou no baixo) lia cada ponto por lerBilinear no tile que o contém, preso no pixel da\nborda na faixa de meio pixel junto dela: o mesmo defeito que 84381c0d3 consertou no leitorDosTiles. Agora,\nnessa faixa, os pixels do outro lado vêm do tile vizinho, pela grade global do zoom. Sem o vizinho (o\npreparar pede só os tiles onde caem os pontos), com 404, com outra largura, ou com algum dos quatro pixels\nNaN, a leitura volta à de antes, presa: nunca vira NaN onde havia número.\n\nA conta saiu do fecho do leitorDosTiles para lerBilinearAtravesDaCostura, exportada de dem-tile.model.js e\nchamada pelos dois leitores, sem duplicar; o leitorDosTiles segue com a mesma leitura (o\nleitor-dos-tiles-costura.test.js passa sem mudança).\n\nTeste novo tests/unit/leitor-zoom-fixo-costura.test.js: tiles servidos pelo dublê do carregador em\nTerrain-RGB, plano de 10 % nos tiles de 64 px (z14) e 256 px (z12), nos dois eixos e na diagonal, sondas a\naté 0,5 px da costura, teto de 0,0501 m; o miolo igual ao lerBilinear bit a bit; o vizinho não pedido, com\n404, transparente, com outra largura, e só o do sul faltando. Controle negativo com o dem-zoom-fixo.js de\norigin/main: 7 de 12 casos reprovam (1,60 a 3,09 m). Wiki relevo-das-analises com o leitor de zoom fixo.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "9bf5275",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/9bf5275aa03075262f11f7f3e7fe1afc8d5c2241",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T17:16:21.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (EBGeo, conserto das ferramentas de Análise na main e no ar): estado final do projeto, decisões do chefe e as quatro entradas de decisão (regras do conserto, envio à main, fonte de tiles de vias, deploy), ferramenta e receita do arquivo de vias na atualizar-dockers, lições da revisão independente e do piloto regional na cacar-bugs-com-agentes, a guarda dentro do script de commit da retrospectiva, cinco linhas no livro-razão, wiki do EBGeo e do Overture\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "a4515b1",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/a4515b1c283d7f0420b31c0b846930f5719b637a",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_campo",
+      "date": "2026-11-30T17:15:28.000Z",
+      "author": "Maj Diniz",
+      "message": "teste-app: o passo do quem vê no e2e prova que a conta rodou nos workers\n\nO passo só conferia a mancha no mapa, e a tela cai na linha dela, com um\naviso no console, se um worker não abre: o e2e passava do mesmo jeito.\nAgora ele ouve o aviso \"worker do quem vê\", como o passo do rádio, e\nreprova. Controle negativo: com o endereço do worker trocado por um que\nnão existe, o passo reprova (\"o worker do quem vê não carregou\"); com\no código da main, o e2e passa inteiro (65 de 65).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "33c305a",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_campo/commit/33c305a1606e04cecc7005dcf3077af2744932e9",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_campo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T17:07:35.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-importacao-exportacao 2026-11-30: passagem da obra para outra sessão, com o estado de cada frente (commits locais WIP), o veredito parcial da re-revisão da importação do GeoPackage e o ponteiro para o roteiro de retomada\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKpLTiZFmcsT5jV1pN",
+      "sha": "ba98f39",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/ba98f39c665921e681134a35f2443d70ca06fe51",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_campo",
+      "date": "2026-11-30T17:06:18.000Z",
+      "author": "Maj Diniz",
+      "message": "EBGeo Terreno, obra de 2026-11-30: o leitor na costura dos tiles, a altitude do toque pela cópia do Web e o quem vê em workers, com o mesmo resultado\n\nO que muda (decisões do chefe de 2026-11-30; PLANO-EBGEO-TERRENO.md):\n- as cópias do EBGeo Web no 84381c0d3: o dem-tile.model.js com o leitorDosTiles que lê a bilinear através da costura dos tiles e o posicaoNoTile sem %, e o visibility-sweep.model.js com o 8602fd7f2, o 9b61418e0 e o 7eb4cba02 (o olho no relevo fino, cada célula decide no seu centro, a célula além da última leitura); o cota-no-relevo-fino.model.js entra como cópia nova, presa no copias-do-web.test.mjs;\n- a altitude do toque (leitura.ts, altitudeNoPonto) pela cotaBilinearEntreTiles do Web, com os tiles vizinhos da leitura, e não mais pelo lerBilinear preso na borda do tile;\n- o anel da área mais barato, com a mesma resposta ponto a ponto: o testeDoAnel (fonte.ts), montado uma vez em Float64Array com a recusa pela latitude, e a caixa da análise provada dentro do anel com folga (caixaDentroDoAnel), que dispensa o teste dentro dela (cotaDosTiles; tilesDoRelevo leva a caixa);\n- o quem vê fora da linha da tela: a tela reparte o círculo em setores do próprio modelo do Web, um por worker (terreno/quem-ve.worker.ts, até 4, ou os núcleos menos um), cada worker com os tiles do seu setor, e junta as grades (juntarVisoes); sem worker, a conta inteira na linha da tela, como o rádio. O modelo do Web não muda: o setor já varre só os seus raios e decide só as suas células;\n- o copias-do-web.test.mjs aceita EBGEO_WEB para conferir contra outro clone ou worktree do Web;\n- o plano: a rota que foge da vista já existe no EBGeo Web desde 2026-11-07 (o itinerário desenfiado do Deslocamento, 9c1518378, calculado no navegador), e as três decisões de 2026-11-30.\n\nA prova (log da obra no scratchpad): tsc limpo; teste-app numa rodada, 322 testes, 313 passando e 9 reprovando: 6 cópias que o Web mudou antes desta obra e ficam fora dela (radar-coverage-sweep, deslocamento-motor, deslocamento-parametros, deslocamento-cobertura, radio.model e radio-coverage-sweep) e 3 réguas minhas, consertadas e repetidas (terreno.test e quem-ve-partes.test, 32 de 32); o build do Vite com o chunk do worker do quem vê. Igualdade: a grade inteira célula a célula, o resumo e os polígonos da conta em partes iguais aos da conta inteira com o modelo novo, no pacote de teste e no ondulado (1, 3 e 5 km) e em tiles sintéticos de 512 px no z12 e no z14, com 1 a 4 partes (e 8), também pelo worker numa thread de verdade; a régua reprova a célula trocada, a parte sem a última fatia e a parte sem um tile. Controles negativos por cópia, todos reprovam: a altitude de antes (0,65 m na costura), o anel com o sul exclusivo, a caixa só pelos cantos, a cota sem a prova da caixa, a caixa do setor só pelas pontas do arco, o resumo da primeira parte, o worker que conta o círculo, os workers sem deixar o núcleo da tela e um byte na cópia nova. O tempo no Node (mediana de 3 processos), pacote de teste a 5 km: 36 ms antes, 49 ms com a cópia nova, 36 ms com o anel, 12 ms em 4 workers; tiles de 512 px no z14 a 5 km: 200, 269, 188 e 84 ms. O APK não se publica.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "9de3375",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_campo/commit/9de337567d92290ef706b35440694cad5fc18be4",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_campo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T16:54:45.000Z",
+      "author": "Maj Diniz",
+      "message": "itinerário desenfiado endurecido: margem na borda da sombra, célula inteira, avisos do alvo e do alcance, caixa maior quando a vista fecha\n\nDecisão do chefe da DGEO de 2026-11-30 (\"endurecer o que existe\"), sobre o\ndesenfiado do Deslocamento (2026-11-07) e o VS-5 da revisão do Processar.\n\n- Margem: a contagem de cada Visibilidade é dilatada em uma célula dela,\n  com as diagonais (MARGEM_DA_VISTA_CELULAS), em Proibir e em Penalizar.\n- Célula inteira: a célula do Deslocamento conta como vista se qualquer\n  parte dela cai numa célula vista, com a maior contagem entre elas, e não\n  só a do centro. Os pontos do trajeto seguem livres.\n- O \"Visto pelo inimigo\" passa a ser medido na grade da própria\n  Visibilidade, a cada quarto da menor célula e sem a margem. Antes o\n  segmento valia inteiro pelo ponto do meio na grade do Deslocamento.\n- Avisos: a linha \"Altura do alvo\" de cada Visibilidade (gravada no\n  cálculo em resumo.vista.visoes), o aviso da viatura com alvo menor que\n  3 m e o aviso de que além do alcance o chão conta como não visto.\n- A segunda tentativa na caixa 3 vezes maior dispara também quando a vista\n  fecha a perna em Proibir (vistaFechouOCaminho).\n\nO motor do Deslocamento não mudou. Medido em mundo plano sintético, 20\npares por configuração: com Visibilidade e Deslocamento de 100 m, de 4\nrotas com visto (795 m, o maior 487 m, folga mínima 0 m) para nenhuma, com\nfolga mínima de 151 m. Preço: em Proibir, a partida a até 120 m da borda\n(Visibilidade de 100 m) fica sem caminho.\n\nTestes: desenfiado-margem-na-borda, desenfiado-celula-inteira,\ndesenfiado-avisos-do-alvo e desenfiado-caixa-maior, com o mundo plano em\ntests/helpers/desenfiado-sintetico.js. Controles negativos: margem 0,\nleitura só pelo centro, painel e controle de antes, e a segunda tentativa\nsó com as vias; cada um reprova o seu teste.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "69b815f",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/69b815f529dcffa6e67df30ba4246ae64aec08ff",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T16:30:51.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(terreno): o leitor das análises de área lê a bilinear através da costura dos tiles, e o posicaoNoTile sem %\n\nO leitorDosTiles (Visibilidade e panorama, Radar, Cobertura de Rádio, Deslocamento, Inundação, Corredores,\nPostos de Observação, diagrama de elevação da carta, feições no vídeo) lia cada ponto por lerBilinear no\ntile que o contém, preso no pixel da borda na faixa de meio pixel junto dela. Numa rampa de 10 % com pixel\nde 33 m a leitura saltava 1,7 m em cada costura. Agora, nessa faixa, os pixels do vizinho da bilinear são\nlidos no tile ao lado, pela grade global do zoom (a conta de cotaBilinearEntreTiles). Sem o tile vizinho,\ncom outra largura, ou com algum dos quatro pixels NaN, a leitura volta à do tile só, presa: nunca vira NaN\nonde antes havia número.\n\nposicaoNoTile normaliza a longitude sem os dois % quando lng + 180 cai em [0, 360), com o mesmo double de\nantes bit a bit. O atalho medido antes, ((b + 360) - 360) - 180, errava em lng = 179.99999999999994, onde\nb + 360 arredonda a 720 e o % dá 0: o caso entrou na conta e no teste.\n\nTeste novo tests/unit/leitor-dos-tiles-costura.test.js: plano em Terrain-RGB nos tiles de 64 px (z14) e\n256 px (z12), nos dois eixos e na diagonal, sondas a até 0,5 px da costura, teto de 0,0501 m; o vizinho\nfaltando, com buraco e com outra largura; a máscara de presença da Inundação; o posicaoNoTile contra o de\nantes em 2 milhões de longitudes e nas de borda. Controle negativo com o leitor de origin/main: 7 de 14\ncasos reprovam (1,60 a 3,09 m). Wiki relevo-das-analises com a regra.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "84381c0",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/84381c0d3cd8763f0bb51e2122a4c8b36aee0111",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T16:21:17.000Z",
+      "author": "Maj Diniz",
+      "message": "docs(decisions): register the two publications of 2026-11-30 and the new tile source\n\nThe repository keeps no deploy log; the decisions are the nearest record. One\nentry for the day: `ff6f992c0` and `0d48b0b8d` on both instances and on the\nstatic page, with the hours in Brasília, the migrations 104 to 106 applied with\nthe first one, the downtime measured, what was not applied (`PACOTE_OFFLINE_*`)\nand what was not proven in production. The status of the form entry of\n2026-11-30 follows.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "89dda43",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/89dda435465442cace90b55b6acc5bbb9607593e",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T16:20:03.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: the figures of the form and panel pages, and the briefing editor retaken\n\nThe six task pages of forms and panels get their <Figura> back at the step\nwhere the reader gets lost, and leave MIDIA_A_CAPTURAR, which is now empty\nand goes away with its condition in rule (d) of the content lint. The takes\nof the forms publish through the confirmation dialog, click the new field\nbefore writing its label, and the validation one collects in the second\nbrowser; the panel takes find the map select by its field, wait for the\ncreation toast, click the column by its accessible name and read the view\nmode by the Editar button. The briefing editor figures (l5-briefing-01,\nbriefing-horizonte-01, briefing-cena-01) are retaken; v2-desenho-briefing-02\ncame out byte-identical. The panel models bullet names the timeline of the\ncollection, and the figures pendency leaves the Estado of PLANO-ARCGIS.md.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "1415f3f",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/1415f3fcef60c1e38e098e0735d0bb5bc67451ed",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T16:18:59.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (EBGeo, molduras desde o zoom 3): 250k e 100k pelo catálogo, 50k e 25k com faixa de zooms baixos de folhas fundidas por situação, borda que cresce com o zoom, nas duas instâncias; scripts fundir_cobertura, conferir_cobertura, conferir_publico e catalogo_zoom_molduras (substitui catalogo_minzoom); Decisions 2026-11-30 (cont. 10); learnings da criar-molduras\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "e24ac71",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/e24ac71b4eb0d42f985c27444fa6119fc87b28f7",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ia_vegetacao",
+      "date": "2026-11-30T16:16:13.000Z",
+      "author": "Maj Borba",
+      "message": "OpenEarthMap: region-held-out split, per-pixel classifier, learning-curve fraction, runners\n\n- 07_manifesto_regiao.py: 15 held-out regions (stratified by continent), new window ids (_rw) where the window type changes\n- 08_classico.py: RF/XGB with the D_Hier rgb+todas recipe on OEM windows (no MapBiomas), models saved\n- 05_treino.py: --fracao (learning curve, stratified by region, same subset for all seeds/configs)\n- autonomo_extras.sh / autonomo_regiao.sh: runners (region retried after a transient AEF read error in one image)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01QDugnVjq6GNxT7pM89aY9a",
+      "sha": "884652e",
+      "htmlUrl": "https://github.com/1cgeo/ia_vegetacao/commit/884652ee074e849f573b6839c5e2f1d06fca88a8",
+      "repoUrl": "https://github.com/1cgeo/ia_vegetacao"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T15:39:12.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (cont. 9): learnings da retrospectiva com o alinhamento do disco quando o remoto insere no meio do arquivo compartilhado\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "79965f3",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/79965f3da3dbf6910cb32e77d6e23439f48e91ca",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T15:35:07.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (cont. 9, RPCMTec): capacitação EBGeo EAD para CIE e EsIMEX (43) e Extra-PIT do 3D de São Simão da 6ª DE (16) no SAP 3.0; lancar-rpcmtec passa a cobrir capacitação e Extra-PIT (descrição, referência rápida, DESAMBIGUACAO); efetivo pela lista de inscritos no learnings e no livro-razão\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "8648b6d",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/8648b6d1f5a5f3cd1555ad72d5d92e2051b6c363",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T15:32:07.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (EBGeo e ArcGIS): estado do projeto ebgeo-migracao-arcgis com formulário (F1 a F3) e painel (F4a e F4b) na main do ebgeo_web até 09fe1335e, sem deploy, e o prompt das figuras e do deploy com outro agente; decisões do chefe de 2026-11-28 (cont. 6) a 2026-11-30 (cont. 8); no learnings da planejar-mudanca-sistema, a suíte do backend com TEST_DB_NAME próprio e uma por vez na máquina, subida à camada quente; livro-razão da regra não aplicada\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RmSQcSV2jnEfkVgQG",
+      "sha": "edc4783",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/edc47835ec1d658f82cc8eb5f23f416cef7cedd5",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T15:30:59.000Z",
+      "author": "Maj Diniz",
+      "message": "pacote offline: o teste das folhas do PMTiles cabe no tempo sob o c8\n\nO caso das folhas escrevia 40.000 entradas ao acaso e relia todas pelo\nlerTile, que descomprime a folha inteira a cada chamada: sob o c8, na\nsuíte inteira, passava dos 30 s. Agora são 16.000 entradas de um gerador\nde semente fixa (até 8.000 tudo cabe na raiz, com 10.000 já há folhas) e\na releitura de um tile a cada 41 mais o último, que passa por todas as\nfolhas de 4.096 entradas. Sob o c8 o caso roda em menos de 1 s.\n\nControles negativos: com 8.000 entradas, \"há folhas\" reprova; com o\ndeslocamento da folha na raiz somado de 1 no escritor, a releitura\nreprova (incorrect header check).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "09ceaf9",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/09ceaf98d3a7abd2a988a33d44e371d6b585fee1",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T15:26:13.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-importacao-exportacao 2026-11-30: decisão do chefe (imagem fora da aba Catálogo do painel) e o estilo do QGIS reprovado na revisão, com rodada 2 em curso\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKpLTiZFmcsT5jV1pN",
+      "sha": "a1429d1",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/a1429d10451898a0eac130b4d43e978e9197a589",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T14:54:30.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: the Rota media retaken against the new production backend\n\nlib/gravadas/rota.json deleted and recorded again from production (anonymous reads only), now with the encaixes and the curve ceiling of the new backend; rota-01 and rota-02 show the 'sem trânsito' total.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "0d48b0b",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/0d48b0b8d33065740f1db001962bd8c65049ad86",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T14:54:30.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: the Deslocamento and Corredores media retaken with the analysis road file\n\nWith overture_vias_analise published on the tile server, deslocamento-alcance-01 (bands stretched along the roads, 'estradas e pontes contam'), deslocamento-trajeto-01 (legs along the roads with 'Em via' and the link of point 3 to the road), desenfiado-01 and desenfiado-02 (the hidden route with 'Em via') are retaken. corredores-01 moves to the Taquari, Lajeado to Estrela, on foot with the Brigade planning: one corridor crossing the river with E1 on the bridge (the old scene east of Porto Alegre had no river); the take fails without a chokepoint on the bridge. Alts and list descriptions follow the new figures.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "2d88348",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/2d883483f45b840f1c232e3220aaaa1dada5afd4",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T14:06:55.000Z",
+      "author": "Maj Diniz",
+      "message": "Formulário, painel e briefing: PDF do registro no estilo do QAN, excluir o formulário converte a coleta em camada comum, modelos de painel com mapa e análises, editor de slide enxuto e palco do painel\n\n- Formulário: o relatório em PDF ganha a folha do QAN com o símbolo do EBGeo; o\n  enquadramento do ponto deixa de cortar a feição (zoom 14 e escala do minimapa);\n  excluir o formulário converte, no servidor, as camadas de coleta em camadas\n  comuns, com as respostas como atributos por extenso (chave e valor).\n- Painel: os três modelos passam a montar mapa, indicadores e gráficos que\n  escolhem os eixos pelos campos da fonte; o seletor mostra o rótulo da opção.\n- Briefing: o Conteúdo vem logo depois do mapa base, o resto recolhe em \"Mais\n  opções\", \"Extrair do mapa base\" some no modo briefing, o controle de mapa base\n  vai para a esquerda, e o slide de painel ganha palco próprio.\n- Central de Ajuda, wiki, decisões e livro-razão acompanham.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RmSQcSV2jnEfkVgQG",
+      "sha": "09fe133",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/09fe1335ed80645a01ddba62c3bd600de0bbf8c8",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T13:41:57.000Z",
+      "author": "Maj Diniz",
+      "message": "test(rota): the no-road point case waits for each leg before the next click\n\nrota-estado-na-tela.spec.js:411 counts the answers that carried the point\nblockage while drawing three points (two legs and the full computation)\nand asked for at least 3. The battery of 2026-11-30 got 2, twice.\n\nCause, proven with a request log: the case clicks the three points back to\nback, and each click first reads the blockages from the browser's storage\nbefore it sends its leg. When the third click lands while the second's\nleg is still reading, that leg is superseded and asked together with the\nnext one (decision D3: a click asks only the legs not yet valid). The\nrequests then are [3 points, no comparison] and [3 points, comparison]: 2.\nWith a 300 ms delay injected in the control's _conjuntoDe the case\nreproduces the battery exactly (2 requests, one toast); without it the\nsame code sends [2, 2, 3] (3 requests), also at 6x CPU throttling. The\nbattery ran under load (the frontend suite took 238 s against about 55 s).\nIt is neither a regression of the drag nor the one-request preview of\n2026-11-30: no request of this case is a preview, and the scheduling code\nof the drawing did not change in the integration.\n\nThe case keeps what it proves (three answers name the point, the warning\ncomes once) and now waits for each leg's answer, read on the chip's live\ntotal, before the next click (gravarRota's new option umaPernaPorVez; the\nother callers keep the fast clicks). With the 300 ms delay injected the\ncase now passes with [2, 2, 3].\n\nRuns (app 4412, backend 4012, database ebgeo_ui_e2e_ajrota):\nrota-estado-na-tela 7/7, rota-arrasto-ao-vivo 3/3, rota 3/3, no retry.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "ff6f992",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/ff6f992c03779a9cb2a3a02357d2e69048e54061",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T13:13:59.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-importacao-exportacao 2026-11-30: acertos do conserto de acesso na main do ebgeo_web (7f859d243), entrega C e entrega F reprovadas com rodada nova em curso, banco de teste próprio por agente\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKpLTiZFmcsT5jV1pN",
+      "sha": "30f083e",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/30f083e484de7b11c5ef8de4b18a06929724ca27",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T13:01:33.000Z",
+      "author": "Maj Diniz",
+      "message": "docs(decisions): the novidades page keeps its whole history, revoking the 30-day window\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "f988de6",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/f988de62c84d4144109f79ea130758f73da7b8ed",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T13:01:33.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: the novidades rule and test keep the whole history\n\nThe rule writes the day as ### under the month title and says nothing is pruned (owner, 2026-11-30); the test reads the level-3 dates and guards the history: the first date (2026-09-23) pruned, a date outside its month or out of order fail, with negative controls. The \"Novo\" badge keeps its 30 days; the comments of novidade.js, README and ARQUITETURA no longer call it the page's window.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "bb0a73c",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/bb0a73c182274de186ac2c2af25dbeb712d5a9f6",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T13:01:32.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: \"O que há de novo\" keeps its whole history, restored from git since 2026-09-23\n\nOwner, 2026-11-30: \"quero todo o histórico\". A script walked the 155 versions of the page on the first-parent line: the 50 lines the 30-day window had pruned (a whole section past 30 days) come back on the date they entered, a rewritten line stays once in its latest wording, and the page groups the dates under month titles, newest first. The lines the owner removed inside the window (the plain-language rewrite, the fix and detail pruning, \"only the big works\") and those of features that left the product stay out. 19 dates and 66 lines became 42 dates and 116 lines; every link and anchor validated by the build.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "f3f846a",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/f3f846ad1e09fbfb00b1617cabec3dc0dd1d7896",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T12:56:28.000Z",
+      "author": "Maj Diniz",
+      "message": "test(predicao-qbrn): the e2e reads the wind as the panel now writes it, and checks the recalculated id\n\nThe full battery failed the e2e of the Predição QBRN at predicao-qbrn.spec.js:302: the regex expected\n\"Vento usado W 5,6 m/s (20,0 km/h)\" and the panel writes \"Vento usado de E-NE (72°), 19,2 km/h\n(5,3 m/s)\". The spec was stale, not the code: the new text is the one of the review of 2026-11-26\n(QBRN-01 and QBRN-08: \"de\", the degrees and km/h first), and the Ajuda already describes the new\nwindow. The six cases after it had not run.\n\n- The regex follows the panel.\n- The case of \"Atualizar\" also checks that the original keeps the id of today and the recalculated\n  prediction is stored with `fm-3-11-3-2006+recalculo` (owner, 2026-11-30, QC-7).\n\nRun: the whole spec, twice (before and after the id check), own ports and own test database: 8\npassed, 0 failed, 0 skipped, no retry, both times.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "d7e91e5",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/d7e91e5b2e36f142f83ec76626904bd47d7c5435",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T11:43:23.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (cont.): pasta par_cd apagada do disco de dados com os resultados leves guardados por sha256 (Decisions 2026-11-30 cont. 5; estado do qualidade-bdgex e env-guia); blob_insercao.py na retrospectiva para linha no meio de arquivo compartilhado; estado atual do wiki/servidor-ia medido em 2026-11-30\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFHBKwYvJau6Nhushpt",
+      "sha": "fae2d9f",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/fae2d9f6616b8a198f88dd470183cff3a878d38f",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T11:16:09.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (EBGeo, PITCIC): Restrições ao movimento do Brasil no ar no 1º CGEO e na DSG; água ligada a rio muito largo severa para o anfíbio sem limite de distância; código da rodada do Brasil integrado aos scripts do projeto (rodar_brasil, unir_agua, medida da costura, roteiros do servidor de IA e da baixa em faixas para a DSG); teto de cache do GDAL no provar_cog; Decisions 2026-11-29 (cont. 9) e 2026-11-30 (cont. 4); livro-razão; wiki/servidor-ia; learnings da atualizar-ebgeo-dsg\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFHBKwYvJau6Nhushpt",
+      "sha": "8f06517",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/8f0651711cb01d2631c604ba50b3f434b057e81f",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T11:14:39.000Z",
+      "author": "Maj Diniz",
+      "message": "docs(analise): the numbers the owner approved no longer say they await him\n\nTen comments of the Análise repair still marked a number as waiting for the\nowner. He approved them on 2026-11-29 and 2026-11-30 (road box of 250 km, point\nblockage of 50 m, link said from 50 m, three sweeps side by side in the radio\nand the radar, the radar at half a pixel, the power in watts, the \"Calculando…\"\nsign at 400 ms, and the bridge head by the width of the escalão below). The\nradar's drawing-warning factor was not put to him and says so. Comments only.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "6013bd1",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/6013bd15b9aa53ea2e0b24a85f31d244af2e295c",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T11:08:41.000Z",
+      "author": "Maj Diniz",
+      "message": "docs(decisions): the owner's choices on the independent review's fixes, and two ledger lines\n\nAppended at the end: the gentle curve and the estimated preview of the Rota, the safe side and the recalculated template id of the Predição QBRN, the Visibility's cell-at-its-centre kept. Ledger: the three graves the fronts' repros did not exercise, and the failed HAND tile read as absence.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "4e27795",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/4e27795bdb66854bc1dd1f6242552a3b01c093a0",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T11:08:41.000Z",
+      "author": "Maj Diniz",
+      "message": "docs(wiki): the fixes of the independent review of the Análise repair\n\nRota: the radius rules (U-turn, gentle curve), the ceiling's own deadline and the estimated drag preview. Predição QBRN: the safe side after Atualizar, the recalculation that stops applying, the recalculated template id and what an old client still does, the tilted arrow; the Reagendar sentence was false (it now moves the incident and the recalculations). Inundação: a failed HAND tile stays out. Deslocamento: a bridge is road over water, the link to the road's line, the 50 m point blockage, 'não carregaram'. Corredores: the head as the road's own continuation on opposite banks, road time over bridge and head. Rádio and Radar: the per-computation cache; the link at the zoom the pyramid has.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "0b5fb9a",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/0b5fb9a948d486ffa8dbb226727401cacb6aa3b4",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T11:08:40.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: Rota and Deslocamento pages follow the independent review's fixes\n\nRota: the panel names the leg without the curve reduction, the refused point turns red, and the drag shows an estimated time. Deslocamento: the caution also covers roads that could not be read.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "05fb7e6",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/05fb7e62812235e03ceacdda78253b0ecbc6d82c",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ia_vegetacao",
+      "date": "2026-11-30T10:47:08.000Z",
+      "author": "Maj Borba",
+      "message": "OpenEarthMap config 6 (native ESA WorldCover classes), runner v2 with VRAM sharing, fwIoU in metrics\n\n- 06_cache_worldcover.py: WorldCover 2020 per window (11 native classes, one-hot); config 6 uses n_mb = 11\n- autonomo_v2.sh: GPU shared with other users with VRAM protection (start > 16 GB free, stop only our job < 2 GB),\n  as the D_Hier supervisor does; autonomo_cfg6.sh: config 6 cache, 5 seeds on GPUs 0-2, analysis\n- metrics.summarize: fwiou = sum_i (t_i / sum t) IoU_i on the accumulated matrix (255 excluded; absent class = 0)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01QDugnVjq6GNxT7pM89aY9a",
+      "sha": "b2439ed",
+      "htmlUrl": "https://github.com/1cgeo/ia_vegetacao/commit/b2439ed75acfe25feab2fcb75975a33d38b6fb79",
+      "repoUrl": "https://github.com/1cgeo/ia_vegetacao"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T10:40:49.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(predicao-qbrn): a recalculated prediction is stored with a template id the old client does not carry\n\nOwner, 2026-11-30 (QC-7 of the independent review): a client of before the recalculation drew a\nrecalculated prediction as a mixed figure (the current area with the axis and marks of the original)\nand its \"Atualizar\" rewrote the wind of the ORIGINAL, keeping `recalculos`, so every new client\nredrew the chain over a changed original.\n\nA prediction with a recalculation stored (applied or not) is written with the id of its template plus\n`+recalculo` (`idDoGabaritoDaFeicao`, `SUFIXO_DO_GABARITO_RECALCULADO`); the new client registers both\nids for the same template. A prediction with no recalculation keeps the id of today. The id follows\nthe content: with no recalculation stored (an undo of the only \"Atualizar\"), the id of today again.\n\nWhat the old client does with the unknown id, read in a479d5644: `gabaritoPorId` answers null, so\n`derivarPredicao` answers null; it draws only the stored geometry (the current hazard area), no\nrelease area, axis, marks nor labels; Informações and Parâmetros stop at \"Esta predição foi feita com\num gabarito que esta versão não tem. Recarregue a página.\" before any button, so there is no\n\"Atualizar\", no wind fields and no change of case or stability; the aging notice needs a figure and\nis not drawn. It cannot copy (`canCopy` false), drag nor move it (no handle). \"Salvar\" of the name,\ndescription or style goes through `mergePendingEdits` and writes only the keys changed.\n\nThe comment of the safe-side rule of QC-1 now says it was approved by the owner on 2026-11-30.\n\nProof: tests/unit/predicao-qbrn-id-do-recalculo.repro.test.js red on the base (the recalculated\nprediction kept the id of today; the new id was not readable), green after, red again with the fix\nreverted; the prediction with no recalculation keeps the id of today and its figure.\n\nindependent review 2026-11-30: QC-7\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "0baa2fb",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/0baa2fbfecdc0d6fc49603b2b0839284ecc4bf23",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T10:28:07.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(deslocamento): the link to the road measures to the road's line, not to the cell's centre\n\nS-4 (suspicion of the independent review, proved): ligarAVia measured\nthe distance to the centre of the road cell, up to 0.7 cell off (113 m at\n160 m cells), so the 500 m limit and the 50 m 'not said' threshold were\noff by as much.\n\npintarVias keeps, when asked (opcoes.pontos), the point of the line\nnearest each road cell's centre (pintarLinha now hands the segment to its\nmarker); the worker passes it to montarMalha, and ligarAVia measures and\ndraws the link to that point.\n\nindependent review 2026-11-30: S-4.\nProof: deslocamento-estrada.repro, a straight road and a point 450 m from\nit at 20 positions, 160 m cells: to the centres the error reached 92 m;\nto the line it stays under 15 m.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "8b46f4e",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/8b46f4ee83e7d85f611aac99069d4bf57545cb4b",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T10:26:14.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(deslocamento): a road crossing a horizontal tile seam keeps its corner, no cut in the forest\n\nS-1 (suspicion of the independent review, proved): pintarLinha marks only\nthe cells whose centre falls in the tile, and the 4-connected corner is\n(old row, new column). At a HORIZONTAL seam the old row may belong to the\ntile above, whose line stopped in its buffer (measured on the local road\ntiles: z10 4 units, z11 8, z12 16, z13 32) before the jump; neither tile\nmarked the corner, and an impeditive forest cut the road there. At a\nvertical seam the corner shares the new cell's column and was safe.\n\npercorrerSegmento4 takes the walker's own cells (cabe): when the usual\ncorner is not its own and the other one (new row, old column) is, it\nmarks that one. The water line shares the walk.\n\nindependent review 2026-11-30: S-1.\nProof: deslocamento-costura-de-tiles.test, two stacked z10 tiles with the\nreal buffer, a road crossing the seam diagonally at 200 positions against\na 250 m grid over impeditive forest: the base cut 200 of 200 (55 road\ncells where 56 make it 4-connected); now 0.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "66815f9",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/66815f95026972117082e2f93db0fd6942541b39",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T10:22:59.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(deslocamento,processing): every road tile failing is 'falhou', not 'presente'\n\nRoot cause: carregarTilesDeVias answered 'presente' when no tile gave a\n404, even if every tile failed; the Corredores then said 'com as pontes'\nnext to 'Parte das vias não carregou', with no bridge read.\n\nThe loader answers 'falhou' when every tile failed. The Deslocamento\nreads it as roads not read ('As vias não puderam ser lidas'); the\nCorredores say 'As vias não carregaram: as pontes não contam ... Tente\nde novo.' and 'sem as pontes (as vias não carregaram)', and the partial\nwarning stays for a partial read only.\n\nindependent review 2026-11-30: DC-7.\nProof: deslocamento-vias-que-falham.repro (fetch mocked: all failing is\n'falhou'; all 404 'ausente'; some read 'presente') and the bridge\nsentence in corredores-pontes-no-texto. 2 red with the code before.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "b3c64d1",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/b3c64d1613ec0342c71af0aff7dc1344d4ac3a51",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T10:22:15.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(predicao-qbrn): the derived parts no longer carry the inputs of the recalculations\n\nRoot cause: `feicoesDerivadasDaPredicao` spread the whole input into every part, so `recalculos`\n(about 200 bytes an entry) was copied into up to 20 parts, some 48 KB more per prediction with 12\nrecalculations in the local document. The Rota (`SO_DA_ENTRADA`) and the Deslocamento\n(`DESLOCAMENTO_INPUT_ONLY`) keep their heavy inputs out of the output.\n\nThe parts leave out `recalculos` and `originalEncerradaEm` (`SO_DA_ENTRADA`); the chain is drawn from\nthe input alone, and what the filters of the map read still travels.\n\nProof: tests/unit/predicao-qbrn-partes-sem-entrada.repro.test.js red on the base (the part of an\nearlier area carried `recalculos`), green after, red again with the fix reverted.\n\nindependent review 2026-11-30: QC-6\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "26dbf3f",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/26dbf3fbd14c784a7fa9401d120a45656c8e2975",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T10:20:43.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30: LAI segue a Orientação Normativa do EME de 2026 (inexistência certificada, negativa com dispositivo legal e alternativa, DAMEPLAN, recurso que amplia o pedido sinalizado); campos inexistente e negativa no gera_resposta_modelo.py da entregar-lai; wiki/lai-acesso-informacao e Decisions 2026-11-30 (cont. 3)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "13e1fc3",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/13e1fc3a65278ea1ac99167937a08b061ca9d6e9",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T10:19:44.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(deslocamento): a vehicle feature saved before the roads is compared with the default of its time\n\nRoot cause: the vehicle default's shrub went from restrictive to adequate\non 2026-11-29; a feature saved before keeps its stored values (shrub\nrestrictive), so its first recomputation said 'Parâmetros alterados'\nfor a value nobody touched. The test that said otherwise built the old\nset from the NEW default.\n\nDecision: a set saved before the roads (no estradaKmh, no vias) keeps its\nown values on a recomputation (its shrub does not change by itself) and\nis compared with the default of its time (coberturaDaEpoca); the roads,\nwhich it never stored, read the troop's default. A set that gains a road\nfield (the person edited it) is compared with today's default.\n\nindependent review 2026-11-30: DC-6.\nProof: deslocamento-estrada.repro, the default of origin/main written\nliterally for the three vehicles: valid and not 'alterados'; the same set\nwith the shrub changed then, and a new set with the old shrub, are\n'alterados'. Red with the code before, green now.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "cbf6988",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/cbf6988ae44a33b65bf67b9945b76dfc5fc645c6",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T10:18:37.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(predicao-qbrn): the age of the forecast run is the one of the wind shown\n\nRoot cause: `idadeDaRodadaUsada` read `vento.rodada` and `ventoLidoEm` of the top of the feature,\nthe original's. After a recalculation the panel shows the wind of the recalculation and kept warning\nabout the age of the original run, and an old run in the recalculation over a fresh original said\nnothing.\n\nIt now reads the run and the reading time of the area drawn as the current one (`indiceDaAreaAtual`).\n\nProof: tests/unit/predicao-qbrn-idade-da-rodada-atual.repro.test.js red on the base (30 h instead of\n2 h; 1 h instead of 20 h), green after, red again with the fix reverted.\n\nindependent review 2026-11-30: QC-5\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "73156fa",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/73156fa4b3d9218dbfc234423406cc2cf9caff60",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T10:09:25.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(deslocamento): a point blockage closes by its 50 m radius; a bridge is road over water, not the segment's bit\n\nDC-5: the point closed its cell and the eight neighbours always, a square\nof 480 m at 160 m cells that also closed a parallel road. Now it closes\nits own cell and every road cell some part of which lies within the\nradius (RAIO_DO_BLOQUEIO_PONTO_M, 50 m).\n\nS-2 (suspicion, proved): the road file marks 'ponte' on the WHOLE\nOverture segment when a stretch of it is a bridge; aplicarBloqueios\nflooded the bit and closed the segment's road on land. A bridge is now\nthe road cell over water (a polygon or a water line), counted and closed\nso; the tile's bit is kept and decides nothing.\n\nindependent review 2026-11-30: DC-5 and S-2.\nProof: deslocamento-bloqueio-ponto-e-ponte.repro, 3 cases (the parallel\nroad at 160 m stays open; a point 20 m from a cell edge closes that\nneighbour only; a point on land 750 m from the water no longer closes the\nsegment marked as bridge, and one on the water closes only the bridge).\n3 of 3 red with the code before, green now.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "15e0fca",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/15e0fca98e6bc716d2672cb21d06ce82aa30b698",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T10:09:04.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(predicao-qbrn): a recalculation that stops applying is said, and the current wind is the one drawn\n\nRoot cause: after a change of stability or of case that shortens the reach, a stored recalculation\ncan stop applying (the cloud would be past the end). The chain listed it in `naoAplicados`, which no\nscreen read, and `ventoAtual` and the correction of the measured wind kept aiming at the LAST STORED\nrecalculation, while the drawing and `_areaAtual` used the last APPLIED one. So the aging notice and\n\"Atualizar\" compared against a wind nobody saw, and \"Corrigir o vento medido\" wrote into the hidden\nrecalculation without changing the figure.\n\n- `indiceDaAreaAtual` (new) and `ventoAtual` aim at the last area drawn; `refazerPredicao` corrects\n  the wind of that area, and a recalculation not drawn is left as stored.\n- The non-applied recalculations carry their instant and wind, and the panel lists each with the\n  reason (\"não se aplica com os parâmetros de agora, porque a nuvem já teria passado do fim da área\n  (FM 3-11.3, 5l(1), p. E-27)\").\n- Suspicion 7 of the review, proved: with the timeline before a stored recalculation that is not\n  applied, the verdict said yes and the feature failed to build with the generic \"recalculations must\n  go forward in time\". The verdict now refuses first, with the motive `antesDeUmRecalculo` and its\n  sentence.\n\nProof: tests/unit/predicao-qbrn-recalculo-nao-aplicado.repro.test.js red on the base (current wind\n310 instead of 270; correction kept the figure at 270; aging read a 40-degree turn; the generic\nError of the suspicion), green after, red again with the models reverted.\n\nindependent review 2026-11-30: QC-4 and suspicion 7\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "e19b2b9",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/e19b2b9db406951d9b55290ff8acd5e01b1f6839",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:55:11.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(deslocamento): without the road file the chosen blocking layers do not say 'mudaram' for ever\n\nRoot cause: without roads the computation recorded the signature of no\nblockage ('sem-bloqueios'), and the panel compared it with the signature\nof the chosen layers on the map, which has blockages; recalculating\nrecorded 'sem-bloqueios' again.\n\nThe signature of the chosen layers is recorded with or without roads;\nwithout them the blockages close nothing and do not go to the worker.\n\nindependent review 2026-11-30: DC-4.\nProof: deslocamento-bloqueios-sem-vias.repro, the real calcular with the\nroad file absent and one area in the chosen layer: the base recorded\n'sem-bloqueios' (red); now the layers' signature, and bloqueiosMudaramDe\nanswers false.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "c2fe6bd",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/c2fe6bd62ba7b82df0bacd3bd6aac50641849afd",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:53:51.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(deslocamento): the link to the road neither crosses nor opens a forbidding water line\n\nRoot cause: ligarAVia refused only a segment over a water polygon; a cell\nof a water line whose own level forbids was freed like a forest cell, and\nthe line stayed open to every path of the computation.\n\nThe link refuses a segment over a water line whose own level forbids (it\nthen says the road lies across the water), and a freed cell keeps its\nwater-line bit (only the class is freed).\n\nindependent review 2026-11-30: DC-3.\nProof: deslocamento-estrada.repro, the reviewer's grid (on foot, the line\nimpeditive, the road 350 m across it): the link is refused, the line cell\nstays a line, and the west-east crossing stays without a path. Red with\nthe code before, green now.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "b37e944",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/b37e944964feb976b4877ccbfeb37e7a189f9caa",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:53:12.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(predicao-qbrn): the preview arrow points on the ground, also with the map tilted\n\nRoot cause: the arrow of the measured-wind window applied its angle in SCREEN pixels\n(`rumoPara - getBearing()`) and brought the tip back by `unproject`. That holds only with no pitch:\nthe pitch shortens the vertical axis of the screen by about cos(pitch), so with 60 degrees and\n\"para onde vai 045\" the arrow lay on the ground at about 026,6 while the area went to 045.\n\nThe length of the arrow on the screen is turned into metres by the scale of the screen's horizontal\nat its start (one row of the screen is at one depth, so the pitch does not shorten it); the tip is\nput that far along the bearing ON THE GROUND (`destinationPoint`) and then projected; the head is\ndrawn on the screen around the direction the shaft takes there. The source is still written by its\nliteral id.\n\nProof: tests/unit/predicao-qbrn-seta-inclinada.repro.test.js (a fake map with an orthographic tilt\nand a bearing; 8 bearings at pitch 60/bearing 0, 60/30, 45/-70 and flat) red on the base (18.4\ndegrees off at 045), green after, red again with the fix reverted.\n\nindependent review 2026-11-30: QC-3\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "3ab8ac6",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/3ab8ac6f09caef01a847a7d3872ce0bcfac58898",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:50:41.000Z",
+      "author": "Maj Diniz",
+      "message": "perf(rota): the drag preview estimates the curve ceiling without asking the engine\n\nEach send of the drag's live preview asked a route and up to two\ntrace_attributes for the curve ceiling: up to 30 requests a second to the\nengine for one person dragging, against 10 before the ceiling, and each\npreview waited for both, so fewer previews reached the screen.\n\nWith the speed table at its defaults a preview now takes the ceiling from\nthe leg's geometry at the leg's average speed (the path\nacrescimoDasCurvasS already has for a leg without edges) and asks nothing\nmore: one request per send. The leg is marked tetoEstimado (additive;\nonly a preview's legs carry it, and the client keeps it only on a\npreview, never on a stored leg), and the panel says the preview's time is\nan estimate: \"Prévia: 3,0 km, 3 min → 2,0 km, 2 min, tempo estimado\".\nThe release and the drawing's full computation keep the request; a\npreview with the table changed still asks, since its time needs the edges.\n\nThis replaces \"the preview's time is the release's\" (decision D4 in the\nservice's comment), approved by the owner on 2026-11-30 at the measured\ncost: on the eight calibration legs the preview and the release differ by\n-2.1 % (Rio do Rastro) to +6.0 % (BR-290 Eldorado). The integration test\nthat asserted equal times keeps passing (the fake's leg is one edge at its\naverage) and now says why.\n\nReview 2026-11-30: suspicion ROTA-S2. Tests: rota.test.js section 25\n(preview of two curved legs: 1 /route and 0 traces, legs marked; release:\n1 /route and 2 traces; preview with the table changed: 1 trace, not\nmarked), rota-previa-tempo-estimado.repro.test.js and one case of\nrota-controle-ao-vivo.test.js (one calculation per send and per release,\nthe text, the stored leg without the mark).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "d022a65",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/d022a6590c3b588996ff59694effb2e802adebdf",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:49:40.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(inundacao): the depth probe keeps only the last click, and Esc drops the probe still being read\n\nRoot cause: `_sondar` wrote `this._sonda` after `await this._valorNoPonto(...)`\nwith no sequence. A click on the Guaíba (no HAND: two windows of tiles, the\nslow branch) followed by a click on the bank (one tile, cached) left the probe\non the lake, and an Esc in between saw it come back, because Esc was only\nlistened to once a probe was on screen.\n\nNow each probe takes a number, `limparSonda` takes one too, and an answer\nwhose number is no longer the last is dropped; Esc is listened to from the\nclick on. The probe window's JSDoc says where the probe and the patch can\ndiffer (suspicion INUND-S2, measured: Guaíba with 100 km at z10, the shore\ncells differ by a median of 0.20 m, p90 1.2 m, max 7.4 m, and 3 of 300 are wet\nin the probe and dry in the patch, the same rate as the cells with HAND; 0 of\n2,856 cells at the edge of a 20 km box at z12).\n\nThe repro file also pins the INUND-09 words of the previous commit.\n\nProof: tests/unit/inundacao-sonda-e-falha-de-leitura.repro.test.js 6/6 green;\nwith the fix reverted the two late-answer cases and two INUND-09 cases\nfail (the Esc with the probe on screen and the true 404 pass on both, as they must).\n\nreview 2026-11-30: ROTA-INUND-4, INUND-S2\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "00ea8ef",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/00ea8ef58756097810e55293d717425a404e9b16",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:49:39.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(inundacao): a HAND tile that failed is not permanent water, and the screen says to try again\n\nRoot cause: the permanent water rule (decision I1) acted on every cell\nwithout HAND, and the control fetched the DEM precisely when a HAND tile was\nmissing. A tile that failed on the network (5xx, timeout) leaves all its cells\nwithout HAND, dry land included, and the DEM, coded in steps of 0.1 m, is flat\nin the 3 x 3 window over much of a plain: the rule made that land water at\nheight zero. `carregarTilesDaCaixa` also lost the difference between a tile\nthat does not exist (404) and one that failed, so the control blamed the area\n(\"Não há altura acima do rio nesta área\") for a network failure.\n\n- inundacao.model.js: `aplicarAguaPermanente` takes `elegivel`, the cells of a\n  HAND tile that was READ (`presencaDosTiles`, `mascaraDeLeitura`); only those\n  can become water or shore. An absent tile (404) stays out too: none of the\n  172 HAND tiles of z12 read over the Guaíba, the Patos, the sea and the edge\n  of the coverage came absent.\n- inundacao.worker.js and the depth probe's window pass that mask.\n- terrain/dem-zoom-fixo.js (additive): the remembered absence keeps whether it\n  was absent or a failure, and `carregarTilesDaCaixa` returns `falhas`.\n- add_inundacao_control.js: the DEM is fetched only when a HAND tile that came\n  has a hole; every tile failed says \"Não foi possível ler a altura acima do rio\n  agora. Tente de novo em instantes.\"; some failed computes and warns that the\n  part was left out. The same for the DEM in the \"cota\" mode.\n\nProof: over the real grids, one failed z12 HAND tile made height zero of 23.2%\nof the dry land of its tile in the Guaíba box (40.4% at the Lagoa dos Barros,\n0.7% at Lajeado; worst tile 68% and 85%); now 0. On the bench, HAND tile\n12/1463/2406 (Eldorado do Sul) answering 503, Guaíba 4 m up, 20 km: 63.96 km²\nof false water deeper than 2 m in the tile, 682.70 km² in all and no warning;\nnow the tile is out, 617.78 km², with the warning. Without failures the\nmeasure of the rule does not move (Guaíba 640.62 km², FP 0.11%, FN 0.91%).\nRepro tests/unit/inundacao-hand-tile-falhado.repro.test.js: 4/4 green, 4/4\nred with the fix reverted.\n\nreview 2026-11-30: INUND-S1; review 2026-11-26: INUND-09\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "34969f6",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/34969f6f748181a2ea71de5e560b79873ad3bfca",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:48:50.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(rota): a gentle curve digitised with sparse vertices keeps its radius\n\nThe radius of each sample is the circle through the points 30 m before\nand after it. Around a lone vertex between long segments that circle sees\na sharp bend: a curve of 1.000 m digitised every 150 m read 76 km/h at\n110 (69 km/h every 200 m), and in the recorded calibration routes 41 of\n499 lone highway vertices slowed a 4 km stretch up to 9.5 % (BR-277),\n4.9 % (Freeway) and 3.7 % (BR-471).\n\nWhere the window holds ONE vertex whose two segments are both longer than\nthe window and whose deflection is at most 12 degrees\n(TETO_DA_CURVA.deflexaoSuaveMaximaGraus), the radius is the larger of the\ncircle's and the deflection over the chord, min(L1, L2) / theta: for a\ncircular curve digitised with chord D the deflection is D / R, so this\ngives back the true radius. A larger kink may be a real corner and keeps\nthe circle (the largest deflection among the vertices that slowed a\nstretch was 11.4 degrees).\n\nApproved by the owner on 2026-11-30. The approved calibration recomputed\non the recorded production geometries: Rio do Rastro +37.3 % and 40.1\nkm/h in the hairpins, unchanged; Graciosa serra 52.1 km/h, unchanged\n(route +24.3 to +24.1 %); BR-277 descent 80.9 to 81.5 km/h (route +8.4 to\n+7.8 %); flat controls +1.5/+0.8/+0.5 % to +1.3/+0.6/+0.1 %.\n\nReview 2026-11-30: suspicion ROTA-S1. Repro: rota-curvas.test.js, curve of\n1.000 m with a vertex every 150 and 200 m (red on dc2577a99: 76 and 69\nkm/h), with controls (50 m spacing, a 90-degree corner and a 20-degree\nkink keep their ceiling).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "d1bc27f",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/d1bc27fe6d1fc0626deebf789921f32c0f3b12c7",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:46:49.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(deslocamento,processing): a road inside a one-cell river is no crossing by the side\n\nRoot cause: 'a road cell over water is a bridge' let a step leave the\nbridge cell sideways; on a true bridge the side is water, but a road the\nraster laid inside a one-cell river touches the other bank.\n\nDeslocamento: montarMalha marks the bridge cells (ponteCelula: road over\na water polygon, or over a water line whose own level forbids); a step\nout of one, or into one, goes only to another road cell; the bridges a\nleg counts are those cells. Corredores: a bridge's ends are only its\nroad's continuation on land, and two ends count as two banks only if no\nland walk near the bridge joins them (agua mask).\n\nindependent review 2026-11-30: DC-2.\nProof: deslocamento-estrada.repro (the reviewer's grid: the road down the\nriver and back to the west bank leaves the leg without a path; the road\nacross still opens it, 1 bridge) and corredores-pela-ponte.repro (the\nsame in the corridors: no link; the road across a one-cell river links).\n2 of 23 red with the code before, 23 of 23 green.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "4084190",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/4084190f5611faa27fa5a06d0c1e5aba7e35d411",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:46:04.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(predicao-qbrn): \"Reagendar\" moves the incident and the recalculations with the window\n\nRoot cause: `shiftMapTemporalTimes` moves `temporalInicio`, `temporalFim` and the trajectory, and the\nrecalculation chain of the Predição QBRN is measured from `instanteDoIncidente`. After a reschedule\nof +24 h, half an hour into the new window the verdict read \"A nuvem já passou do fim da área: andou\n490 km de 30 km\" (before the reschedule, at the same point of the window: allowed, 10 km). On main\n\"Atualizar\" did not depend on that difference, so this was a regression of QBRN-02.\n\nFixed on the store side, by addition: one call in `shiftMapTemporalTimes` to the prediction's pure\n`deslocarInstantesDaPredicao`, which moves `instanteDoIncidente`, `originalEncerradaEm` and the\n`instante` and `encerradaEm` of each recalculation by the same amount (every difference kept, the\nsame figure). Not measured from `temporalInicio` instead: the person may move the start of the\nwindow without the incident moving, so it does not say when the incident was. The instant the\nforecast is of and when it was read stay: they describe the forecast data.\n\nProof: tests/integration/reagendar-leva-a-predicao-qbrn.repro.test.js (real store over\nfake-indexeddb) red on the base (the incident stayed a day behind), green after, red again with the\ncall in `feature.operations.js` reverted.\n\nindependent review 2026-11-30: QC-2\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "72e9773",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/72e9773167f7f03b2136753250c305e5fa6124de",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:41:10.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(visibility): a cell beyond the last read of a ray no longer reads the barrier of the next ray\n\nRoot cause (regression of the VISIB-05 fix, independent review 2026-11-29, RVV-1): in\nalturaMinimaNoCentro the barrier slot `inicio` could be `leituras + 1` for a cell whose centre lies\nbetween the last read of the ray and the reach. That slot is the first of the NEXT ray (-Infinity:\nthe cell came out seen behind any relief) or past the end of the array on the last ray (NaN: the\ncell came out as no terrain). Reachable only with fewer than 57 steps per ray (the floor of 360\nrays) and a reach that is not a multiple of the step: a lone observer under about 975 m at the\n17 m pixel, or observers of very different reaches.\n\nFix: `inicio` is held at `fim` (never past the last read); the barrier slot then covers the reads\nbefore it and the near loop reads the rest, the last read included. In every other case the index\nis the same as before (ceil((d - perto) / leitura) <= fim when fim is not held at leituras), so the\napproved numbers cannot move. The barrier is read nowhere else.\n\nProof: visibilidade-celula-no-proprio-centro.repro.test.js gains the reviewer's cases (a plain with\na 500 m wall 100 to 150 m away): reach 1,040 m with a 100 m step, 12 cells behind the wall seen on\nthe base, 0 now; reach 900 m with the 17 m step, 4 cells seen, 0 now; reach 1,000 m (multiple of the\nstep) 0 in both; and the direct call at 1,020 to 1,039 m on rays 0.5, 3.0 and 6.27 rad (0.0 m and\nNaN on the base, about 5,000 m now). Red on the base, green with the fix, negative control red\nagain. Bench (relief of the 1st CGEO), fix and base interleaved: Pico do Paraná 20 km 99.3 %,\nMorro Santana 5 km 99.9 %, Santana 900 m 99.9 % (9,303 cells), identical in both.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "7eb4cba",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/7eb4cba0272c398272dcad0e9ade821bab30615b",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:40:56.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(radio-link): read the line at the zoom the pyramid has, not at the declared maxzoom\n\nRoot cause: lerPerfilDoEnlace asked the line's reader for the source's maxzoom (a tiny step). A\nsource that declares a maxzoom above its pyramid (14 declared, tiles to 12), or none (MapLibre assumes\n22), made the reader ask tiles that do not exist: every sample came back NaN with the 3D terrain off\n(or from the camera's read with it on), and the link was computed over a profile filled from its two\nends. The step of 30 m before asked a real zoom on long links.\n\nNow the two ends are read first by lerCotasNoRelevoFino, which falls one zoom at a time to the tiles\nthat exist, and the line asks the finest zoom the ends found (twice its pixel, from the real tile\nwidth); when the ends found the declared maxzoom, the line asks it, as before. With no fine read\nwithin four zooms, the old step stays.\n\nIndependent review 2026-11-30: suspicion RR-S2, proved.\n\nProof: tests/unit/enlace-zoom-que-existe.repro.test.js, red on the base (zoom 14, profile filled from\nthe ends), green here; the production terrain declares maxzoom 12 with tiles to 12, so it read the\nsame before and after.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "7501130",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/7501130c02444626f866f7e4b4e4934b49244b9c",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:40:55.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(coverage): a computation keeps the stations it counted on, owns its workers, and starts none after it ends\n\nRoot cause, in the radio AND the radar coverage controls (the same code): each control kept the\ncomputed stations (sensors) in a Map of 16, oldest out, and decided at the start of a computation\nwhat to sweep by what was in it; a station swept and stored in the middle of the computation could\ndrop another one the same computation had counted on, and the final read threw \"Cannot read\nproperties of undefined (reading 'zoomMaximo')\" in English, with the feature on its old result and\nthe edit gone (a coverage of 16 with one range changed; two coverages of 10 and 6; three of 6 and\nonly the power of the first changed). And the workers and the \"Cancelar\" hook belonged to the\ncontrol, not to the computation: after one station failed, another still fetching its tiles started a\nworker nobody ended, and the end of one computation terminated the worker of another one.\n\nNow (new analysis_tools/cobertura-por-elemento.js, used by both controls):\n- CacheDeElementos: least recently used out, renewed on read, and a computation RESERVES its own\n  signatures, which are never dropped while it runs; beyond the ceiling the cache holds them all and\n  trims when the computation ends. The ceiling (16) is the cache's, not the tool's: a coverage with\n  more elements than the cache keeps works the same.\n- The computation reads its stations from the cache once, at its start, sweeps the others, and builds\n  its result from its OWN map of the two, never from the cache at the end.\n- abrirConta: each computation owns its workers and its cancellation; its finally closes it (the\n  cancellation rejects, so a stage waiting for tiles stops at once; its workers are terminated; no\n  worker is born for it afterwards). \"Cancelar\" cancels every computation in progress (the modal is\n  one for all).\n- A failure of the code itself (TypeError and the like) reaches the person as \"O cálculo da\n  cobertura falhou. Tente de novo. Se continuar, avise o administrador.\", never its English message.\n\nIndependent review 2026-11-30: RR-1 (grave), RR-2 (low), and the suspicion RR-S1 (proved in the code:\ntwo computations of one control; whether the screen lets them run at once was not proved, the\nprogress modal covers the screen).\n\nProof: tests/unit/cobertura-cache-em-curso.repro.test.js (the three scenarios, both controls) and\ncobertura-conta-encerrada.repro.test.js (RR-2, RR-S1, Cancelar, both controls, over a Worker double\nand the real _rodarWorker): 12 red on the base (the TypeError, two workers born after the failure,\nthe second computation hung), green here.\n\ncobertura-poligonizada-fora-da-thread.repro.test.js: the census of the call literal follows the new\nargument (the worker's computation); the order it checks, answer then seed, is the same.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "8f5a32a",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/8f5a32a029d048caca399b298ea178c5007209a3",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:39:53.000Z",
+      "author": "Maj Diniz",
+      "message": "Formulário: criado pelo \"+\" de Camadas, botão próprio na camada de coleta, .ebgeoform no montador e o registro no painel da feição comum\n\n- \"+\" de Camadas → \"Formulário de coleta…\": cria o formulário e a camada de coleta dele no mapa\n  aberto e abre o montador; a seção \"Formulários do atlas\" sai da aba Camadas.\n- A linha da camada de coleta ganha o botão \"Formulário\" (Editar, Validar, Exportar camada,\n  Relatório, Excluir formulário); o \"⋯\" fica com as ações comuns.\n- Montador: Importar (XLSForm ou .ebgeoform, no rascunho aberto) e Exportar .ebgeoform, só para\n  o Gestor; \"Substituir o rascunho\" não acusa mais chave repetida (o campo de mesma chave guarda\n  o id do rascunho).\n- O registro abre no painel da feição comum, sem botão de voltar, com as abas Formulário (versão,\n  validação e campos), Estilo e Etiqueta; a localização se edita na seção comum da feição.\n\nSuítes: frontend 31.639/31.639, backend 9.423/9.423, e2e 336/336, ajuda 113/113, lint 0.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RmSQcSV2jnEfkVgQG",
+      "sha": "020d357",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/020d3579433305aa1d8227d200903e9343af815d",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T09:39:09.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-importacao-exportacao 2026-11-30: entrega F e estilo do QGIS com commit e em revisão independente; três decisões do chefe sobre os pontos de controle\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKpLTiZFmcsT5jV1pN",
+      "sha": "a0900c6",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/a0900c6a57a2a55e3a5fe91a3cd8956c8f6d2f12",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:38:16.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(processing): the corridor's time over a bridge and its head is road time\n\nRoot cause: tempoDoEixoS treated only the bridge cells as suitable; the\nhead cells passagensPelasPontes freed from the barrier kept the forest's\ncode and ran at the 5 % floor.\n\nThe freed cells (bridge and head) are road: a step between two of them\nruns at the troop's road speed times the mean factor of their roads,\nslope ignored, as in the Deslocamento; a step with one of them takes the\nroad's factor for it.\n\nindependent review 2026-11-30: DC-1 (grave).\nProof: corredores-pela-ponte.repro, Blindada, riparian forest of 150 m\nper bank against the same valley without it: the base added 1,404 s;\nnow under 180 s.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "7d6a639",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/7d6a6399ecb5ec7435a8e370fef962ac438aa457",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:38:08.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(predicao-qbrn): keep the cloud's clock on the safe side after a recalculation\n\nRoot cause: after \"Atualizar\" the new area timed the cloud from one advance, d1 = 1.0 x wind x\ntime, while the template runs the leading edge at 1.5 x wind and the trailing edge at 0.5 x wind\n(FM 3-11.3, 5i(5), p. E-15; 5j(9), p. E-25): at the recalculation the front jumped back and the tail\nforward. From 20 to 30 km/h at 60 min (H = 30 km) the arrival at the end went from 62.0 to 74.7 min\nwith a STRONGER wind, and the proposed validity fell from 201 to 119 min, hiding the earlier area\nthat the panel said was still dangerous.\n\nThe 5l does not say how to time the cloud after the weather changes: 5l(10), p. E-38, only says\n\"calculate the arrival time of the hazard\", and 5l(4)(f), p. E-35, recalls that part of the cloud\ntravels at 1.5 times the wind \"and will, therefore, have traveled further\". So, on the safe side:\n- each step of the chain keeps where the leading and the trailing edge are along the path\n  (`frenteKm`, `caudaKm`) and the length of the path to the centre of the area (`caminhoKm`); each\n  edge runs on by its own factor of the new wind;\n- the earliest arrival at the end is never later than the earlier area said, the latest never\n  earlier (`segurarOsTempos`); the source that keeps releasing (5l(6)) keeps its own clock;\n- the proposed validity covers every earlier area still open, and closing one gives the proposal\n  back to the current area (an end somebody set stays);\n- the panel says the rule under the list of areas.\nThe original area is timed exactly as before.\n\nProof: tests/unit/predicao-qbrn-tempo-recalculo.repro.test.js red on the base (74.67 min against\n61.33 by the continuous front; validity end before the earlier area; 81.86 min when the cloud had\nreached the end at 62), green after, red again with the model reverted.\n\nindependent review 2026-11-30: QC-1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "86c3853",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/86c3853c8685590cf0b20b3f8b1ed9e83263991a",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:25:58.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(rota): a U-turn inside a leg gets the curve ceiling\n\nThe radius of each sample is the circle through the points 30 m before\nand after it along the line. In a U-turn the way back runs over the way\nout, the three points are almost in a line, and the circle is huge or\nnone: the reviewer measured no ceiling and 0 s added on a 500 m out and\nback at 60 km/h.\n\nraioPorTres now reads, when a and c lie on the same side of b (the angle\nat b below 90 degrees) and the circle is larger than a true arc with that\nangle can be (2 s / pi, 19.1 m for the half-base of 30 m), half the chord\na-c. A true arc keeps its circle: the half circle of 15 m reads 25.5 km/h\nbefore and after, and a straight road stays without a ceiling.\n\nThe approved calibration (five serras and three flat controls, owner's\naval of 2026-11-28) was recomputed with this change on the recorded\nproduction geometries: every route's rounded seconds and the four\nstretch speeds are the same (the largest change is 0.01 s, Rio do\nRastro). A 80-degree corner reads 27.4 km/h instead of 27.6.\n\nReview 2026-11-30: ROTA-INUND-5. Repro: tests/unit/rota-curvas.test.js\n(exact reversal and the reviewer's 0.1 mm case: ceiling 10 km/h, 17 s\nadded; Infinity and 0 s on ad312549f).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "da11b17",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/da11b1759b1863cf1bf92ba5cc8ffcca38601734",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:25:57.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(rota): the curve ceiling's request never takes down a ready route\n\nWith the speed table at its defaults, the trace_attributes of each leg\nexists only for the curve ceiling, but it ran under the calculation's\nsignal: its failure was forgiven only while the 15 s deadline had not run\nout (rota.service.js, `sinal?.aborted`). A /route of 12 s left 3 s for the\nqueue and the trace, and a trace that did not end in them turned the route\nthe motor had already given into a 503 \"não respondeu\". Before the ceiling,\nwith the default table, no trace was asked and the route came back.\n\nThe ceiling's request now runs under a signal of its own (sinalDoTeto):\nthe larger of PRAZO_MINIMO_DO_TETO_MS (3 s, queue included) and what is\nleft of the calculation's deadline, plus the client's close and the\nsibling's failure, never the calculation's timeout. A failure, a full\nqueue or a delay past that deadline returns the leg with the motor's time\nmarked semTetoDeCurva; only the client closing the request stops it. With\nthe table changed the time itself needs the edges, so that request keeps\nthe calculation's signal and its failure stays the 503 it was. Worst case\n15 + 3 s stays below the client's 20 s (rota-prazos.test.js pins it).\nThe deadlines are read through prazosDoCalculo(), which _paraTeste can\nshorten, so the integration test does not wait 15 s.\n\nReview 2026-11-30: ROTA-INUND-2. Repro: rota.test.js section 24 (a route\nthat used up the calculation's deadline still gets its ceiling; a trace\nslower than its own deadline returns the leg marked, never 503; a trace\n500 returns it marked and, with the table changed, the 503 of before).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "427ed67",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/427ed6708e87210b9dd748c41d1659851750cfa9",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:21:33.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(rota): say on screen when a leg's time came without the curve ceiling\n\nWhen the trace_attributes of the curve ceiling fails or runs late, the\nserver returns the leg with the engine's time and marks it\nsemTetoDeCurva: true (rota.service.js), but no frontend file read the\nfield: pernasDaResposta dropped it, the panel wrote the total \"sem\ntrânsito\" as if the ceiling had been applied (the hairpins of the Rio do\nRastro at the engine's 78 km/h), and the drag's preview and its release\ncould show different times in silence.\n\nThe feature now keeps the mark on the leg (additive: an older client\nignores it, a route saved before the field warns nothing, and a\nrecomputation rebuilds the legs, so an old mark never survives). The\npanel says which leg (\"O tempo do ponto 1 ao 2 saiu sem a redução nas\ncurvas. Refaça a rota para tentar de novo.\"), and the drag's preview adds\n\", sem a redução nas curvas\" to its time when a leg of its total has the\nmark. The legs ride whole through paste, duplicate, import, .ebgeo, KMZ\nand the sync (no code copies a leg field by field).\n\nReview 2026-11-30: ROTA-INUND-3. Repro: rota-sem-teto-de-curva.repro.test.js\n(6 cases) and one case of rota-controle-ao-vivo.test.js (preview and\nrelease of a drag), red on ad312549f.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "77bd94e",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/77bd94e86e1cee3f0fbf4881119482558a1845c1",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:20:29.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(rota): name the route's point in the far-from-road refusal and mark it red\n\nThe server refuses a point farther than 2 km from its road with 422\nPONTO_LONGE_DA_VIA and counts the point inside the stretch it received\n(rota.encaixe.js). The drawing asks only the new leg and the drag only its\nwindow, so the server's sentence said \"O ponto 2\" for the 7th point clicked\nor for point 4 of 5 dragged. The client did not know the code: the refusal\nbecame OUTRO, the chip and the toast repeated the server's sentence, and\nthe point was not drawn red.\n\nThe client now reads PONTO_LONGE_DA_VIA as a refusal of its own, keeps the\ndistance and the limit the server already sends as data (distanciaM,\nlimiteM), and words the sentence from the point after the window's shift,\nas it does for FORA_DA_AREA. pontoRecusadoDaFalha names the point of the\nthree refusals that name one point, for the drawing and for the drag\nhandle (the drag also marks FORA_DA_AREA now, which it skipped). The\nbackend already returned the index and the distance as data; no server\nchange.\n\nReview 2026-11-30: ROTA-INUND-1. Repro: rota-ponto-longe-da-via.repro.test.js\n(5 cases) and two cases of rota-controle-ao-vivo.test.js (7th point of the\ndrawing; point 4 of 5 in the drag), red on ad312549f.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "cc73078",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/cc7307857045e5908e3d239abdc75b973450f86e",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:12:49.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(visada): a released handle recalculates through the same queue as a height\n\nRoot cause: `applyHandleEdit` called `_performRecalculation` directly, outside\n`_recalcularEmFila`. A height recalculation reads the feature from the source\nwhen it starts and writes when the relief arrives; a handle released in\nbetween wrote the new endpoints first, and the height, finishing last, wrote\nits earlier copy back: the OLD endpoints returned on the map and in the store,\nwith the handle left where the person dropped it. The race predates the\nreview's fix (the 500 ms debounce had it too); the new queue only made the\npromise \"no two recalculations of the same line race\" untrue for handles.\n\nFix: the handle notes its endpoints per feature (`_pontasPendentes`, taken at\nthe start of a recalculation like the noted heights) and enters the queue: one\nrecalculation at a time, the latest entry runs with everything noted, so\nneither a later handle nor a later height runs without the dropped endpoints.\n\nReview 2026-11-30 (independent review of the fix): RVV-S1.\nRepro: tests/unit/visada-alca-na-fila.repro.test.js (slow height in flight,\nhandle released, the height finishes last), 3/3 green; the race case red on\nthe base and with the fix reverted (the two others are controls).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "809936d",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/809936d675298b0ba72bba51bb1ca63d6318e273",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:08:48.000Z",
+      "author": "Maj Diniz",
+      "message": "curso: m07 says the bridges in the Corredores and the road in the Deslocamento\n\nv5: the conferir line, the \"Bloqueios das pontes\" option and the map note; v3: the Deslocamento conferir and porque texts lose \"sem estradas\". The narration (fala) and the recorded numbers wait for the road file and a new take.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "b6242c0",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/b6242c0b078f0278a91cf4644e94b5ad5e427758",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:08:48.000Z",
+      "author": "Maj Diniz",
+      "message": "docs(decisions): the Corredores de Mobilidade with the bridge and its head\n\nAppended at the end of the diary and of the index.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "9cc4eaa",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/9cc4eaa23c009a82f42e433248b86b4605b54201",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:08:47.000Z",
+      "author": "Maj Diniz",
+      "message": "docs(wiki): the Corredores count only the bridge and its head\n\nWhy the road on land stays out (one cell wide, 15 to 90 times narrower than the escalão below), the head along the bridge's own road up to CABECEIRA_DA_PONTE_M, the 4-neighbour head, the blockages, the Taquari measure and the missing road file.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "7aef369",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/7aef369a02109020916f7f1814f78ec60b22898b",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:08:46.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: novidades line for the Corredores by the bridges\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "d010d20",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/d010d2075cd2e563b439db5b62a8fa4d39210bd6",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:08:46.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: corredores-01 skips the Cancelar button when it draws the area\n\nThe Cancelar of the cancellable algorithms also carries processing-panel__draw-btn. Not retaken: the figure waits for the analysis road file on the tile server.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "e8fdb88",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/e8fdb8857c952f60ac4aa68f1c5f4a912bc9bb6c",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T09:08:45.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: the Corredores page says the bridge and its head count, and the blockages close it\n\n\"Sem estradas\" leaves the caution. A bridge that joins two banks where the escalão below fits lets the corridor cross the river, as a chokepoint on the bridge; with forest on the bank the corridor follows the bridge's road up to that escalão's width; \"Bloqueios das pontes\" closes it. Trimmed elsewhere to stay under the 320-word ceiling.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "9f2836a",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/9f2836a382eb34426e1ff57706b059a2e655ceec",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T09:02:51.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (EBGeo, fecho da revisão do Processar): estado do projeto com ecfeeff11 e f55d58ecc, decisões de 2026-11-29 (cont. 8) e 2026-11-30 (cont. 2) com os foguetes e o setor fechados sem consulta, learnings da cacar-bugs-com-agentes em camada quente e detalhe, livro-razão\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFMTh3rhVUzJikwzqh5",
+      "sha": "04158d1",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/04158d115c0b056f02588ac8020787b6722c74bf",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T08:57:31.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(artilharia): o mínimo dos foguetes diz os dois números, sem \"a confirmar\"\n\nDecisão do chefe de 2026-11-30: as consultas ao CI Art Msl Fgt e ao GAC não\nserão feitas. O CE 5.80 fica, e a tela diz o número usado e o da ficha; a\ndireção do setor fica na quadrícula do fuso de cada peça. Texto e documentação.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFMTh3rhVUzJikwzqh5",
+      "sha": "f55d58e",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/f55d58ecc7161c9c63d886cd948d854d3d6df6e8",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T08:54:32.000Z",
+      "author": "Maj Diniz",
+      "message": "feat(processing): the bridge head follows the bridge's own road to where the escalão below fits\n\nOwner, 2026-11-29: from the bridge, the corridor may follow the bridge's\nOWN road on land, through ground that bars, up to where the escalão\nbelow fits, within a length by escalão (CABECEIRA_DA_PONTE_M: Bda 250 m,\nDE 500 m, Ex Cmp 1,500 m, the width of the escalão below; awaits the\nowner's approval). A barred road cell is entered only from another road\ncell or from the bridge; those cells leave the barrier with the bridge,\nso the head comes out in the bridge's chokepoint. Any other road on land\nstays out. The summary gains pontes.pelaCabeceira, cabeceiraM and\nondeLigam (where the bridges that join two banks are).\n\nProof: corredores-pela-ponte.repro.test.js gains three cases: riparian\nforest of 150 m on both banks, the Blindada crosses by the bridge and its\nhead in one chokepoint (red with the code of e5759a57c, green now); a\n600 m forest, longer than the 250 m head, does not open (the limit); a\nroad across a forest band away from any bridge opens nothing.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "4c55617",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/4c55617d365d1b768128897f04f459c84e475f89",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T08:48:07.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30: no learnings da retrospectiva, o blob montado sobre um ref só vale como filho desse ref (o commit da segunda obra apagou e devolveu a entrada alheia de 2026-11-30 cont. 1)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "3df4e21",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/3df4e210f9ab6bec87708ff5d2382ed0368f388e",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T08:47:40.000Z",
+      "author": "Maj Diniz",
+      "message": "test(predicao-qbrn): the accent census knows the BEM classes of the wind window\n\nThe QBRN repair writes two BEM classes in one literal as the second argument of\n`el()` (`predicao-qbrn-escolhas predicao-qbrn-vento-medido__escolhas` and two\nmore), and the census of screen texts read the two-word literal as text without\naccent. Two exceptions with the reason, as the house does for the other BEM\nprefixes. Also a blank line before the first decision entry of the Análise\nrepair, lost when the two appended ends were joined in the rebase.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "809315c",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/809315cdbe15d9d4d5a7838f115843dedf0ff944",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T08:46:33.000Z",
+      "author": "Maj Diniz",
+      "message": "Decisions: devolve a entrada de 2026-11-30 (cont. 1) do GeoPackage sem a conferência de edição, que o commit anterior apagou ao montar os índices sobre a ponta velha do remoto\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "a848cbd",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/a848cbd8375fdc63031f3756d724439f69ac4a32",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T08:45:57.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-29 (EBGeo Terreno, segunda obra na main): estado do projeto com as frentes A, B e C nos dois repositórios, a revisão de depois da obra e o achado da rampa plana; decisões do chefe de 2026-11-29 (cont. 4 a 7: sem refino no EBGeo, análise guardada, fundo do atlas no pacote, extensão .ebgeoterr, versão e devolução do formulário, limite com o fundo), com a de 2026-11-28 (cont. 3) marcada superada em parte; no learnings da planejar-mudanca-sistema, o artefato de capturas conferido por visão e o e2e paralelo que disputa o .env.development.local; livro-razão da correção das imagens\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "229b3b0",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/229b3b055dea7627040a7932d2b09316b7cdd1d8",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T08:45:46.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-importacao-exportacao 2026-11-30: revisões da importação do GeoPackage e da entrega D reprovadas, rodadas novas em curso; decisão do chefe sobre o GeoPackage sem a conferência de edição\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKpLTiZFmcsT5jV1pN",
+      "sha": "a1599c1",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/a1599c17b7e87e5da7a7a98e4701cf123b11dbb9",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T03:50:48.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-importacao-exportacao 2026-11-30: conserto de acesso \"um caminho, um dono\" na main do ebgeo_web (e6b75c78d), estado da obra reescrito (importação do GeoPackage na quarta rodada, segunda rodada da C em curso, D em revisão), decisão com o raio de explosão e dois scripts de apoio\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKpLTiZFmcsT5jV1pN",
+      "sha": "8b9aaa8",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/8b9aaa8d158b96b217de2d8486bb40fb4ea30612",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T02:27:10.000Z",
+      "author": "Maj Diniz",
+      "message": "Um caminho, um dono: a ordem das travas entre publicar e aceitar, a auditoria calada na falha e o endereço hospedado com origem\n\nAcertos do conserto do caminho de tile medidos pela re-revisão. Publicar pela OM passa a travar os pedidos de passagem do arquivo antes da trava consultiva dos caminhos, na ordem do aceite da passagem; na ordem cruzada as duas portas do mesmo arquivo se travavam em impasse. A auditoria sai numa linha limpa quando não lê o banco, sem o endereço dele nem a pilha. O endereço hospedado de vídeo e de miniatura escrito com a origem da instância é lido como o relativo. E quatro testes novos prendem o que ficava verde com o código errado: o rótulo do par do mesmo dono na auditoria, o campo do servidor tirado pela mescla do PATCH, a edição da linha antiga com a mesma fonte e o PUT do terreno.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKpLTiZFmcsT5jV1pN",
+      "sha": "7f859d2",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/7f859d243e4788a521786235e75c7c19536ca4dc",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T01:45:40.000Z",
+      "author": "Maj Diniz",
+      "message": "docs(analise): the pending-parameter header says which analyses still keep a timer\n\nOnly the flood keeps one; since decision C4 the radio link, the radio and\nradar coverages, the terrain movement and the Visibility recompute at\nonce on a confirmed value. Comment only.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "e1eb433",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/e1eb433b330b9f44caa17cac4c4d9cc9164fc729",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T01:45:39.000Z",
+      "author": "Maj Diniz",
+      "message": "curso: the m07 lessons without the sampling track and with the new QBRN wind window\n\nv1: the \"Pontos de Amostragem\" option leaves the Linha de Visada, and the\nParâmetros note says the two heights, the recompute on release or on\nleaving the field, and the \"Relevo lido\". v3: \"Tenho o vento medido\",\n\"Atualizar\", the notes and the troubleshooting line follow the window that\nasks CDM or where the wind comes from, and the earlier area kept until\nEncerrar. The Deslocamento part of v3 waits for the road file.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "3c71da2",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/3c71da2d5d2fafde8e1e21c5b036583d2be883c5",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T01:45:39.000Z",
+      "author": "Maj Diniz",
+      "message": "docs(decisions): the owner's decisions of the Análise repair, and two ledger lines\n\nSeven entries of 2026-11-29: the shared rules and the single delivery,\nthe Linha de Visada relief and track, Radar and Rádio per element, the\nRota's road snap and curve cap, the Predição QBRN wind and the 5l\nrecalculation, the Inundação's permanent water, and the Deslocamento with\nthe road (it supersedes the refusal of the road network of 2026-10-29).\nLedger: the two tests that asserted the defect, and the three wiki\nsentences the code contradicted. Appended at the end only.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "6ef21d9",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/6ef21d94ea12ad910e51474cc0088b3ae1babc14",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T01:45:25.000Z",
+      "author": "Maj Diniz",
+      "message": "docs(wiki): the Análise repair, a page for the shared relief rules and the road in the Deslocamento\n\nNew relevo-das-analises: the point read in the finest relief, the step\ntied to the pixel with the interpolated crossing, recompute on confirm\nwith \"Calculando…\", the profile chart reading the stored verdict, and the\nLinha de Visada whole (relief at length/2000, the track that left).\ncobertura-de-radar, cobertura-de-radio, visibilidade, inundacao,\npredicao-qbrn and roteamento carry the owner's decisions and the\nmeasures; deslocamento-no-terreno gets \"A estrada\" and \"As faixas\", and\nthe refusal of the road network is revoked (owner, 2026-11-27).\n\nThree sentences the code contradicted: \"oitava ferramenta\" (there are\nnine), the radar's \"pixel de uns 37 m\" at zoom 12 (about 17 m), and the\nLine's Seguir vias described as alive (it left on 2026-11-27). The radio\nplan cited classificarCobertura, removed by the repair.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "9cfaa5b",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/9cfaa5b2c9c74ef5ba2b8d7edef738aa965b9b75",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T01:45:24.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: novidades of the Análise repair, and the sections past 30 days out\n\nFive lines under 2026-11-29: Deslocamento by the road, the Predição QBRN\nwind direction, Atualizar keeping the earlier area, the Rota in the\nmountains and far from the road, and the Linha de Visada without the\nsampling track. The relief, field and recalculation fixes stay out, as\nthe rule says for defect repairs. The 2026-10-28 and 2026-10-29 sections\nleave the page by its 30-day window (the latter still said \"Deslocamento\natravés campo\").\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "2ab3a02",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/2ab3a02902b03cdeff2094bd09ef812197268788",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T01:45:10.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: the analysis figures and clips retaken after the repair\n\nRetaken by the media engine and read whole: v2-terreno-visada-01 (the\nprofile chart at rest, cut at the same point as the panel), v2-terreno-\nvisib-01, visib-exibir-01, l7-visib-02, postos-01 (the observer in the\nfinest relief and each cell at its own centre), v2-terreno-radar-01 (the\nnew \"Relevo\" row), v2-terreno-enlace-01, v2-terreno-cobradio-01,\npredicao-qbrn-01 (the new wind wording) and inundacao-01 (the level with\ntwo decimals).\n\nvisib-exibir-01 scrolls the info section back into the frame before the\nring (the sidebar was left scrolled down to Exibir and the ring fell out\nof the frame). v2-terreno-cobradio-01 computes the same station once in\nthe state and undoes it, so the clip draws from the station kept in the\ncontrol: a 20 km station now takes about 10 s and the clip came out at\n16 s, over the 15 s ceiling; the result is the same, 1.235 km2.\n\nThe Deslocamento and itinerário desenfiado media wait for the analysis\nroad file on the tile server; the Rota media wait for the backend deploy\n(the engine answers the route from recorded production responses).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "7d8388e",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/7d8388ef2f7969a309b23b05d7050874f9b9e3b4",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T01:44:56.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: the analysis tool pages follow the repair of the Análise tools\n\nLinha de Visada without the \"Pontos de Amostragem\" track and with the\n\"Relevo lido\" line; Radar and Cobertura de Rádio with each element on its\nown relief and only the changed one recomputed; Enlace with the power in\nwatts and the dBm label; Rota with the \"sem trânsito\" total, the curves in\nthe mountains and the point far from the road (warning above 200 m,\nrefusal above 2 km); Inundação's \"Sei quanto o rio vai subir\" on a lake;\nPredição QBRN with the wind direction asked (CDM or where it comes from,\ntrue or magnetic north, arrow before Calcular) and Atualizar keeping the\nearlier area until Encerrar; Deslocamento with the road as passage and\nbridge, the link to the road up to 500 m and the Rota's blockages. Every\npage stays under the 320-word ceiling.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "a513446",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/a5134465f34994860e98c19cbfd7eace44980fd0",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
     {
       "repo": "1cgeo/ebgeo_campo",
       "date": "2026-11-30T01:41:32.000Z",
@@ -199,6 +1108,33 @@
       "sha": "3097692",
       "htmlUrl": "https://github.com/1cgeo/ebgeo_campo/commit/3097692ec6355f2ffcb2a93d09acd80274e76678",
       "repoUrl": "https://github.com/1cgeo/ebgeo_campo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T00:55:56.000Z",
+      "author": "Maj Diniz",
+      "message": "test(processing): the corridors' panel mock gains the road file; the census classifies the bridges' read\n\nThe final run caught two neighbours of the bridges in the corridors:\n- corredores-no-painel.repro mocks the cover tiles module, which now also\n  gives carregarTilesDeVias (absent here, so the run is the one of\n  before), and the helpers mock gains createModernToggle.\n- leitura-do-mapa-aberto-censo: the algorithm reads the open map for the\n  blockages of the chosen layers (composed features included, as the\n  Rota's); classified with the reason.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "d6748cf",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/d6748cf0f503ee1463f65899896c3743c6410e96",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T00:51:31.000Z",
+      "author": "Maj Diniz",
+      "message": "feat(processing): the corridors read the road file and the blockages, and say the bridges\n\nThe algorithm reads the road file (carregarTilesDeVias) at the box of the\narea and, when present, the blockages of the layers chosen in the new\n'Bloqueios das pontes' section (the Rota's rule, bloqueiosDasCamadas over\nthe open map, composed features included). The texts: 'Através campo,\nsem estradas' becomes 'Do terreno, com as pontes das vias do Overture (a\nestrada é com o Deslocamento e a Rota)', or 'sem as pontes (as vias não\nestão disponíveis nesta instância)'; a chokepoint on a bridge says 'na\nponte ... sobre a água'; the warnings and the no-corridor sentence say\nwhen the bridges were not read or were closed, and a partial read.\n\nProof: corredores-pontes-no-texto.test.js, 3 cases.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "a511bc8",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/a511bc813f0c891cb58832c0bd52595c96c01799",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T00:51:29.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(processing): a bridge joins two banks in the mobility corridors\n\nOwner, 2026-11-29, option B of the road in the corridors ('só a ponte').\nRoot cause: water barred the corridor everywhere and the road file was\nnot read; between Lajeado and Estrela no corridor crossed the Taquari.\n\nA road cell over water (the Deslocamento's road file, after the Rota's\nblockages close theirs, of a class that counts for the troop) is a\nbridge. passagensPelasPontes lets it into the axis's path when, from at\nleast two groups of its land ends, a 4-connected path over passable\nground reaches where the escalão below fits; its cells leave the barrier\n(the distance is taken again) and they and the approaches are permitted\nhowever narrow. The stretch comes out as a chokepoint by today's rule\n(the section from wall to wall, the water on both sides) with ponte:\ntrue. The road on land stays out. Without the road file the run is as\nbefore and the summary says the bridges were not read (pontes.lidas).\nThe rules of the Processar campaign are untouched (chokepoint only by a\nsection under the escalão, refusal above 50 % without cover, warning of\na point moved above 100 m).\n\nProof: corredores-pela-ponte.repro.test.js, a 300 m river across a\nvalley: no corridor without the road file; one corridor with the bridge,\nits chokepoint 'na ponte' under 100 m; the blocked bridge closes it; a\nroad along the bank opens nothing. 4/4 red on the base, 4/4 green.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "1a149e2",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/1a149e2b00a358c1437a8635af7700f12bf082b5",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
     },
     {
       "repo": "1cgeo/ebgeo_web",
