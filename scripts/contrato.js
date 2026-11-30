@@ -90,6 +90,7 @@ export const authorMapping = {
   'marcelgfernandes@gmail.com': '1º Ten Marcel',
   'Ten Viana': '1º Ten Viana',
   'Viana': '1º Ten Viana',
+  'ventura': '1º Ten Ventura',
   'raulmagno': '1º Ten Raul Magno',
   'Matheus Silva': '1º Ten Alves Silva',
   'matheusalsilva98': '1º Ten Alves Silva',
