@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2026-11-29T18:38:07.502Z",
+  "lastUpdate": "2026-11-30T01:54:02.758Z",
   "repoLastUpdate": {
-    "1cgeo/ebgeo_web": "2026-11-29T18:14:34.000Z",
+    "1cgeo/ebgeo_web": "2026-11-30T00:47:10.000Z",
     "1cgeo/ebgeo_web@egbeo1.1": "2025-11-11T10:26:46.468Z",
     "1cgeo/servico_nomes_geograficos": "2026-07-26T14:30:30.000Z",
     "1cgeo/ebgeo_web_2": "2025-11-11T10:26:46.468Z",
@@ -57,7 +57,7 @@
     "1cgeo/github_dashboard": "2026-10-23T21:36:38.000Z",
     "1cgeo/pit_ia_2025": "2026-01-21T17:48:57.000Z",
     "1cgeo/autolabeller": "2026-11-10T10:06:18.000Z",
-    "1cgeo/chefe_dgeo": "2026-11-29T15:55:31.000Z",
+    "1cgeo/chefe_dgeo": "2026-11-29T23:43:40.000Z",
     "dsgoficial/curso_dsgtools": "2026-06-12T16:24:12.000Z",
     "1cgeo/ebgeo_backend": "2026-07-18T17:11:51.000Z",
     "1cgeo/ebgeo_web@integracao_backend": "2026-09-30T21:37:52.000Z",
@@ -69,7 +69,7 @@
     "1cgeo/dsg-edit": "2026-10-15T19:47:46.000Z",
     "1cgeo/ebgeo_produtor": "2026-11-27T21:00:27.000Z",
     "1cgeo/sap_master": "2026-11-09T12:17:34.000Z",
-    "1cgeo/ebgeo_campo": "2026-11-29T18:32:03.000Z"
+    "1cgeo/ebgeo_campo": "2026-11-30T01:41:32.000Z"
   },
   "repoPrivate": {
     "1cgeo/ebgeo_web": true,
@@ -126,7 +126,7 @@
     "1cgeo/ebgeo_campo": true
   },
   "stats": {
-    "totalCommits": 11337,
+    "totalCommits": 11357,
     "commitsPerYear": {
       "2024": 1513,
       "2025": 1802
@@ -136,7 +136,7 @@
       "2025": 35
     },
     "commitsByRepo": {
-      "1cgeo/ebgeo_web": 3755,
+      "1cgeo/ebgeo_web": 3764,
       "1cgeo/servico_nomes_geograficos": 29,
       "1cgeo/doc_ortoimagem": 46,
       "1cgeo/doc_topografica": 120,
@@ -173,7 +173,7 @@
       "1cgeo/ebgeo_backend": 40,
       "1cgeo/ferramentas_ebgeo": 33,
       "1cgeo/ebgeo_produtor": 94,
-      "1cgeo/ebgeo_campo": 196,
+      "1cgeo/ebgeo_campo": 204,
       "1cgeo/sap_master": 44,
       "1cgeo/0Bug_Report": 3,
       "1cgeo/server-healthcheck": 4,
@@ -183,7 +183,7 @@
       "1cgeo/dsg-edit": 79,
       "1cgeo/pit_ia_2025": 8,
       "1cgeo/autolabeller": 154,
-      "1cgeo/chefe_dgeo": 1552,
+      "1cgeo/chefe_dgeo": 1555,
       "1cgeo/fotos_aereas": 32,
       "1cgeo/l2tools": 102,
       "1cgeo/ia_vegetacao": 53,
@@ -191,6 +191,186 @@
     }
   },
   "commits": [
+    {
+      "repo": "1cgeo/ebgeo_campo",
+      "date": "2026-11-30T01:41:32.000Z",
+      "author": "Maj Diniz",
+      "message": "EBGeo Terreno, segunda obra, frente C: a análise guardada no celular, os defeitos de tela e o quem vê a meio pixel do Web\n\nO que muda (decisões do chefe de 2026-11-29; PLANO-EBGEO-TERRENO.md):\n- guardar a análise: o perfil, o traçado, o quem vê, a rota, o rádio e o pouso se guardam sozinhos quando ficam prontos (analises.ts, telas/guardar-analise.ts), cifrados como os croquis (o resultado em AES-256-GCM por chave própria; a chave e a ficha seladas pelo cofre; loja nova, banco na versão 3). A lista \"Análises guardadas neste celular\" mora nas Camadas, junto com os croquis, com o nome, a hora e o pacote, o Abrir (o painel e o desenho no mapa, sem recalcular) e o Apagar; o Ajustes conta quantas há. Teto de 50 análises e 20 MiB: a mais velha sai, com o aviso. Saem com o pacote apagado e com o Sair da conta; nada vai à rede. A leitura no toque não se guarda;\n- a cópia do visibility-sweep.model.js do EBGeo Web no 5ee487b90 (era a do 3fb63c530): o terreno lido a cada meio pixel do MDT (leituraDoPixel), e o terreno/quem-ve.ts passa a leitura como o worker do Web. O radar-coverage-sweep.model.js copiado não mudou no Web;\n- os defeitos de tela da revisão de 2026-11-29 (73 anotações: 61 consertadas, 1 já resolvida pela frente B, 11 que não se consertam, com o porquê no relatório): a escolha do destino sem a barra de baixo; o detalhe do evento em tela cheia; a folha do quem vê, da rota, do rádio e do pouso com o cabeçalho e o botão fixos; os cartões sobre o mapa sólidos; a captura pelo GPS que troca a precisão, o Desfazer e o Concluir a cada leitura e segue a linha acima do cartão; o contorno da área desenhado, vermelho quando se cruza; o ponto da captura maior; o campo de data no estilo; o que falta no formulário no pé, junto do ENVIAR, e a tela no primeiro erro; a minúscula depois dos dois-pontos em todo aviso; o pacote recusado e o instalado ditos na tela; o giro no botão tocado; o pacote já no celular sem o Baixar; Ligado e Desligado à vista; o croqui com o No mapa e a transparência separados, e o Ver só no arquivo georreferenciado; as ações da leitura em duas fileiras; o enquadramento na mancha, com a folga dos botões; o rótulo da análise por cima dos eventos, e o da zona no meio do círculo; a posição na borda de volta à vista; a mancha que sai do mapa com o painel; o perfil na geodésica do WGS 84 (uma distância só para o B) e sem o \"− 0 m\"; os textos (\"1 foto\", \"Decimal\" e \"GMS\", \"Pacotes do terreno\", \"OSM pela internet\", \"onde você está\"; a frase do .ebgeo de atlas também no núcleo, CampoPlugin.kt);\n- os testes: analises.test.mjs novo (o guardar cifrado, o teto, o pacote apagado, as regras puras e as ligações da revisão na fonte); terreno.test.mjs com a crista mais estreita que a célula e o perfil na geodésica; o e2e com o detalhe em tela cheia, o pacote já instalado, as análises guardadas (as seis contas, abrir e apagar) e o banco vazio depois de a conta sair; o e2e-fundo e o formulario.test seguem os rótulos e o aviso no pé.\n\nA prova (log da frente C no scratchpad da obra): tsc limpo; teste-app 302 testes numa rodada, 301 passando e 1 reprovado por régua minha frouxa no analises.test (o box-shadow do seletor), trocada e repetida, 9 de 9; copias-do-web inteiro passando, o visibility-sweep no 5ee487b90 inclusive; controle negativo por cópia, nove casos, todos reprovam (a cópia e o quem-ve.ts de antes, a cópia nova sem a leitura, o perfil na esfera, sem analises.ts, o resultado em claro, sem o teto, o pacote que não leva as análises, as regras da tela e a captura de antes, e as telas de antes); JVM 236 sem falha e assembleDebug; e2e no Chrome contra o simulado com o retransmissor, 65 passos (a régua da situação recusada seguiu a minúscula nova, e o e2e repetiu inteiro), e e2e-fundo 4 de 4 sem internet; capturas das 94 telas refeitas, 0 erro de console. O tempo do quem vê no Node, antes e depois, nos raios de 1, 3 e 5 km sobre o pacote de teste: 2, 10 e 11 ms contra 3, 16 e 34 ms. O APK não se publica.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "3097692",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_campo/commit/3097692ec6355f2ffcb2a93d09acd80274e76678",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_campo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T00:47:10.000Z",
+      "author": "Maj Diniz",
+      "message": "pacote-offline: o fundo do mapa no pacote e a extensão .ebgeoterr (segunda obra do EBGeo Terreno, frente B)\n\nO que muda (decisões do chefe de 2026-11-29; contrato no protocolo/PACOTE.md do ebgeo_campo, \"O fundo do mapa\"; W3 do PLANO-EBGEO-TERRENO.md):\n- o pacote leva como fundo o mapa base vetorial do mapa (o base_layer; senão o padrão do atlas; senão o da instalação; só linha ativa e pública), uma fonte vetorial por fundo-<n>.pmtiles, MVT com gzip, do zoom 10 ao 14, e o estilo, os glifos e os ícones no fundo-estilo.tar (fundo-do-pacote.js). A falta do fundo, ou de uma fonte dele, vai para faltam e o pacote sai;\n- o TileJSON se lê com ?pacote-offline=1, para a chave do cache do nginx não ser a do público, e do TileJSON só se usa o caminho do modelo, sobre a origem interna (o Martin escreve o Host do pedido);\n- o zoom 10 a 14 pela bancada: na folha 1:50.000, os zooms 8 e 9 eram 39% do fundo;\n- o arquivo passa a .ebgeoterr (a loja, a entrega, o download do Gestor), porque .ebgeo é o arquivo de atlas;\n- o escritor de PMTiles aceita a compressão dos tiles, o TAR aceita espaço no meio do nome (os glifos), e os tiles da área e o laço em ordem saem para tiles-em-ordem.js, comuns ao terreno e ao fundo;\n- o NotFoundError do pacote leva a frase pronta (censo not-found-tem-frase).\n\nA bancada (sem o EBGeo de produção ao alcance, sobre PMTiles públicos lidos por faixa e a montagem de verdade): o fundo da folha 1:50.000 pesou de 1,10 MB (Protomaps, OSM) a 4,92 MB (Overture oficial), e o da 1:100.000, de 2,12 a 20,07 MB; o teto de 15.000 km² vai de uns 145 MB a algo entre 150 e 245 MB. O limite fica; os números estão no plano, para o chefe.\n\nA prova (log da frente B no scratchpad da obra), no worktree em origin/main com o banco ebgeo_test_frenteb: pacote-offline 27 de 27 (o fundo-test novo e dois casos novos na montagem), a integração 6 de 6 (com um mapa base vetorial no catálogo e o base_layer do mapa), os censos de superfícies, leitura por visão, saídas, auditoria e not-found, e docs-integridade. Controles negativos por cópia: sem a query do TileJSON, com o host do TileJSON, sem o filtro de público e sem o base_layer do mapa, cada um reprova o seu caso.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "5ee487b",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/5ee487b9053b6aa7d928a3c1f36edfd16496abaa",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T00:46:22.000Z",
+      "author": "Maj Diniz",
+      "message": "campo: o formulário do celular na segunda obra do EBGeo Terreno (a versão anterior, a correção, a validação e o que não coube)\n\nO que muda na porta campo (decisões do chefe de 2026-11-29; MENSAGENS.md do 1cgeo/ebgeo_campo, \"O formulário de coleta\"):\n- o registro preenchido numa versão anterior grava também as respostas que a versão publicada não tem mais, no topo e no item do grupo, como o navegador, sem o nome de anexo delas (atributosDoRegistro, registro-do-campo.js); a feição segue com a versão em que foi preenchido;\n- o registro com `substitui` corrige, na mesma feição, o registro que o militar coletou no mesmo mapa e formulário (o devolvido): geometria, respostas, imagens e versão novas, a validação intacta; de outro militar, de outro mapa ou de id que não existe é DESTINO_INVALIDO, sem mudar nada;\n- o pedido novo `registros` devolve, sob demanda, a cadeia do mapa (cadeiaDeMapas, a do sync) e as entradas da validação SU, U e GU dos registros DESTE militar, pelos ids das mensagens, sem o autor (entradasDaValidacaoParaOApp); até 50 por pedido, no teto do retorno;\n- o `formularios` diz em `foraDoRetorno` o formulário que não coube no teto do retorno.\n\nA prova (log da frente A no scratchpad da obra): tests/unit/campo-registro-segunda-obra.test.js (3) e tests/integration/campo-formulario-segunda-obra.test.js (4), com o controle negativo contra o tradutor.js e o registro-do-campo.js de antes (os 5 reprovam, cada um pelo motivo: a resposta some, o foraDoRetorno não vem, `registros` é tipo desconhecido, `substitui` cria outra feição, a função não existe); os testes do módulo campo, 526 de 526; os censos unitários, 112 de 112; o censo dos campos livres, 2 de 2. O app (1cgeo/ebgeo_campo 793a65d) já fala este protocolo, e o simulado dele chama estas funções.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "ff6d1de",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/ff6d1de70c33f6488c95a6bcb04984492cd9c326",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_campo",
+      "date": "2026-11-30T00:43:08.000Z",
+      "author": "Maj Diniz",
+      "message": "EBGeo Terreno, segunda obra, frente B: o pacote offline leva o fundo do mapa e passa a .ebgeoterr\n\nO que muda (decisões do chefe de 2026-11-29; protocolo/PACOTE.md, \"O fundo do mapa\"; PLANO-EBGEO-TERRENO.md):\n- o contrato: o arquivo é .ebgeoterr, e o fundo é o mapa base vetorial do mapa, uma fonte por fundo-<n>.pmtiles (MVT com gzip, zoom 10 a 14, de fundo-1 a fundo-16) e o estilo, os ícones e os glifos no fundo-estilo.tar; o fundo.pmtiles reservado sai;\n- o app desenha o fundo do pacote sem nada da internet: pacote/fundo.ts lê o estilo do TAR de dentro (só estilo.json, icones/ e glifos/, sem subir de pasta) e o põe no mapa com o prefixo pacote-fundo-, as fontes pelo pmtiles, os glifos e os ícones pelo protocolo fundo:// (o ícone @2x que não veio cai no de 1x), por baixo dos croquis, do sombreado e do calco; o background do estilo cobre a área do pacote;\n- as Camadas ligam e desligam o fundo e dizem por que ele não abriu; a lista do pacote soma o fundo numa linha;\n- o .ebgeo de atlas escolhido no lugar do pacote volta com a frase que diz qual arquivo é qual, no navegador e no núcleo (CampoPlugin.kt, pelo nome do arquivo; o seletor do Android não filtra pela extensão);\n- o núcleo aceita os membros novos (PacoteOffline.kt), e a conferência, o nome de cada papel (conferir.ts);\n- o montador do pacote de teste põe um fundo sintético (MVT, glifos em bloco e um ícone), que o simulado serve sem mudar; e2e-fundo.mjs prova o fundo com a internet cortada.\n\nA prova (log da frente B no scratchpad da obra): tsc limpo; pacote.test 11 de 11 (5 novos) e tela.test 48 de 48; JVM PacoteOfflineTest 16 de 16 e assembleDebug; e2e-fundo no Chrome contra o simulado, sem internet (65 pedidos ao OSM cortados), 5 de 5, com o pacote real da bancada do EBGeo Web (Overture oficial em Brasília: 14 camadas, 664 feições e 6 nomes na tela). Controles negativos por cópia: o nome frouxo do fundo, o TAR de dentro sem a regra do nome, a fonte de fora do pacote e o @2x sem recuo reprovam cada um o seu caso; o MEMBROS com o fundo.pmtiles de antes reprova 7 casos da JVM. O APK não se publica.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "13e446a",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_campo/commit/13e446afe10449645d41afb2bc41fcccef5ec0ad",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_campo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_campo",
+      "date": "2026-11-30T00:42:23.000Z",
+      "author": "Maj Diniz",
+      "message": "app/src/ebgeo: as cópias do painel do registro e da validação citam o commit do origin/main de agora (1a2116b89)\n\nO conteúdo é o mesmo de a4431e58c; o cabeçalho passa a citar o commit da main do ebgeo_web em que a cópia foi conferida, a pedido do coordenador da obra. A prova: copias-do-web.test.mjs, 24 de 25 (a falha é a cópia do visibility-sweep.model.js, que o commit e64e9a163 do Web mudou, de outra obra).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "ca11b82",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_campo/commit/ca11b82ff05e8c189577f34ff3375f4bd5623025",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_campo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_campo",
+      "date": "2026-11-30T00:41:19.000Z",
+      "author": "Maj Diniz",
+      "message": "EBGeo Terreno, segunda obra, frente A: o formulário de coleta como o navegador, e o militar não perde o preenchido\n\nO que muda (decisões do chefe de 2026-11-29; PLANO-EBGEO-TERRENO.md, \"O formulário de coleta, segunda obra\"; protocolo/MENSAGENS.md, \"O formulário de coleta\"):\n- a recusa não perde o preenchido: o registro que sai fica guardado, selado, por id de mensagem, até a validação (30 dias, até 100); o Corrigir em O que eu enviei reabre o formulário preenchido, e o recusado sai do mapa do app (formularios.ts, telas/enviados.ts, ui.ts). A fila e o núcleo nativo não mudam;\n- a devolução da validação SU, U e GU chega pelo pedido novo `registros`, sob demanda e guardada para ler sem rede, com a faixa do navegador; o Corrigir do devolvido manda o `registro` com `substitui`;\n- o rascunho é um por formulário e, na versão nova, volta com as respostas que ainda cabem, com aviso;\n- os parciais pela regra do navegador, por cópia presa por teste (painel-do-registro.model.js, deep-utils.js e validacao.model.js do Web): o número digitado, o item novo do grupo com os padrões, a poda da cascata, o vazio em null, a frase do que falta com o item, o calculado pelo escopo da gravação, a escala, a marca de obrigatório e o Outro do somente leitura; a área pela régua da porta (trecho de contornoSeCruza); os anexos andam com as respostas; o formulário que não coube no retorno é avisado;\n- o EBGeo simulado chama as funções da porta campo do ../ebgeo_web (formularios-do-simulado.mjs), serve os formulários do montador do Web com os 18 tipos (fixture gerado e conferido pelo esquema do Web) e aceita só o que a porta aceita; porta e modo do vite por variável;\n- o e2e: os passos novos do formulário, o Voltar do Mapa vinculado que toca de novo (caiu 2 vezes em 3 rodadas), a frase da luz que reprovava à noite e o pacote adulterado com a extensão .ebgeoterr (pedido da frente B).\n\nA prova (log da frente A no scratchpad da obra): tsc limpo; teste-app 285 na rodada da árvore compartilhada (um caso de área com lobos que se anulam, trocado), mais o da corrida achada pelo e2e (a recusa pela VPN antes de o registro entrar na lista); formulario.test 17 de 17 e simulado-formulario 5 de 5 contra a porta do Web com a segunda obra; controle negativo: os 16 casos do formulário reprovam no app de antes (c628efb), cada um pela própria asserção, e o da corrida reprova sem a releitura da fila; JVM 236 sem falha e assembleDebug; e2e no Chrome contra o simulado, 64 passos, no worktree isolado e de novo na árvore compartilhada. O APK não se publica.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "793a65d",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_campo/commit/793a65d0cb1c2dacd1a8b3d0490359ee09cb433d",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_campo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T00:35:36.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: the Processar and Visibility figures retaken after the review\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFMTh3rhVUzJikwzqh5",
+      "sha": "ecfeeff",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/ecfeeff11f85fe67c440db05dd96ba2087afdc29",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T00:33:57.000Z",
+      "author": "Maj Diniz",
+      "message": "Painel F4b (briefing e carta), pendências do formulário e do painel, e os acertos do teste no app local\n\nPainel: slide de painel no briefing, ao vivo ou congelado pelo resultado calculado (migração\n106), com recorte tudo ou nada e o quadro ao vivo com selo; item de painel na carta, em raster\nno DPI da carta, com \"Atualizar os números\" e \"Navegar no mapa\"; \"Nova carta a partir de um\npainel\" na aba Cartas; modo Apresentar para telão (&apresentar=1), sem botões de edição nem de\ntema; quadro de mapa desenhando cada feição com o estilo do mapa principal; \"X de Y\" no\nindicador e no medidor sob filtro; detalhe com a primeira feição e \"‹ 1 de N ›\"; linha de\nfiltros fixa, que não empurra o painel; barra de rolagem no padrão do EBGeo; modelos de painel\ncom o id real do mapa; \"Datas\", zoom que volta ao desmarcar, zero não clicável, chips com o\nvalor, nome acessível das linhas.\n\nFormulário: o servidor confere as respostas do registro vindo do navegador; combinar mapas leva\no formulário; arquivo de formulário (definição só); gaveta do tablet, chip \"Coleta: «nome»\",\naviso de publicação, coordenada decimal.\n\nConsertos de dado e de acesso achados na integração: a imagem citada só por slide congelado\nnão era copiada em \"importar de outro atlas\"; o histórico mostrava o título de slide congelado\na quem não lê o mapa dele.\n\nCentral de Ajuda: seis páginas novas, sem figura por ora (roteiros prontos).\n\nSuítes: frontend 31.401/31.402 (o vermelho é corrida antiga entre limites-conhecidos-classes e\najuste-de-mapa-pergunta-pela-trava, verde sozinho), backend 9.401/9.402 (o vermelho é o\npacote-offline, de outra sessão), e2e 336/336, ajuda 113/113, lint 0.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RmSQcSV2jnEfkVgQG",
+      "sha": "1a2116b",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/1a2116b893df62dda3d2946f79c6058d6fc589df",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T00:29:39.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(store): a redone analysis brings its output, and the screen says the rocket minimum and the grid zone\n\nOn a local atlas a redone analysis came back with nothing drawn until the map was entered\nagain: the creation's second write, which derives the output, is not in the history. The\nrestore derives it in the same write. The tooltip and the output say where the CE 5.80\nminimum of three rockets is below the maker's, and the sector hint says the piece's zone.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFMTh3rhVUzJikwzqh5",
+      "sha": "be180f8",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/be180f8176be05f340ba94bfb44fbebaeaf53212",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-29T23:43:40.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-revisao-analise 2026-11-29: estado do conserto (25 commits integrados sobre a main com o Processar; Visada, Visibilidade e Deslocamento em obra), decisões do dono do dia (velocidade em estrada do DAMEPLAN, arquivo próprio de vias, relevo mais fino na Visada, Rádio, Radar, água permanente, entrega única), correção do relatório do Deslocamento (vicinal e trilha não estão no tile abaixo do zoom 14) e velocidades em estrada na wiki de trafegabilidade\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJNdruuNmpYvPFVwdk",
+      "sha": "df2389c",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/df2389c9f102494994c9b248a50eff02baf0f8e6",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-29T23:40:24.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-29 (EBGeo, revisão do Processar em d8e88d9e1): PROJECT.md fechado, decisões de 2026-11-26 e 2026-11-29, lição no learnings da cacar-bugs-com-agentes, livro-razão e a chave REVISAO_PROCESSAR_DIR\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFMTh3rhVUzJikwzqh5",
+      "sha": "699f75d",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/699f75d1c8d17d9cebc73d3aa69bfc170850d6e8",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_campo",
+      "date": "2026-11-29T23:36:33.000Z",
+      "author": "Maj Diniz",
+      "message": "PLANO-EBGEO-TERRENO.md: a segunda obra (decisões do chefe de 2026-11-29)\n\nA porta grava também as respostas da versão anterior do formulário, o app mostra a devolução da validação SU, U e GU e deixa corrigir, e a segunda obra leva os 3 incompatíveis e os 14 parciais do formulário, os defeitos de tela, o fundo e a extensão do pacote e guardar a análise.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "c628efb",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_campo/commit/c628efb28ab68094a3d4bf49427162123a9380b2",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_campo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_campo",
+      "date": "2026-11-29T23:24:38.000Z",
+      "author": "Maj Diniz",
+      "message": "PLANO-EBGEO-TERRENO.md: o fundo do mapa base no pacote e a extensão .ebgeoterr (decisão do chefe de 2026-11-29)\n\nA W3 entregou o pacote sem o fundo, que a decisão do pacote no servidor já listava; o fundo passa a ser o mapa base vetorial do atlas, recortado na área. A extensão do pacote passa de .ebgeo, que já é o arquivo de atlas do EBGeo Web e do EBGeo Desktop, a .ebgeoterr. As duas obras ficam marcadas a fazer.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "0d70f0b",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_campo/commit/0d70f0b141bdb819d9d71fd09953fc4bde4ab7b6",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_campo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-29T23:20:08.000Z",
+      "author": "Maj Diniz",
+      "message": "aovivo: o lint dos testes do som do vídeo ao vivo (f8cef6aca)\n\nTira os imports sem uso de aovivo-montagem.test.js, separa num laço próprio o assert que estava dentro de um if em aovivo-montagem-som.test.js, e confere que há qualidade antes do laço em aovivo-final-do-celular.test.js. O lint dos três passa; aovivo-montagem e aovivo-montagem-som 18 de 18, aovivo-final-do-celular 10 de 10.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "dea6c2c",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/dea6c2c8b74859be59694822a4579259d9b11a7a",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_campo",
+      "date": "2026-11-29T23:18:22.000Z",
+      "author": "Maj Diniz",
+      "message": "PLANO-EBGEO-TERRENO.md: o que vem depois das fases 0 a 5\n\nDecisão do chefe de 2026-11-29: o EBGeo não refaz a análise do celular (sai o refino em 10 m e com vários observadores), e a análise feita no celular se guarda nele, com a proposta de guardar sozinha, cifrada, numa lista. A rota que foge da vista de um ponto fica como candidata a processamento no EBGeo Web, sem decisão.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "9819b7a",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_campo/commit/9819b7a24bb39754a7196117a2739a7d76eb449b",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_campo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-29T23:06:04.000Z",
+      "author": "Maj Diniz",
+      "message": "docs(ajuda): the Processar pages back under the word ceiling\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFMTh3rhVUzJikwzqh5",
+      "sha": "d8e88d9",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/d8e88d9e150ee33cfa50bd5c817c81868586e4f9",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-29T22:55:03.000Z",
+      "author": "Maj Diniz",
+      "message": "fix(processing): a run cut by its panel closing says so, and a joined axis is always said\n\nCtrl+Z, the Desfazer button and Esc close the panel, and closing cancels a run of the\nPostos, the Região de Posição and the Corredores: it died in silence.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFMTh3rhVUzJikwzqh5",
+      "sha": "306888e",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/306888ebcd5131183f27e447363e8e0e10f5f488",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-29T22:33:46.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-29 (EBGeo Terreno, fases 0 a 5 na main): estado do projeto reescrito (commits dos dois repositórios, o que depende do chefe, o que ficou de fora); decisões do chefe de 2026-11-28 e 2026-11-29 sobre o EBGeo Terreno, com a regra de licença do APK; wiki/ebgeo, glossário e relatório TAK no estado novo; décima quinta leva do learnings da planejar-mudanca-sistema, com o contrato lido na outra ponta, a cópia byte a byte, o raster que não se lê por canvas e a licença da árvore inteira\n\nNa mesma passada, o caminho de máquina do worktree em ebgeo-revisao-analise/conserto/estado-fix-comum.md, já na main, vira o caminho relativo, porque o guarda barrava todo commit do vault.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "c18fabc",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/c18fabc0120f9f958f19777b7c23c57781eb00ad",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_campo",
+      "date": "2026-11-29T22:29:36.000Z",
+      "author": "Maj Diniz",
+      "message": "PLANO-EBGEO-TERRENO.md: regra de licença decidida e estado relido\n\nA regra de licença sai das perguntas e entra nas decisões do chefe de 2026-11-29: só licença permissiva no APK (MIT, BSD, Apache 2.0, ISC, Zlib e CC0), conferida em toda a árvore de dependências, com GPL, LGPL e AGPL fora. O status corrige a versão publicada (a 0.1.18, relida na release do dsgoficial/ebgeo_campo-app; a 0.1.19 nunca saiu). Saem do texto o que a obra desmentiu: o formulário e a captura \"sem tela\", a linha e a área do evento no lado Web, a ordem das fases como pergunta e a árvore de trabalho suja de outra frente; o risco do tamanho do pacote passa a dizer que a bancada usou calco e declividade sintéticos.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RU6tB3gccwVC9w9rP",
+      "sha": "d6fb5d5",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_campo/commit/d6fb5d571797d1400ae32c7ff85ea9f0da325a5f",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_campo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-29T22:24:11.000Z",
+      "author": "Maj Diniz",
+      "message": "docs(processing): the Processar review, its decisions, the wiki page and the Help\n\nThe wiki gets one page for the rules the Processar runs share and the why of the\ncorridors, the LPH and LPE, the battery positions and the observation posts; the\nVisibility page gets the half pixel reading and the error measured on real terrain.\nThe pdom and corridors figures of the Help still show the old labels.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFMTh3rhVUzJikwzqh5",
+      "sha": "e36116a",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/e36116a89da178cf3ea414f444547e420c01eeb1",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
     {
       "repo": "1cgeo/ebgeo_campo",
       "date": "2026-11-29T18:32:03.000Z",
