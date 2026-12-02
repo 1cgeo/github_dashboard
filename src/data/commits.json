@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2026-11-30T23:14:31.016Z",
+  "lastUpdate": "2026-12-02T07:41:50.345Z",
   "repoLastUpdate": {
-    "1cgeo/ebgeo_web": "2026-11-30T23:00:48.000Z",
+    "1cgeo/ebgeo_web": "2026-12-01T15:31:13.000Z",
     "1cgeo/ebgeo_web@egbeo1.1": "2025-11-11T10:26:46.468Z",
     "1cgeo/servico_nomes_geograficos": "2026-07-26T14:30:30.000Z",
     "1cgeo/ebgeo_web_2": "2025-11-11T10:26:46.468Z",
@@ -57,7 +57,7 @@
     "1cgeo/github_dashboard": "2026-11-30T18:20:20.000Z",
     "1cgeo/pit_ia_2025": "2026-01-21T17:48:57.000Z",
     "1cgeo/autolabeller": "2026-11-10T10:06:18.000Z",
-    "1cgeo/chefe_dgeo": "2026-11-30T23:01:48.000Z",
+    "1cgeo/chefe_dgeo": "2026-12-01T23:58:09.000Z",
     "dsgoficial/curso_dsgtools": "2026-06-12T16:24:12.000Z",
     "1cgeo/ebgeo_backend": "2026-07-18T17:11:51.000Z",
     "1cgeo/ebgeo_web@integracao_backend": "2026-09-30T21:37:52.000Z",
@@ -67,7 +67,7 @@
     "1cgeo/dsg_topology": "2026-10-04T09:47:16.000Z",
     "1cgeo/dsg_versioning": "2026-10-12T21:03:12.000Z",
     "1cgeo/dsg-edit": "2026-10-15T19:47:46.000Z",
-    "1cgeo/ebgeo_produtor": "2026-11-30T19:53:33.000Z",
+    "1cgeo/ebgeo_produtor": "2026-12-01T10:30:28.000Z",
     "1cgeo/sap_master": "2026-11-09T12:17:34.000Z",
     "1cgeo/ebgeo_campo": "2026-11-30T17:44:27.000Z"
   },
@@ -126,7 +126,7 @@
     "1cgeo/ebgeo_campo": true
   },
   "stats": {
-    "totalCommits": 11461,
+    "totalCommits": 11513,
     "commitsPerYear": {
       "2024": 1513,
       "2025": 1802
@@ -136,7 +136,7 @@
       "2025": 35
     },
     "commitsByRepo": {
-      "1cgeo/ebgeo_web": 3835,
+      "1cgeo/ebgeo_web": 3854,
       "1cgeo/servico_nomes_geograficos": 29,
       "1cgeo/doc_ortoimagem": 46,
       "1cgeo/doc_topografica": 120,
@@ -172,7 +172,7 @@
       "1cgeo/ebgeo_360": 69,
       "1cgeo/ebgeo_backend": 40,
       "1cgeo/ferramentas_ebgeo": 33,
-      "1cgeo/ebgeo_produtor": 95,
+      "1cgeo/ebgeo_produtor": 98,
       "1cgeo/ebgeo_campo": 207,
       "1cgeo/sap_master": 44,
       "1cgeo/0Bug_Report": 3,
@@ -183,7 +183,7 @@
       "1cgeo/dsg-edit": 79,
       "1cgeo/pit_ia_2025": 8,
       "1cgeo/autolabeller": 154,
-      "1cgeo/chefe_dgeo": 1580,
+      "1cgeo/chefe_dgeo": 1610,
       "1cgeo/fotos_aereas": 32,
       "1cgeo/l2tools": 102,
       "1cgeo/ia_vegetacao": 56,
@@ -191,6 +191,474 @@
     }
   },
   "commits": [
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T23:58:09.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (DSG 2028): projeto novo 01-Projects/dsg2028 com sete documentos (visão, arquitetura, motor lógico, peculiaridades, cliente, modelo interno, contrato) e o registro das 48 decisões da discussão; nove entradas nos Decisions (cont. 14 a 22), a última o contrato em seis peças com agentes por API sem MCP, regras em CQL2, faces no master, gerador em Rust e sincronismo puxado; wiki metadados-feicao e derivacao-produtos acertadas para a confiabilidade calculada na leitura desde a 0.19.0; ponteiro do SAP 4 na sistema-unico; em escrita.md 3.4.2, escolha entre tecnologias mostra antes o pedaço do trabalho que ela carrega; três linhas no livro-razão\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3TimyjH1vGWFngjRDv",
+      "sha": "ac1873a",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/ac1873a0842422d7e3ede39f9e46c7c505bbf8d5",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T20:28:52.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (radar tecnológico): rodada das três cadências, 303 candidatos fora os plugins; QGIS 4.4.0 na wiki qgis, hgeoHNOR2025 na fontes-insumos e o Dynamic World Expert em vigia na segmentacao-cobertura-ia; o radar.py regera o bundle de CA com mais de um dia (o de 2026-08-25 derrubou 14 fontes); podadas hf-datasets-satelite e hf-modelos-rs por decisão do chefe; rendimento da rodada e GH_PAT presente no learnings\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "a9e11e3",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/a9e11e3979db5bf121f59b4de6ce464c6b2b8b81",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T19:48:35.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (inventário do EBGeo Web): página nova ebgeo-web-funcionalidades com a lista plana do código da main (3dec00e8f), do dado servido ao painel de administração, uma funcionalidade por linha e por importância, com a ressalva do catálogo de produção não medido; em conventions/saida.md, lista por importância sai plana (correção do chefe); no learnings da documentar-repositorio, o fan-out de inventário com a frente de dado; mapa-conceitos e index acertados para a main única desde 2026-10-02; duas linhas no livro-razão\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "171f22a",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/171f22adbb8fa3d62619b2033365036272da2a76",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T16:36:32.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (OneAtlas): skill nova levantar-cenas-oneatlas (AOI por folha sem oceano, laguna e baía, km² geodésico, busca e escolha na página do OneAtlas, planilha de controle de download conferida célula a célula); regra de escolha do chefe na decisão (nuvem 0%, até 20°, a mais nova por ponto, exceções aceitas nas 2963-3 e na 3020-4-SO); seção OneAtlas na wiki imagens-satelite; três linhas no livro-razão (AOI com mar, fonte da água, km² em UTM)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "69c92ab",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/69c92abccc30ccb3dddc2f3f57c4ce87a230b866",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T16:32:35.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (Gravataí 1974): a decisão de 2026-07-07 que pôs a carta na folha V marcada como superada em parte pela de 2026-11-19 (SH-22-X-C-IV, MI 2971); o estado da Fonte acertado no PROJECT da qualidade-bdgex; na cruzar-fontes-sca, a articulação impressa não desempata a folha; uma linha no livro-razão\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "1061494",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/10614944f5e55b183621df2595620af62ab0ccf6",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T15:40:26.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (noite) (apresentação EBGeo): o calco corrigido pela doutrina (Pel Mort, reserva, LP/LC, travessias de assalto, GAC), decisão e linha no livro-razão; no learnings da gravar-video-ebgeo, o estado comum desenhado uma vez e importado, o cenário militar conferido na doutrina e a página que abre no celular\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "2fa9594",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/2fa9594a710ff7954af086dbe8248be53be12231",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T15:31:13.000Z",
+      "author": "Maj Diniz",
+      "message": "apresentação: revisão doutrinária do calco, calco importado entre roteiros, site no celular\n\n- Pel Mort no lugar da Bia O do 1º BI, 3ª Cia em reserva, LP/LC, duas travessias de assalto e a ponte para os elementos seguintes (calco de 18 feições)\n- recobrimento de fogos com as baterias do GAC (símbolo de artilharia) e o Pel Mort na conta, zona de ação da brigada\n- o Planejar salva o estado do calco (IndexedDB e localStorage) e os outros roteiros o restauram, sem redesenhar; VIDEO_PERFIL para bancadas em paralelo\n- página: palco fixo (não corta no celular), toque à esquerda volta e à direita avança, arrastar, aviso para girar\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "3dec00e",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/3dec00e8fded4d5ea6df4eb0ffd6a2644812181d",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T14:48:26.000Z",
+      "author": "Maj Diniz",
+      "message": "marketing: a base de geoinformação é só o EBGeo; o BDGEx não entra como base (chefe, 2026-12-01)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "f704201",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/f7042013a57559b8ade3b2138a8809dee47b2920",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T14:48:13.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (SINFOTer): a cartilha de requisitos do FAC²FTer (Vs 4) na wiki sinfoter-fac2fter, com o desenho, a geoinformação ausente, o ArcGIS como única base nomeada, onde o EBGeo entra e como um C2 o consome hoje; três decisões (contribuição à Vs 5 já, a base de geoinformação é só o EBGeo, a fronteira lacuna por lacuna); Nota Técnica em minuta e análise em ebgeo-marketing/sinfoter; uma linha no livro-razão e o gesto no learnings da extracao-documentos\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "90686ad",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/90686adfba8131444d81cef5e435ef0e7102c53e",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T14:33:06.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (cont. 13) (orçamento, PRIME): três liquidações de RPNP lançadas no SAP 3.0 (ids 191 a 193), a 2025NE000265 e a 266 fecham em zero como no SAG; decisão e, no learnings da consultar-orcamento, a NS que sobra do par de estorno\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "876edcd",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/876edcd197b63ee460da7602781fdd11ecccb251",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T14:32:09.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (cont. 13) (Mapa das OM): a carta ZSI ASI em 82 x 80 cm e 200 x 180 cm (decisão, PROJECT e o gesto de redimensionar carta no learnings da atualizar-ebgeo-dsg)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "a2ef630",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/a2ef6302e923433316b0182d36ea825e5b8598de",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T14:14:31.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (cont. 12) (orçamento, contrato de imagens): saldo por empenho medido no SAG de 2024, 2025 e 2026 (só a 2025NE000267 da HEX tem saldo, R$ 33.707,20), a liquidação de 20 OUT lançada no SAP 3.0 (id 190), a regra dos dois saldos do RPNP e a leitura do ano fechado no learnings da consultar-orcamento, decisão e linha no livro-razão\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "335a8f5",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/335a8f5562c0442e5e67ba2b2c59372dfb2251d3",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T13:37:44.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (pré-projeto UFRGS, imagens da defesa): a base de edificações do Convênio RS recontada por origem na wiki fontes-insumos (886.781 na RF1, corrige a contagem de 25 NOV), o erro próprio da extração manual e o efeito da regra de contagem na omissão, a imagem de dado para slide na wiki pecas-graficas-impressas, o caso da regra 18 da revisar-escrita descido ao detalhado e duas linhas no livro-razão\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "989dc87",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/989dc87037c2600e85aa94bf7cf5336a89ab18fc",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T13:37:00.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (cont. 9 e 10) (Mapa das OM, CCOP): ZSI do CMS em três camadas e três cópias v2 da carta, capa do atlas, nome do bloco alinhado ao 1º brasão e linha de chamada até a borda do bloco (decisões, livro-razão, PROJECT e learnings da atualizar-ebgeo-dsg)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "9e4b960",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/9e4b9603a97331fa320d1e96aa978d4d93f94994",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T13:31:48.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (EBGeo, marketing, fecho): learnings da gravar-video-ebgeo em duas camadas (a seção de 2026-11-26 vai para o detalhe, sem perda)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "608b329",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/608b329a60f0411dc17709959203974ca0fd3f13",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T13:23:19.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-marketing 2026-12-01 (cont. 3): dez ajustes na apresentação (47 slides); decisão, estado, livro-razão e learnings da gravar-video-ebgeo (360 pelo endereço, Horizonte e o Sol, dois polígonos)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "4cff300",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/4cff30079e49601596e16da2ed4c754678eeaf34",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T13:19:49.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação: 47 slides (9:01), barra de tempo em todos, 360 da usina, simbologia militar num slide, postos com duas áreas, Horizonte sem obstrução, sobrevoo a 200 m, SARP ao lado do mapa, legenda da carta dentro da moldura\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "bd8a3a2",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/bd8a3a28d1eaee93637fb4ea4f1621ecdd1f8129",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T11:12:49.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (cont. 5 a 8, EBGeo, importar e exportar): a obra parou por ordem do chefe e segue na semana seguinte; estado do projeto reescrito com as seis frentes em branches locais, a migração 107 já ocupada na main e o conserto de acesso no ar; quatro decisões do chefe (GeoPackage, cancelar da conversão, GeoPDF, método); duas linhas no livro-razão (testes a cada rodada, custo) e, em conventions, a suíte no fim da OBRA e as regras de custo da obra com agentes\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RmSQcSV2jnEfkVgQG",
+      "sha": "1ec8985",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/1ec898557c772d92615abda5019a63508c12594e",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T11:09:30.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (cont.): o release v0.4.8 do EBGeo Produtor publicado no GitHub, e a receita do release sem o gh no learnings da importar-modelo-3d\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Tzw5hAy6QYdy3ZEb3",
+      "sha": "0a8f28d",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/0a8f28d583449b1d96076fa9cafd184a438a1de3",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T11:05:12.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (EBGeo Produtor 0.4.8, feedback do treino 360): o brasão sai da foto para o nadir do visualizador, a DSG e o 1º CGEO em c9bdea445 com a migração 107 (decisão, livro-razão, wiki ebgeo-360 e learnings da importar-modelo-3d e da atualizar-dockers)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Tzw5hAy6QYdy3ZEb3",
+      "sha": "c8a6165",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/c8a61656e4bc482b179da20e91d0d87be088a468",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T10:51:49.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (cont. 3) (Migração 1º CTA): itens não empenhados de novembro prontos para o crédito\n\nProjeto requisicoes-migracao-1cta-nov: planilha do Fiscal da Migração (109 itens), reconciliação com 402 a 421-S4 e o SAG, lote de 7 requisições (R$ 359.148,48 com o desconto decidido pelo chefe) e o gerar.sh do dia da NC. requisitar-sped ganha sped_lote_molde.js (molde = requisição numerada mais recente da S4, NC preenchida, cria, relê e prova o anexo; refez a 420-S4 byte a byte) e sped_baixar_assunto.js. Leva junto o que a sessão de 2026-11-16 (cont. 8) da mesma obra deixou fora do git: estado do projeto de outubro, resultado.json, a seção de learnings e a recusa de assunto com \\r no sped_criar.js.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "9b7b85e",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/9b7b85e9b976d04452d882a3c3e0adbc51563424",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T10:32:38.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-marketing 2026-12-01 (cont. 2): a fala sai da apresentação publicada e entra o cronômetro (decisão do chefe e estado do projeto)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "e895a0d",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/e895a0d1491004b1c50b722eba48a6be8407ca99",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_produtor",
+      "date": "2026-12-01T10:30:28.000Z",
+      "author": "Maj Diniz",
+      "message": "360: a máscara da \"câmera nova\" se chama Viatura (Insta360 Pro 2) (o chefe, 2026-12-01)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Tzw5hAy6QYdy3ZEb3",
+      "sha": "b86cfba",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_produtor/commit/b86cfbae21147973d63fa96cda5e1d56b86c6c02",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_produtor"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T10:30:14.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação: a fala sai da página publicada (sem o modo N) e a barra de baixo ganha o cronômetro\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "c9bdea4",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/c9bdea445b718b79ac644ad48b2c1d3db6a94bd7",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_produtor",
+      "date": "2026-12-01T10:28:48.000Z",
+      "author": "Maj Diniz",
+      "message": "0.4.8: o estúdio do ebgeo_web c0aa399 (o diálogo com estilo, mover a foto, o brasão no nadir) e as provas pela tela do feedback do treino 360\n\n- app/src/renderer/estudio recompilado do ebgeo_web c0aa399\n- e2e do 360: a linha de referência medida contra o eixo relido do disco (e o Ctrl+Z que a desfaz), cortar a ligação de sequência, a biblioteca, o operador da lista, o diálogo de \"Aplicar a todas\", mover a foto no mapa do projeto e a marca do brasão\n- e2e da conta: o administrador envia escolhendo a OM, e o item entra como OM\n- o teste de mover a foto compara na resolução gravada (1e-8 grau)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Tzw5hAy6QYdy3ZEb3",
+      "sha": "07a6bd1",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_produtor/commit/07a6bd17f4f66c1055174967f451a9129e1603bc",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_produtor"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T10:26:20.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (EBGeo, marketing): apresentação em 8:56, Postos de Observação, curvas nas aberturas; learnings da gravar-video-ebgeo (reduzir tempo medindo fala contra vídeo, página de decisão que volta para cá, cortes por trecho, fim do algoritmo do Processar) e livro-razão\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "dd6ee59",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/dd6ee59df7c097a0f8bad1aedf4ac6ef8b9531e5",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T10:24:01.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-marketing: curvas sutis com o texto\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "19efb15",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/19efb15b5c298e794a322f8222d83d25de109b39",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T10:22:59.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação: as curvas ficam sutis quando a marca entra, e nas aberturas se desenham já sutis\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "9cb156f",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/9cb156fd3c154fa705f2ca22be1440514204f18e",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T10:19:38.000Z",
+      "author": "Maj Diniz",
+      "message": "360: o brasão no nadir, o diálogo da calibração com estilo e em português, e mover a foto no estúdio do Produtor (feedback do treino 360 de 2026-11-30)\n\n- brasão: coluna sv360.projects.brasao_nadir (107, aditiva), o importador do pacote grava e relê a marca, o metadado da foto leva brasaoNadir, e o visualizador público e o da calibração desenham a calota do brasão na cena, fora da esfera calibrada (street_view_tool/brasao-nadir.js)\n- vendor do pacote do ebgeo_produtor 151504a (o campo brasao_nadir no esquema)\n- calibração: calibracao.css importa modals-redesign.css (o showConfirm saía cru) e o diálogo de lote diz \"giro horizontal\", \"inclinação\", \"rolagem\"\n- mapa do projeto: \"Mover a foto\" quando a API oferece (PODE_MOVER_FOTO, verdadeiro só no estúdio do Produtor; falso aqui, sem rota no servidor)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Tzw5hAy6QYdy3ZEb3",
+      "sha": "c0aa399",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/c0aa399216b82cce0298e53977ce333f5ad16962",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T10:17:39.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-marketing: curvas nas aberturas de tópico (2e24fdf)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "1b85cab",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/1b85cab51b41ba9a699b581fc547d2260ebdc3dd",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T10:16:13.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação: curvas que se desenham nas aberturas de tópico; sem curvas na pilha, no acervo, na grade e na comparação\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "f08b5c6",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/f08b5c6910a21706d0d35cf87a8ded082061684d",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_produtor",
+      "date": "2026-12-01T10:13:42.000Z",
+      "author": "Maj Diniz",
+      "message": "360: o feedback do treino de 2026-11-30 (o envio do administrador, o operador da lista, cortar a ligação, a biblioteca e a edição da máscara, a linha de referência, mover a foto na calibração, o brasão no nadir)\n\n- envio: o administrador manda destino om na criação do envio tus (o EBGeo recusava com \"Informe a OM do envio\"); sem OM nada sai; o EBGeo simulado segue a regra real\n- máscara: \"Aplicar a máscara\"; biblioteca desta máquina (salvar com nome, o mesmo nome substitui, apagar); o editor abre o desenho da biblioteca, da exceção ou do projeto\n- o brasão sai da pirâmide e vira brasao_nadir no projeto e no manifesto (o EBGeo o desenha no nadir verdadeiro)\n- preparação: clicar na ligação de sequência com Ligar corta a faixa; linha de referência (desenhar, importar GeoJSON, encaixar dentro da tolerância)\n- calibração: mover a foto (posicoes no arquivo da faixa, até 300 m, só o dono), com as setas e a trilha novas no pacote\n- tela do projeto: o operador escolhe o nome na lista da divisão\n- a conferência do 360 decodifica a miniatura\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Tzw5hAy6QYdy3ZEb3",
+      "sha": "151504a",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_produtor/commit/151504a7c25f5275812f84f6bcd2b32bb5bd934c",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_produtor"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T09:58:03.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-marketing 2026-12-01 (cont. 1): apresentação reduzida para 8:56 e Postos de Observação no lugar da Luminosidade (decisão do chefe e estado do projeto)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "1ee0de4",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/1ee0de41cd383c5f227b2392f23402faa57fdd4e",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T09:56:38.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação: reduzida para 8:56 (falas enxutas, cortes sem acelerar, sai Medidas e coordenadas) e Postos de Observação no lugar da Luminosidade\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "3fe18b7",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/3fe18b7fc2f95ea00c3b230026ec50994f253abc",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T09:28:11.000Z",
+      "author": "Maj Diniz",
+      "message": "Análise do tempo: botão para copiar a seleção e as marcações guardadas no navegador\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "5cce0fb",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/5cce0fb1d34f61b1baef2399cb15b3f1bab7024e",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T09:17:58.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação de 10 minutos: página de análise do tempo, slide a slide, com as ações para chegar a 9 minutos (nada muda na apresentação)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "78631a7",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/78631a7b8c48aacf169c877b77b11fec07f4357e",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T09:00:49.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-marketing: recobrimento de fogos só com a primeira parte (17aded8)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "9333731",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/9333731f602895d82d8bd35ad56797f245a01b5b",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T08:59:39.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação de 10 minutos: o recobrimento de fogos fica só com a primeira parte (o mosaico e a faixa sem apoio)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "45f1902",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/45f1902acde4f7c7606e9a158abb5db0058afae9",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T08:55:13.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-marketing: a lupa sobre o resultado foi descartada (1º DEZ)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "010388c",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/010388ccc66ac928f315b0fe85174c061b26e81a",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T08:55:02.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação de 10 minutos: a lupa sobre o resultado foi descartada pelo chefe\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "e081275",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/e081275a9ed041f8300a445fb77ad229953577fe",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T08:46:35.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-01 (EBGeo, marketing): recobrimento de fogos refeito e curvas a partir da marca (decisão do chefe, estado do projeto e learnings da gravar-video-ebgeo: cena por ensaio da conta, clone no store com ORBAT, arraste de símbolo)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "6d48927",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/6d4892757b104229675a40afc1155c9a6f8f5624",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T08:44:09.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação de 10 minutos: recobrimento de fogos refeito (grupo de quatro baterias, a lacuna que fecha quando a 155 avança) e curvas de nível só a partir do slide da marca\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "7c91dee",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/7c91deee94fb877d08caf2f70aff1eb603158ab6",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T02:31:35.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (cont. 26, EBGeo, marketing): entram o endereço digitado e a pilha que se funde; saem a barra do custo e o voo (decisão do chefe e estado do projeto)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "7932001",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/793200178578fb000d800b0f88daebab22066983",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T02:29:57.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação de 10 minutos: entram o endereço digitado no fecho e a pilha que se funde; saem a barra do custo e o voo\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "168b65a",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/168b65ab1632c2fc84bb3a4c04ca53424b76ed4b",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T02:17:00.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (cont. 25, EBGeo, marketing): apresentação com pré-carga, miniaturas leves e modo sem rede, fecho sobre a carta e curvas de nível no fundo; efeito novo só entra por vídeo curto aprovado (decisão do chefe, livro-razão e learnings da gravar-video-ebgeo e da medir-desempenho-web)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "3d22775",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/3d227750f080012c593215020ebcade33a8938d8",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T02:13:30.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação de 10 minutos: quatro efeitos em prova (endereço digitado, barra do custo, pilha que se funde, voo do Brasil ao Jacuí), desligados até o aval\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "7b562fb",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/7b562fb26f36d39eb8959c95b5a6fc2b91405f40",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T01:56:29.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação de 10 minutos: vídeos sem travar pela rede, fecho sobre a carta, curvas de nível no fundo\n\n- Pré-carga de toda a mídia na memória e no cache, miniaturas leves (960 x 540) e service worker para abrir sem rede; a 10 Mbit/s, de 72 s para 3,4 s de vídeo parado, e as grades de miniaturas passam a andar (medir_rede.mjs, conferir_offline.mjs)\n- Slide 49 sobre a carta do exemplo, sob o verde translúcido\n- Curvas de nível do Jacuí (Copernicus GLO-30) no fundo dos slides verdes, desenhando-se no slide da marca\n- demo_efeitos.py: vídeo curto de cada efeito em prova, para aprovação antes de entrar\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qy8MGRCLttuhV1t1W",
+      "sha": "151bacc",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/151bacc2099493b144fb8c822e51e13a60c68a50",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T00:49:46.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação de 10 minutos: a encenação do roteiro descreve o desenho que está no ar\n\nA seção \"A encenação\" do roteiro.py (que sai no ROTEIRO.md e na página de\nleitura do roteiro) ainda descrevia o desenho em tela cheia, que o chefe\nreprovou. Passa a descrever o que vale: a janela, o clique por slide, a\nabertura por tópico, a janela que se multiplica, a barra de baixo.\n\nO DECISOES.md ganha, no alto, o mapa dos arquivos: a fonte (roteiro.py), o\nroteiro em Markdown (ROTEIRO.md), o código que gera os slides\n(montar_pagina.py) e o resto da esteira.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLmvPorfwHvAAu5KeV",
+      "sha": "bf17641",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/bf17641bc55882d6b50517d5189166d6374de0a3",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-01T00:45:13.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (cont. 24, EBGeo, marketing, fecho da sessão): apresentação com 49 slides no ar, estado do projeto reescrito para quem continua, decisão do chefe, três linhas no livro-razão (giro gravado em tempo real apesar da regra, efeito refeito de memória, ritmo de um clique por slide) e, no learnings da gravar-video-ebgeo, o quadro a quadro em qualquer visor, a animação contínua a 60 quadros por segundo e o efeito copiado do código antigo\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLmvPorfwHvAAu5KeV",
+      "sha": "c6266a4",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/c6266a44b929b8604f6ff86a165dcfdb61c0967e",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-01T00:42:48.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação de 10 minutos: 49 slides, com as miniaturas voando e os vídeos lisos\n\nSexta rodada do chefe, sobre a versão publicada de 50 slides:\n- atrasos menores nas sequências que andam sozinhas (AUTO); a enchente e as\n  duas frases da abertura viram um slide, que escurece sozinho (ESCURO_EM);\n- na transição para uma fileira de miniaturas, cada miniatura nasce do\n  tamanho e no lugar da janela e voa para a sua posição, como na versão de\n  15 cenas (os quatro produtos e a grade das oito análises);\n- o modelo 3D e a fotografia 360° passam a ser gravados quadro a quadro; no\n  3D cada quadro espera os ladrilhos, com a qualidade do visor apertada só\n  na tomada;\n- a QBRN sai a 60 quadros por segundo (SESSENTA, no clipes_novos.py): a\n  captura vinha lisa e o tranco nascia na conversão para 30;\n- o Horizonte é uma sequência só: rec-1a (o clique) e rec-1b (o giro), da\n  mesma rodada e com a emenda conferida byte a byte, juntadas em\n  rec-1-horizonte.mp4;\n- a oitava análise são os pontos dominantes (apres-dominantes.mjs), e a\n  grade passa a ter uma miniatura por slide de análise;\n- sai o slide do modelo 3D da usina; \"Depende de um fornecedor estrangeiro.\"\n\nPublicada em dsgoficial/ebgeo-apresentacao (eb26bd9). O DECISOES.md traz o\nestado final da sessão de 30 NOV e o que ficou em aberto.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLmvPorfwHvAAu5KeV",
+      "sha": "bdff4c8",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/bdff4c8f81336624a0c5848c37a50d170f830422",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-11-30T23:26:09.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-11-30 (cont. 23, EBGeo, marketing): apresentação com 50 slides, um clique por slide, sem os slides de permissões, de comentários e \"um calco só\"; estado do projeto e decisão do chefe\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLmvPorfwHvAAu5KeV",
+      "sha": "bffce99",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/bffce992ead223e1ae3fd8623e9253a8cba2ba6d",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-11-30T23:25:01.000Z",
+      "author": "Maj Diniz",
+      "message": "Apresentação de 10 minutos: 50 slides, um clique por slide\n\nQuinta rodada do chefe, sobre a versão publicada de 55 slides:\n- as partes de dentro de um slide entram sozinhas, com um atraso pequeno\n  (AUTO, no montar_pagina.py): a segunda frase da abertura, os dois pontos\n  do problema, a pilha com \"Tudo no mesmo mapa\" e os selos, o acervo e a\n  comparação. Um clique é sempre um slide;\n- saem os slides de permissões, de comentários e \"um calco só\"; o ponto no\n  alto do morro e o Horizonte viram um slide, com os dois vídeos em seguida;\n- a folha da ortoimagem da pilha passa a ter o enquadramento das outras\n  três (apres-folha-analise.mjs fotografa as duas na vista do calco);\n- a QBRN vai em velocidade real: com as partículas do vento, a aceleração\n  aparecia como tranco;\n- o \"O que se faz\" sai das aberturas de tópico e do alto das janelas; os\n  nomes dos passos na abertura passam a animar todos; o fecho diz\n  \"Acessível via EBNet.\"\n\nPublicada em dsgoficial/ebgeo-apresentacao (ver o commit de lá).\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLmvPorfwHvAAu5KeV",
+      "sha": "585075b",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/585075b2e8c0cf5f1e91c66c890530581c188483",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
     {
       "repo": "1cgeo/ia_vegetacao",
       "date": "2026-11-30T23:02:27.000Z",
