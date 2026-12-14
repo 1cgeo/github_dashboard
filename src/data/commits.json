@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2026-12-13T01:55:42.298Z",
+  "lastUpdate": "2026-12-14T01:40:39.073Z",
   "repoLastUpdate": {
-    "1cgeo/ebgeo_web": "2026-12-12T22:29:41.000Z",
+    "1cgeo/ebgeo_web": "2026-12-14T00:44:32.000Z",
     "1cgeo/ebgeo_web@egbeo1.1": "2025-11-11T10:26:46.468Z",
     "1cgeo/servico_nomes_geograficos": "2026-07-26T14:30:30.000Z",
     "1cgeo/ebgeo_web_2": "2025-11-11T10:26:46.468Z",
@@ -25,7 +25,7 @@
     "dsgoficial/EBGeo": "2026-04-14T13:47:15.000Z",
     "1cgeo/prototipo_busca_llm": "2025-11-11T10:26:46.468Z",
     "1cgeo/prototipo_colaboracao_tempo_real": "2025-11-11T10:26:46.468Z",
-    "1cgeo/controle_acervo": "2026-12-12T19:00:02.000Z",
+    "1cgeo/controle_acervo": "2026-12-13T21:34:10.000Z",
     "1cgeo/ferramentas_acervo": "2025-11-11T10:26:46.468Z",
     "dsgoficial/pto_controle": "2026-07-30T11:36:04.000Z",
     "dsgoficial/servico_autenticacao": "2026-07-25T12:26:44.000Z",
@@ -57,7 +57,7 @@
     "1cgeo/github_dashboard": "2026-11-30T18:20:20.000Z",
     "1cgeo/pit_ia_2025": "2026-01-21T17:48:57.000Z",
     "1cgeo/autolabeller": "2026-11-10T10:06:18.000Z",
-    "1cgeo/chefe_dgeo": "2026-12-12T22:29:20.000Z",
+    "1cgeo/chefe_dgeo": "2026-12-13T22:49:59.000Z",
     "dsgoficial/curso_dsgtools": "2026-06-12T16:24:12.000Z",
     "1cgeo/ebgeo_backend": "2026-07-18T17:11:51.000Z",
     "1cgeo/ebgeo_web@integracao_backend": "2026-09-30T21:37:52.000Z",
@@ -126,7 +126,7 @@
     "1cgeo/ebgeo_campo": true
   },
   "stats": {
-    "totalCommits": 12511,
+    "totalCommits": 12559,
     "commitsPerYear": {
       "2024": 1513,
       "2025": 1802
@@ -136,7 +136,7 @@
       "2025": 35
     },
     "commitsByRepo": {
-      "1cgeo/ebgeo_web": 4420,
+      "1cgeo/ebgeo_web": 4456,
       "1cgeo/servico_nomes_geograficos": 29,
       "1cgeo/doc_ortoimagem": 48,
       "1cgeo/doc_topografica": 121,
@@ -155,7 +155,7 @@
       "dsgoficial/EBGeo_Desktop": 147,
       "1cgeo/prototipo_busca_llm": 26,
       "1cgeo/prototipo_colaboracao_tempo_real": 20,
-      "1cgeo/controle_acervo": 714,
+      "1cgeo/controle_acervo": 717,
       "dsgoficial/pto_controle": 48,
       "dsgoficial/servico_autenticacao": 14,
       "dsgoficial/servico_edicao": 20,
@@ -183,7 +183,7 @@
       "1cgeo/dsg-edit": 80,
       "1cgeo/pit_ia_2025": 8,
       "1cgeo/autolabeller": 154,
-      "1cgeo/chefe_dgeo": 1797,
+      "1cgeo/chefe_dgeo": 1806,
       "1cgeo/fotos_aereas": 32,
       "1cgeo/l2tools": 102,
       "1cgeo/ia_vegetacao": 67,
@@ -191,6 +191,438 @@
     }
   },
   "commits": [
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-14T00:44:32.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: a 7ª figura (wfs-catalogo-mapeamento-01) e a leitura dos campos do WFS que dizia 0\n\nA figura mostra o formulário Cadastrar WFS da sub-aba Externa, sem campo\nde usuário nem de senha, depois de Ler os campos do serviço. A nota conta\n6 campos lidos e as quatro listas estão escolhidas: Campo do SIDC, Campo\nda afiliação, Campo identificador e Campo do instante. A <Figura> da\npágina saiu do comentário e o MIDIA_A_CAPTURAR ficou vazio. A seção\n\"Figuras da Ajuda que faltam\" do DEMANDAS-FORA-DA-DSG.md diz isso.\n\nO serviço não existe no banco descartável, e um servidor local da tomada\nnão serve: o backend recusa WFS em loopback até para um nome da lista de\nservidores internos (wfs.busca.js). A tomada serve a resposta de\nPOST /wfs/admin/campos por rota. O corpo é a DescribeFeatureType da\ntomada, no formato do GeoServer, lida pelo lerDescricaoDaCamada do\npróprio backend.\n\nConserto (campo-do-wfs-externo.js): o botão Ler os campos do serviço\ndizia \"0 campos lidos\" contra o servidor real. O apiClient._request já\ndevolve o data da resposta, e a leitura pedia .data de novo. O teste\nunitário novo usa o _unwrap real do cliente e reprovava no código de\nantes (\"0 campos lidos\").\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFHp8kuBfC6akGt8svy",
+      "sha": "3c32f3e",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/3c32f3e352783683292f2a440a2862b415512beb",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-14T00:44:22.000Z",
+      "author": "Maj Diniz",
+      "message": "estilo: o botão segmentado quebra o rótulo em linha em vez de cortar\n\nNo painel de estilo do Risco geo-hidrológico, com a cor Desastres (Atlas),\nos botões \"Desastres (Atlas)\" e \"Desabrigados e desalojados\" saíam\ncortados na largura da barra lateral. Todos os botões do grupo têm a\nmesma largura, o texto ficava preso numa linha (white-space: nowrap) e o\ngrupo corta o que passa da borda.\n\nEm .recon-estilo__segmento (css/reconhecimento.css), o rótulo agora quebra\nem linha: white-space: normal, overflow-wrap: break-word, line-height 1.2,\ntexto centrado e 4 px de respiro vertical. O rótulo de uma linha não muda\nde altura, porque a altura mínima de 36 px e de 44 px continua a mesma.\n\nMedido antes e depois pelo motor, nos painéis que partilham a classe,\nsem corte nem mudança de tamanho:\n- estilo das Estações hidrometeorológicas (23 segmentos);\n- painel da estação (13 segmentos);\n- estilo do dado, Moldura 1:50.000 (21 segmentos).\n\nO teste é e2e-ui/segmentado-sem-corte.spec.js: nenhum segmento do painel\ndo risco com o Atlas ligado tem scrollWidth maior que clientWidth. Ele\nreprova no código de antes nomeando os dois rótulos, e reprova de novo\ncom white-space: nowrap devolvido à regra.\n\nA figura atlas-desastres-01 foi refeita com os rótulos quebrados.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFHp8kuBfC6akGt8svy",
+      "sha": "05f2fa0",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/05f2fa0d5e0e856de6789bd69fa4307ad4d10c99",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-14T00:16:01.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: as seis figuras que faltavam, feitas pelo motor, e as páginas liberadas\n\nSeis tomadas novas em ajuda/roteiros/tomadas/, com as entradas no lote\nmidia-a-capturar.json, as <Figura> descomentadas e as páginas fora do\nMIDIA_A_CAPTURAR (fica só cadastrar-um-wfs-no-catalogo):\n\n- efeitos-do-obstaculo-01: a linha de obstáculos e os quatro efeitos\n  desenhados pela tela, com o símbolo conferido no store.\n- efetividade-de-emprego-01: o painel com a rajada até 40 km/h e as 77\n  células do centro-leste do RS; o vento vem da produção.\n- atlas-desastres-01: a cor Desastres (Atlas) da camada do CEMADEN, com a\n  legenda das cinco faixas; o Atlas é servido de uma pasta local\n  (AJUDA_ATLAS_DE_DESASTRES), e a malha e a situação vêm da produção.\n- tabela-sem-coordenadas-01: a janela Ligar a uma tabela e o aviso dos\n  pares.\n- publicar-no-catalogo-01: a confirmação com a caixa de ciência marcada,\n  sem publicar.\n- l7-aero-01: a aba Aeronáutico sobre o Rio, com o METAR, as seções\n  recolhidas e a sondagem do Galeão com o Skew-T, lida pelo modelo com\n  {datahora} (a da hora sinótica mais nova publicada).\n\nlib/da-producao.mjs repassa à produção os GET de /api/v1/<prefixo>, com\ncache em disco no .cache do motor. As respostas grandes (a malha municipal)\nnão cabem em gravada versionada.\n\nProva: as seis com --determinismo dão 0,000% de pixels diferentes; o build\nda Ajuda e o npm run ajuda:test (120 de 120) passam.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFHp8kuBfC6akGt8svy",
+      "sha": "20f945f",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/20f945f2b365ce5738f9b5d63ffa12701d0cada1",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T23:56:14.000Z",
+      "author": "Maj Diniz",
+      "message": "sondagem: a estação sem lançamento responde 404 na fonte desde 2026-12-13, e vale como resposta, não falha\n\nA Universidade de Wyoming passou a responder 404 com \"Unable to retrieve the data for <id> at <hora>\"\nonde em 2026-12-10 respondia 400 (medido de dentro do servidor da DSG em 2026-12-13: 83971 sem\nlançamento, 82022, 82332 e 83746 com sondagem). O coletor e o leitor aceitavam só o 400, e a estação\nsem lançamento virava falha da fonte. Os dois status valem agora (SONDAGEM_SEM_LANCAMENTO); a fonte\nfalsa do teste de integração responde o 404 de hoje, e um teste novo cobre o 404 e o 400.\nControle negativo: com só o 400, dois testes reprovam (pass 10, fail 2).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFHp8kuBfC6akGt8svy",
+      "sha": "792c1bc",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/792c1bc998fb085323127c2b6d232990e35d9f02",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T23:51:54.000Z",
+      "author": "Maj Diniz",
+      "message": "WFS só aberto: sai todo o suporte a usuário e senha (decisão do chefe, 2026-12-13)\n\nO serviço que responde 401, ou 403 com WWW-Authenticate, é recusado nas duas portas com 422\nWFS_AUTH_REQUIRED e a frase de que o EBGeo lê só WFS aberto (FRASE_WFS_FECHADO); nenhum pedido\nleva Authorization. Saem o passo de usuário e senha do WFS por endereço e os POST de capacidades e\nfeições (fe0c8485a), a credencial do catálogo com a cifra em repouso e a chave\nWFS_CHAVE_DA_CREDENCIAL (b8d5884cd e a parte da credencial de e935410c3), as rotas GET, PUT e\nDELETE da credencial e os campos do formulário. O bloco wfs da linha e a leitura dos campos\n(/wfs/admin/campos, agora só endereço e camada) recusam usuário e senha. O mapeamento com SIDC,\nafiliação, identificador e instante e a lista de servidores internos ficam. Sem migração.\n\nCláusula 2.23 reescrita sem a senha, vigente; wiki wfs-por-endereco, deploy-backend e\ncamadas-externas; Ajuda (imagem-por-endereco, cadastrar-um-wfs-no-catalogo, e a linha \"WFS com\nsenha\" sai das Novidades); decisão de 2026-12-13 que supera as de 2026-12-11 e 2026-12-12;\nDEMANDAS sem a chave no deploy e sem o aceite de WFS com senha; censos ajustados.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFHp8kuBfC6akGt8svy",
+      "sha": "d1d8af2",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/d1d8af2d6b81925e6a67f6bf4b8e9f47ebd49103",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-13T22:49:59.000Z",
+      "author": "Maj Diniz",
+      "message": "RT 1º CGEO 2028 passa a 18/2026 e o Calco Comum fica com o 17 (chefe, 2026-12-13); o PROJECT do intercâmbio FAC2FTer registra o calculadoEm corrigido (ebgeo_web 39cccd283, branch calco-comum-pasta) e fecha os dois itens abertos\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn",
+      "sha": "d12a035",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/d12a03529a2563767ba7892358cfa749c08d3cf4",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T22:47:59.000Z",
+      "author": "Maj Diniz",
+      "message": "Calco Comum: o calculadoEm da declinação magnética sai com hora e fuso, e a suíte passa no próprio esquema\n\nDecisão do chefe da DGEO, 2026-12-13. O validador avulso de calco_comum/ achou o analises.calco.json\nda suíte reprovando no esquema do código: a declinação gravava o calculadoEm só com a data, contra o\nRT A.7. O mapeador passa a gravar o início do dia em Brasília (2026-12-10T00:00:00-03:00); o dia\nsegue em parametros.calculationDate, e o leitor segue aceitando a data só para os calcos antigos.\n- A suíte regenerada muda só essa linha; as cópias de calco_comum/ junto.\n- O validador avulso deixa de aceitar a data só (era aviso) e a suíte passa pelo esquema sem\n  exceção; README, Anexo C e CHANGELOG atualizados, com o RT já corrigido na Tabela C.1 e na C.1.\n- Caso novo em calco-analises.test.js, que reprova o mapeador antigo.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn",
+      "sha": "39cccd2",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/39cccd283a1ecccdb5f04d2833c5412034491f6c",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-13T22:39:56.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-13 (Calco Comum): a pasta calco_comum/ do ebgeo_web na branch calco-comum-pasta (fd8d3c0fc), fora da main até a sessão do deploy liberar; a decisão (código como fonte, registro 1.1 só proposto, JSON-LD mantido para a pasta) e o RT apontando a pasta; o PROJECT com o que fica aberto; na subwiki o esquema que nenhum teste aplica à suíte, o pior caso que não mudou o arquivo e a cópia sem fim de linha; uma linha no livro-razão (fonte-do-vault-ignorada, recorrência)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn",
+      "sha": "956f3f3",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/956f3f33d68674ee4880db52ea6cd3a19c07cabd",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T22:32:29.000Z",
+      "author": "Maj Diniz",
+      "message": "calco_comum/: a pasta do perfil Calco Comum (RT 17/2026), com a especificação, cópias geradas e o validador avulso\n\nDecisão do chefe da DGEO, 2026-12-13: a pasta é a documentação e as cópias do perfil, e o código do\nfrontend segue sendo a fonte.\n- especificacao/: os anexos A a E do RT em markdown, com o \"meio digital\" apontando os arquivos da\n  pasta e notas de conferência contra o código; CHANGELOG com perfil e registro separados, o\n  registro 1.1 só proposto (86 siglas em vez de 75, 19 processamentos em vez de 9) e a tabela de\n  promoções vazia; ontologia/ com o Anexo E em JSON-LD e a correspondência com o MIM.\n- esquema/, registro/, vocabularios/ e suite/: cópias geradas do código por\n  calco-comum-copias.gerar.test.js (parado sem CALCO_COMUM_GERAR=1); a trava\n  calco-comum-copias.test.js reprova a cópia divergente e o arquivo sem origem.\n- validador/: pacote próprio com ajv 8, valida .calco.json e .calco.zip pelo esquema e pelas regras\n  do perfil (leitura segura do pacote por node:zlib) e compara a ida e volta do critério C.2.\n- docs-integridade passa a varrer calco_comum/.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn",
+      "sha": "fd8d3c0",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/fd8d3c0fcc2c930b81dc83e79648230657008d33",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-13T22:10:06.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-13 (fecho): o MEMORY.md volta para baixo do gatilho (4.786 caracteres), com o fan-out em Opus 5.5 e só quando dividir dá ganho; a mesma ordem do chefe em conventions/subagentes.md (\"Quando delegar\"); a telemetria da sessão\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3TV6DTnWzpH1YBxdfs",
+      "sha": "3ae0d07",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/3ae0d0765a52ce8d03b51520363dddd48ef168d1",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-13T21:54:45.000Z",
+      "author": "Maj Diniz",
+      "message": "testes só no fim: cai a exceção da suíte barata da frente (chefe, 2026-12-13, com aval ao texto do CLAUDE.md); a frente compila e escreve os testes, o pai roda o fechamento uma vez; contrato-de-pronto e o brief dos subagentes alinhados, a decisão na Decisions e a linha do livro-razão corrigida\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3TV6DTnWzpH1YBxdfs",
+      "sha": "b0f5ca5",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/b0f5ca59c021429261fcb19b8479efba3f5aabfc",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-13T21:48:05.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-13 (evolução do modelo no SAP 3.0): as quatro fases publicadas sem deploy (controle_acervo bf5ca86d, 3.66.0; SAP_Operador 000d383; SAP_Gerente e1fbd88; edgv_topo_20 27c652c); o projeto e a cópia do contrato; as decisões das fases 1 a 4; na wiki o modelo versionado (dsg-versioning) e a qualidade na migração (metadados-feicao); em conventions a obra de quatro fases com fechamento por fase e a ordem de não rodar teste na frente, que o chefe manteve como caso a caso; uma linha no livro-razão\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3TV6DTnWzpH1YBxdfs",
+      "sha": "aaf9b30",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/aaf9b305952c9843a3873d00acaffcb8b60bd938",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-13T21:34:10.000Z",
+      "author": "Maj Diniz",
+      "message": "3.66.0: a revisão do modelo muda classe e geometria (fase 4)\n\nA revisão do modelo passa a renomear, retirar, dividir e fundir classes, a\ntrocar o tipo geométrico e a quantizar a coordenada. A feição que muda de\nclasse ou de forma nasce como sucessora ligada pela linhagem, a contagem\nvem antes de qualquer efeito, e nada some sem aceite com motivo e recibo.\nDecisões do chefe de 2026-12-12 (P3, P5) e de 2026-12-13 (P14, P15), em\ndocs/decisoes.md.\n\nMotor (versionamento/, contrato-sap.md seção 28):\n- Passos rename_class, retire_class, split_class, merge_classes,\n  change_geometry e precision no roteiro, na conferência e na projeção, em\n  Rust e em SQL no PostGIS. Capacidade model_class_migration.\n- Medida de identidade ao lado da de perdas, na simulação e de novo dentro\n  da transação; rota /model/identity; atribuição model na linhagem. A feição\n  sem destino recusa a publicação mesmo com aceite.\n- O renome mantém a tabela e leva a seleção, a permissão, o histórico, o\n  release, a diff e a linhagem. A classe retirada recusa a escrita.\n- A subida do clone e do lote traz as sucessoras das feições que ele\n  conhecia, sem virar integração. O clone que atravessa várias revisões de\n  uma vez segue a cadeia de nomes.\n- Conflito sobre feição cuja geometria não cabe mais na classe: o lado vem\n  com a geometria como foi gravada, e usá-lo como está é recusado.\n- A guarda de instrução do papel de escrita cobre dsg_model_identity e\n  dsg_model_losses, na criação e na subida no lugar.\n- O clone PostGIS criado antes da 3.66.0 sobe no lugar, depois do passo de\n  deploy.\n\nServidor e banco:\n- Migração 2026-12-13_b: a identidade na publicação do modelo; piso do SAP\n  Operador 4.13.0 e do SAP Gerente 2.14.0.\n- Qualidade: a sucessora herda as duas confirmações quando a forma é igual\n  e nenhum atributo se perdeu, e só a geometria fora disso (evento 40), na\n  publicação e na subida; a antecessora diz para onde foi. O ato de\n  qualidade interrompido se retoma quando o gerente lê a base, também o da\n  perda da fase 3.\n- O cadastro acompanha o renome na mesma transação (camada, estilos,\n  definições do QGIS, lista de exclusão), e diz o que ficou para trás. O\n  renome recusa quando outra base viva usa a classe pelo nome antigo. A\n  camada da classe retirada só avisa.\n- A publicação que o motor concluiu e o cadastro não acompanhou fecha com a\n  pendência dita e se retoma sozinha.\n- Os gestos de qualidade seguem a linhagem da feição até a sucessora.\n\nWeb:\n- Prévia com os passos de classe e geometria e a contagem por classe de\n  origem e destino; listas com a classe renomeada e a retirada; ficha da\n  feição com a migração navegável nos dois sentidos e a herança dita.\n\nProva: servidor (444 suítes, 8.022 testes), cliente e CLI inteiros, motor em\nGeoPackage e PostGIS (633 testes), ensaio da migração, revisão cruzada, e\nponta a ponta com banco real e o serviço real do motor, a partir de base,\nlote e atividade criados pela 3.65.0. Sem deploy.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3TV6DTnWzpH1YBxdfs",
+      "sha": "bf5ca86",
+      "htmlUrl": "https://github.com/1cgeo/controle_acervo/commit/bf5ca86defdf5ce55a2f750edc38446e71c8e957",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-13T17:12:41.000Z",
+      "author": "Maj Diniz",
+      "message": "3.65.0: a revisão destrutiva do modelo, com roteiro e perda aceita (fase 3)\n\nA revisão do modelo passa a poder tirar e trocar: campo retirado, domínio\ntrocado, valores aceitos reduzidos, tipo alterado. Quem publica a EDGV\ndeclara o que acontece com o dado num roteiro dsg-migration/1, a perda é\nmedida antes, e nada se perde sem aceite com motivo e recibo. Decisões do\nchefe de 2026-12-12 e a P13 de 2026-12-13, em docs/decisoes.md.\n\nMotor (versionamento/, D059, contrato-sap.md seção 27):\n- Leitura e conferência do roteiro, com as recusas script_missing,\n  script_invalid (com os todo), script_mismatch, script_extra e\n  rules_out_of_model; esquema em docs/wiki/dsg-migration-1.schema.json.\n- Projeção com todos os passos da fase 3, em Rust e em SQL no PostGIS,\n  iguais linha a linha. Capacidade model_migration_script.\n- Perda medida na simulação e de novo dentro da transação; accept_loss com\n  o motivo e a medida esperada; recibo, dsg_model_losses e a rota de perdas.\n  A subida do clone só pede aceite da perda não integrada.\n- O clone PostGIS criado antes da 3.65.0 sobe para a fase 3 no lugar, depois\n  de dsg-service --publish-postgis-classes com a lista vazia.\n- O roteiro real do gerador da EDGV (0.19.0 para 0.20.0) publica sem edição\n  sobre o modelo lido do banco.\n\nServidor e banco:\n- Migração 2026-12-13_a: a medida aceita e o recibo na publicação e na\n  atualização do modelo; piso do SAP Operador 4.12.0 e do SAP Gerente 2.13.0.\n- Publicação com roteiro lido de MODELAGENS_DIR; o aceite só vale para a\n  perda medida na última simulação, e o recibo é relido do motor.\n- O operador aceita a perda da própria atividade no Atualizar e no\n  Finalizar, também em modo local e de campo; o gerente aceita a do lote. A\n  perda que a base já aceitou vem à parte e não pede aceite de novo.\n- Qualidade: a perda em campo que permanece caduca a confirmação de\n  atributos (evento 41), na publicação e na subida; o campo retirado por\n  inteiro não caduca (P13).\n- Banco de edição: modelo_divergente, e o fim do filtro silencioso de\n  coluna que falta.\n- CLI da Produção com perdas_modelo e --aceitar-perda.\n\nWeb:\n- Prévia da publicação com os passos do roteiro, a perda por passo e por\n  classe e os avisos de regra; aceite com motivo; trilha com a perda aceita,\n  por quem, e o recibo.\n\nProva: servidor, cliente e CLI inteiros, motor em GeoPackage e PostGIS,\nensaio da migração, revisão cruzada, e ponta a ponta com banco real e o\nserviço real do motor pelo caminho de deploy (3.62.0 a 3.65.0). A prova\nponta a ponta achou o roteiro real recusado pelo motor, consertado aqui.\nSem deploy.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3TV6DTnWzpH1YBxdfs",
+      "sha": "6c610ab",
+      "htmlUrl": "https://github.com/1cgeo/controle_acervo/commit/6c610ab761d48f35812d70c0869dc32e6909d720",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-13T17:01:51.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-13: as rodadas 2 e 3 das demandas fora da DSG na main do ebgeo_web (05472e7d2, sem deploy) e o artefato publicado; a subwiki de desenvolvimento ganha o que a integração cobrou (migração que colide com a main, a união das novidades que parte a data, a página da Ajuda sem a barra, o mock parcial quebrado por literal na carga, o c8 direto sem heap, a seção de estado que envelhece no merge), e o livro-razão a linha do DEMANDAS velho que o chefe pegou\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn",
+      "sha": "e9d5dd8",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/e9d5dd8bd32174a7ce863cbd03d54856d586758c",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T16:58:43.000Z",
+      "author": "Maj Diniz",
+      "message": "DEMANDAS: linha em branco antes do Resumo\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn",
+      "sha": "9d6ed93",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/9d6ed937c983e9ab4ad55d06e22e95719b557f80",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T16:58:28.000Z",
+      "author": "Maj Diniz",
+      "message": "DEMANDAS: Onde a obra parou diz que as três rodadas estão na main, e o que falta é o deploy, os aceites na DSG e as duas conferências de tela\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn",
+      "sha": "c2d35f4",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/c2d35f4765c84aa1797cfa9e2d36b4837a45ef1d",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-13T16:14:48.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-demandas-fora-dsg: as rodadas 2 e 3 na main do ebgeo_web (05472e7d2), sem deploy; decisão e PROJECT com o que falta\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn",
+      "sha": "1ed1dfa",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/1ed1dfacdedb3584150232e7c0474609337fd28e",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T15:56:36.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: Cadastrar um WFS entra na barra lateral, em Catálogo e imagens (a página da rodada 3 tinha ficado fora)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "05472e7",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/05472e7d25e363dce75439bd9781d936f3fa5a34",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T15:51:07.000Z",
+      "author": "Maj Diniz",
+      "message": "censo das imagens órfãs: retratos_de_camada não cita imagem, porque a cópia é por lista fechada e deixa fora foto, anexo e id\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "1795cee",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/1795ceeae90915221af66778bb5775df95856dfe",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T15:51:07.000Z",
+      "author": "Maj Diniz",
+      "message": "404 da rota do retrato (SIS 14): o substantivo 'Data layer' ganha frase própria, \"Camada de dados não encontrada.\"\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "51bda18",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/51bda18fb10b06f3fbd22547d843820c32a945e7",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T15:42:23.000Z",
+      "author": "Maj Diniz",
+      "message": "T38: a camada WFS com campo do instante entra no inventário como releitura\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "3ef76cd",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/3ef76cdbe88072cea423fe08aa8482e219858acc",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T15:42:23.000Z",
+      "author": "Maj Diniz",
+      "message": "régua da linha em zigue-zague: o rechaveamento por código conta só os símbolos com código MIL-STD (os efeitos do obstáculo nascem sem)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "ded3757",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/ded3757b13358930051c0305652ab53da9519a30",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T15:42:23.000Z",
+      "author": "Maj Diniz",
+      "message": "páginas sem mapa: o fflate do anexo do Office entra nas três listas fechadas, preso como sob demanda\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "cabf6fc",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/cabf6fc1cfa0936c9205d79e923c5caa7d96960a",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T15:42:23.000Z",
+      "author": "Maj Diniz",
+      "message": "testes: os mocks parciais de map.operations levam as duas funções das vistas salvas, que o store.js lê na carga (REF 5.7)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "c39ad68",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/c39ad6880b88d0f6e731f9b8b7871f6048f8bc49",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T15:42:23.000Z",
+      "author": "Maj Diniz",
+      "message": "despachante sem escrita crua: o DataTransfer do arraste das vistas salvas (REF 5.7) entra na allowlist, com uma chamada\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "6c54c47",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/6c54c47cafb957b9d7087a2e189f7f8eaf57d2c0",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T15:42:23.000Z",
+      "author": "Maj Diniz",
+      "message": "censo dos campos livres: o geojson do retrato da camada (SIS 14) é NOT_CLIENT, montado no servidor a partir das feições já gravadas\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "dabc5e4",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/dabc5e408955ce27196c334fc4ae7ef7e6b4257e",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T15:19:09.000Z",
+      "author": "Maj Diniz",
+      "message": "DEMANDAS: o SIS 8 não entra no briefing (chefe, 2026-12-13), e a pergunta sai\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn",
+      "sha": "7e05ce2",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/7e05ce256af7716cbbff5c525bac80c16ed0e75f",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T12:40:44.000Z",
+      "author": "Maj Diniz",
+      "message": "DEMANDAS: a rodada 3 sai do FORA-DA-DSG e os fechos vão ao NA-DSG\n\nSaem por completos a FAC 5, o REQ F7, o anexo DOCX e XLSX, o SIS 7, o\nRADAR 4 e a FAC 2 (regra do chefe de 2026-12-11). O REQ T9 fica só com o\nnome da folha, que espera fonte. \"Onde a obra parou\" passa às migrações\n165 e 170 e perde a lista da rodada 3 e das decisões de 2026-12-11; a\nlista de figuras é recontada pela MIDIA_A_CAPTURAR (sete, nenhuma com\ntomada); o SIS 8 deixa de esperar o chefe no PDF. No NA-DSG, o aceite do\nF7 cobre o resto de 2026-12-12, o FAC 2 ganha o WFS com senha e o\nmapeamento contra serviço real, e o anexo DOCX e XLSX ganha o passo entre\nduas estações.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "d470802",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/d470802ab0a83abc1ca3abeda3f1fa7a54542e6f",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T12:35:43.000Z",
+      "author": "Maj Diniz",
+      "message": "merge dfd3/wfscred\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn\n\n# Conflicts:\n#\tajuda/src/content/docs/novidades.mdx\n#\tdocs/decisions/DECISIONS.md\n#\tdocs/decisions/decisions-2026.md",
+      "sha": "7bb49c3",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/7bb49c3c48fef12af96bfeeb7763f9106e675712",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T12:35:22.000Z",
+      "author": "Maj Diniz",
+      "message": "wfs do catálogo: o campo do SIDC, da afiliação, o identificador e o instante, no molde do painel do CSV\n\nO administrador escolhe, opcionalmente, quatro campos da camada em listas que se\nenchem pelo DescribeFeatureType (POST /wfs/admin/campos, só administrador). O\nservidor confere de novo ao gravar e recusa, com frase em pt-BR, o campo que a\ndescrição prova não existir e a geometria; o que não se confere passa. A camada\nviva desenha o ponto com SIDC válido como símbolo militar, junta as leituras pela\nchave e respeita a linha do tempo pelo instante. Sem escolha, sai como antes.\n\nTestes do modelo e da rota com controle negativo; wiki, página da Ajuda (figura\na capturar), novidade de 2026-12-12 e decisions.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "1b65d79",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/1b65d79d5a32d19f0359935e0e8fb9dad4bc978d",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-13T12:22:33.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-13: a obra do modo deitado do EBGeo Terreno fecha na main do app (9466692) com a bateria verde e o artefato das três levas; a decisão do modo deitado, da situação em 3 toques e do fecho da MASVS na Decisions; e o grep pelo seletor não acha o prendedor por texto visível nem o estado por rodada (subagentes.md)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJmYGp3EqSRhUGv7fx",
+      "sha": "cc5b89d",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/cc5b89da317ed7a93450cf968f55c10ad175c52d",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T12:16:08.000Z",
+      "author": "Maj Diniz",
+      "message": "merge dfd3/f7\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn\n\n# Conflicts:\n#\tajuda/src/content/docs/novidades.mdx\n#\tdocs/decisions/DECISIONS.md\n#\tdocs/decisions/decisions-2026.md",
+      "sha": "8bb9720",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/8bb9720a1ebd47c832fe5ca438898b508e5d0ae1",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T12:16:07.000Z",
+      "author": "Maj Diniz",
+      "message": "merge dfd3/sis7\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn\n\n# Conflicts:\n#\tajuda/src/content/docs/novidades.mdx\n#\tdocs/decisions/DECISIONS.md\n#\tdocs/decisions/decisions-2026.md",
+      "sha": "7b7ed98",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/7b7ed988a5e77da023265e5753e6e9a5cb34338e",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T12:16:06.000Z",
+      "author": "Maj Diniz",
+      "message": "merge dfd3/radar4\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn\n\n# Conflicts:\n#\tajuda/src/content/docs/novidades.mdx\n#\tdocs/decisions/DECISIONS.md\n#\tdocs/decisions/decisions-2026.md",
+      "sha": "2d3adc7",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/2d3adc740a86f58980af33e10a8734476d33e3c3",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T12:16:05.000Z",
+      "author": "Maj Diniz",
+      "message": "merge dfd3/calco\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn\n\n# Conflicts:\n#\tajuda/src/content/docs/novidades.mdx\n#\tdocs/decisions/DECISIONS.md\n#\tdocs/decisions/decisions-2026.md",
+      "sha": "4b75841",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/4b7584140840bb0f2be4f7b2132ba225e52d68d1",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T12:16:04.000Z",
+      "author": "Maj Diniz",
+      "message": "merge dfd3/t9\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn\n\n# Conflicts:\n#\tajuda/src/content/docs/novidades.mdx\n#\tdocs/decisions/DECISIONS.md\n#\tdocs/decisions/decisions-2026.md",
+      "sha": "aa40e8f",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/aa40e8f3f8b261e1423048eea8fd920cbfa5ffb6",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T12:16:01.000Z",
+      "author": "Maj Diniz",
+      "message": "merge dfd3/siglas2\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn\n\n# Conflicts:\n#\tajuda/src/content/docs/novidades.mdx\n#\tdocs/decisions/DECISIONS.md\n#\tdocs/decisions/decisions-2026.md",
+      "sha": "29ad5ef",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/29ad5ef9367ddc881d08557f67ddd6beab6921cf",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T12:15:59.000Z",
+      "author": "Maj Diniz",
+      "message": "merge origin/main\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn",
+      "sha": "0e76ccb",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/0e76ccb9444a4bd5a2158a81b81ce4d1c5454f96",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T12:15:59.000Z",
+      "author": "Maj Diniz",
+      "message": "ajuda: Efeitos do obstáculo e Publicar camada no Catálogo entram na barra lateral (as duas páginas da rodada 2 tinham ficado fora)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJZvX6L7mrtQYFcLvn",
+      "sha": "9f538e2",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/9f538e2f0ba3c0d5ac7cafbd1992f42bd6053da2",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-13T12:15:18.000Z",
+      "author": "Maj Diniz",
+      "message": "ebgeo-campo: a situação fica em 3 toques, por decisão do chefe\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJmYGp3EqSRhUGv7fx",
+      "sha": "2590c11",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/2590c1128b52ab8aa9baf52fe79fe6c74d68fcc5",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-13T11:08:52.000Z",
+      "author": "Maj Diniz",
+      "message": "Motor de mídia da Ajuda: as cinco esperas que não esperavam sondam pelo Node, o censo passa a varrer o repositório inteiro, e as figuras que dependiam delas são refeitas (retrospectiva de 2026-12-13)\n\nAs cinco esperas com predicado assíncrono em waitForFunction do motor de mídia (abrirAtlas,\nesperarEnvio, abrirNaArvore e as tomadas l1-resgate-01 e visib-parametros-01) passam por\nsondarNaPagina (ajuda/roteiros/lib/tela.mjs), que repete page.evaluate com prazo. A tomada do\nExtrair do mapa base usa o mesmo ajudante.\n\nMedido com a sondagem instrumentada, em 13 tomadas: a espera do atlas passa na primeira volta\nem 13 de 13, a troca de mapa em 8 de 8, a fila de envio em 2 de 2 e o resgate em 1 de 1; só a\ndo setor da Visibilidade (2 voltas) e a do Extrair (4) esperam de fato. As figuras de\nl1-resgate-01, visib-parametros-01 e extrair-do-mapa-base-01 saíram iguais byte a byte.\n\nFiguras refeitas: camadas-tipo-01, passar-desenho-01, v2-atlas-permissoes-01,\nv2-atlas-submapa-01 (figura e clipe), sobrevoo-voo-01 (figura e clipe) e sobrevoo-ajustes-01.\nAs diferenças lidas contra as versionadas são do app de depois de 2026-11-25 (camada nova\nnasce Só este mapa, o item Painéis na barra, o ícone de encaminhamento), não das esperas.\n\n- sobrevoo-ajustes-01 reprovava com o realce fora do quadro (o painel chega rolado no topo); a\n  tomada rola até a seção antes do realce.\n- camadas-tipo-02 passa a esperar as feições das duas camadas recebidas e REPROVA: a aba Camadas\n  do mapa pai dá a camada que sobe do submapa como \"Sem feições\", embora lerFeicoesCompostas\n  traga o ponto. A figura versionada continua a de 2026-11-25. Achado para o dono.\n\nCenso (frontend/tests/unit/espera-do-playwright-nao-aguarda-promessa.test.js): o inventário\ndeixa de ser por pasta e passa a ser todo arquivo de script do repositório que cita o método\n(git grep), com um arquivo de cada território no piso. A dívida do motor de mídia zera, e nove\nsítios nunca varridos entram declarados: três na bancada das feições 3D e seis nos roteiros de\nvídeo do Tuiuti. Controle negativo rodado (um sítio novo em marketing/ reprova).\n\nRetrospectiva: linha no livro-razão (cobertura-vazia, censo por pasta), duas lições nos\nlearnings da skill, a linha do Extrair no índice da wiki e o cuidado no README do motor.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3SMsbZmMHzfRTzF3n8",
+      "sha": "894fa18",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/894fa187792462f5dc07f8296001fae9ddef3b95",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-13T03:15:11.000Z",
+      "author": "Maj Diniz",
+      "message": "3.64.0: a revisão do modelo acrescenta campo e classe (fase 2)\n\nA revisão do modelo deixa de ser só de documento: acrescenta atributo e\nclasse com os lotes em produção. O dado antigo nunca é reescrito, e cada\nversão é lida pelo schema da revisão em que nasceu. Decisões do chefe de\n2026-12-12 (P10, P11 e P12), em docs/decisoes.md.\n\nMotor (versionamento/, D057 e D058, contrato-sap.md seções 25 e 26):\n- Recurso obrigatório model_schema_revisions, ligado pela primeira revisão\n  de schema; dsg_class_schemas, field_id e codificação 3; leitura projetada\n  nos dois armazenamentos, com schema_rev, model_rev e projected no history.\n- A fase 2 vale também no PostGIS: dsg_upgrade_clone, dsg_extend_clone e a\n  tarefa clone_extend, que leva classe nova ao clone que já existe. Classe\n  sem entrada em permissions fica só leitura.\n- A decisão de conflito gravada antes da mudança de schema é lida pelo\n  schema da revisão dela; o clone novo adota só a cadeia das classes\n  selecionadas; o cache de classes é compartilhado entre as conexões.\n- A sede PostGIS já instalada roda dsg-service --publish-postgis-classes\n  com a lista vazia (docs/levantar_servico.md); a publicação de fase 2 pede\n  o dono da sede no config do servidor.\n\nServidor e banco:\n- Migração 2026-12-12_c: a lista de classes excluídas da base, a etapa e as\n  classes da atualização do modelo, e quem descartou a sessão de conflito\n  com o motivo. Piso do banco em 3.64.0.\n- P10: a classe nova publica e avisa enquanto não tiver camada de subfase.\n- P11: a classe excluída na importação continua excluída, com rotas para o\n  gerente ver, retirar e repor a exclusão.\n- P12: a classe nova chega ao lote por ordem do gerente e à atividade em\n  curso no Atualizar, e o Finalizar a força.\n- Sessão de merge da atividade aberta no lote: o Atualizar não puxa e\n  aponta o Finalizar; sessão sem ponteiro é adotada ou descartada com\n  evento, motivo na trilha e aviso ao operador, também na recusa.\n- CLI da Produção com os verbos novos; o motor falso reabre o conflito do\n  merge no pull, travado contra o código Rust.\n\nWeb:\n- Histórico da feição com a revisão do modelo e a leitura projetada; painel\n  do modelo com as classes sem camada e a exclusão da base; coluna \"Mudança\n  na base\"; trilha das sessões com quem descartou e o motivo.\n\nProva: servidor 440 suítes e 7.916 testes, cliente 345 arquivos e 4.484\ncasos, motor 585 testes em GeoPackage e PostGIS, ensaio da migração, e ponta\na ponta com banco real e o serviço real do motor, com os executáveis da\n3.62.0 e da 3.63.0 no caminho de deploy. A prova ponta a ponta achou quatro\ndefeitos que as suítes não viam (dois do motor, a atividade presa no\nservidor e o aviso que não chegava ao operador), consertados aqui. Sem\ndeploy.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+      "sha": "6152b02",
+      "htmlUrl": "https://github.com/1cgeo/controle_acervo/commit/6152b0299c7bb610c382fb4ecdbe4ff2071428ab",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-12T22:35:31.000Z",
+      "author": "Maj Diniz",
+      "message": "FAC 5: Pt Sup aceito pelo validador e a lista de siglas do MD33 no ponto e na área\n\nDecisões do chefe de 2026-12-12:\n- A regra medida-sigla-m02 aceita P Sup e Pt Sup, as duas grafias que o manual\n  imprime (PDF p. 124, 260 e 270); P Sup segue a padrão. Campo novo\n  `grafiasDoManual` no vocabulário, separado da variante de arquivo (LCt).\n- A lista \"Sigla do MD33-M-02\" entra no pino genérico 130100 (modal do ponto) e\n  na área genérica 150000 (aba Textos), como na Linha de Coordenação: mesma\n  lista, Tipo livre e nota, num bloco comum\n  (tool_manager/helpers/sigla-do-tipo.section.js) com os componentes e o modelo\n  da linha. Escolher grava no Tipo; a RIPI digitada segue acendendo a seção.\n- Casos: o validador com Pt Sup e as grafias soltas; o bloco com os componentes\n  de verdade; o modal do ponto e o painel da área, cada um reprovando sem o\n  conserto. Ajuda da área e do ponto e a novidade.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "96eff88",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/96eff88db8de30340973777cbac70791a2cc4352",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-12T22:35:28.000Z",
+      "author": "Maj Diniz",
+      "message": "Tabela do atlas: Ctrl+Z, Atualizar planilha, escolha da folha e da tabela, data do XLSX (REQ F7)\n\nO resto da REQ F7. A importação da tabela, a planilha nova e a célula editada entram\nno histórico de desfazer do mapa (createLayer, layerTable e layerTableCell), pelas\nmesmas fachadas guardadas. \"Atualizar planilha…\", no menu da tabela, troca as linhas\npor um arquivo novo e diz as colunas que saem e a junção que perde a chave. O XLSX\ncom várias planilhas e o GeoPackage com várias tabelas sem geometria perguntam qual\nentra. A célula de data do Excel entra como AAAA-MM-DD, lida pelo estilo da célula\n(formulario/xlsx-datas.js). Página da Ajuda com a figura a capturar.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "7aa41eb",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/7aa41eb688da3f15994538e2a7917b323d920042",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-12T22:33:03.000Z",
+      "author": "Maj Diniz",
+      "message": "SIS 7: barbelas de vento no Skew-T pela convenção da OMM\n\nO diagrama afinado (diagramaDaSondagem) passa a levar a direção e a\nvelocidade de cada linha, a da linha mais perto, sem chamada externa nova,\ne a estação da resposta ganha a latitude e a longitude. O navegador desenha\nas barbelas na coluna à direita da grade (ventosDoSkewT), uma a cada 16\nunidades: meia barbela 5 kt, barbela 10 kt, flâmula 50 kt, arredondado ao\nmúltiplo de 5, apontando de onde o vento sopra; 0 kt é o círculo do calmo e\n1 a 2 kt é a haste sozinha. O lado das penas segue o hemisfério da estação\n(Boa Vista e Macapá ficam ao norte).\n\nO modelo da barbela (barbela-de-vento.js) tem teste com régua física e\ncontrole negativo sobre a saída real degradada. O fixture do servidor foi\nregenerado pelo código do servidor sobre o mesmo CSV de Santa Maria, com\ntemperatura, orvalho e parcela idênticos aos de antes.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "1a62ce3",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/1a62ce3a3e9fbe0f03e5f955b2a74c3b2aacaeff",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-12T22:32:51.000Z",
+      "author": "Maj Diniz",
+      "message": "WFS por endereço lê serviço com senha (FAC 2, cláusula 2.23)\n\nA pessoa digita usuário e senha (HTTP Basic) junto do endereço, quando o\nserviço responde 401 ou pelo passo da camada. Vão no corpo de um POST irmão\ndo GET de /wfs/capacidades e /wfs/feicoes, nunca na URL, e servem só àquele\npedido: nada vai a banco, disco, log, trilha, resposta nem à camada do atlas.\n\n- A memória das capacidades separa a credencial por HMAC com sal sorteado\n  na subida (marcaDaCredencial); a do catálogo passa à mesma marca.\n- Com senha, o GetFeature anunciado só vale no mesmo host e porta do colado.\n- A frase da senha recusada fala com a pessoa (daPessoa).\n- Testes com o https.request trocado por servidor de teste: a credencial\n  chega, não aparece em resposta nem log, a memória não vaza, e o\n  redirecionamento a outro host não leva o cabeçalho, cada um com controle.\n- 2.23, wiki wfs-por-endereco, Ajuda e novidade atualizadas.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "fe0c848",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/fe0c8485add79d2d754e7a50eabebda3edc94b36",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-12T22:31:07.000Z",
+      "author": "Maj Diniz",
+      "message": "RADAR 4: a vazão da ANA no gráfico e no CSV da série\n\nO serviço anônimo da ANA já traz a vazão (requisição real de 2026-12-12 a\n6 estações do RS: 4 com dado, 806 linhas com nível, todas com vazão), e a\nsérie do servidor já a levava. A vazão vira grandeza do gráfico, no eixo\ndela, em m³/s, vai à ANA no ponto fundido (redeDaSerie), e o CSV ganha a\ncoluna vazao_m3_s, vazia onde não há vazão. Sem chave nova no .env.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "930b223",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/930b223b1f408660336c46bb03710dacc9d94d74",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
     {
       "repo": "1cgeo/ebgeo_web",
       "date": "2026-12-12T22:29:41.000Z",
