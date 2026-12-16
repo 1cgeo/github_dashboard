@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2026-12-16T04:44:07.850Z",
+  "lastUpdate": "2026-12-16T19:52:36.236Z",
   "repoLastUpdate": {
-    "1cgeo/ebgeo_web": "2026-12-16T01:44:38.000Z",
+    "1cgeo/ebgeo_web": "2026-12-16T19:09:51.000Z",
     "1cgeo/ebgeo_web@egbeo1.1": "2025-11-11T10:26:46.468Z",
     "1cgeo/servico_nomes_geograficos": "2026-07-26T14:30:30.000Z",
     "1cgeo/ebgeo_web_2": "2025-11-11T10:26:46.468Z",
@@ -15,7 +15,7 @@
     "1cgeo/doc_mgcp": "2026-07-27T17:51:25.000Z",
     "1cgeo/doc_capacitacao": "2026-07-20T23:32:58.000Z",
     "1cgeo/ebgeo_web_2_admin": "2025-11-11T10:26:46.468Z",
-    "dsgoficial/modelagens": "2026-12-12T18:40:33.000Z",
+    "dsgoficial/modelagens": "2026-12-16T19:40:11.000Z",
     "dsgoficial/configuracoes_producao": "2026-12-08T15:16:25.000Z",
     "dsgoficial/ferramentas_edicao": "2026-11-09T12:57:32.000Z",
     "dsgoficial/DsgTools@dev": "2026-12-15T13:56:19.000Z",
@@ -25,7 +25,7 @@
     "dsgoficial/EBGeo": "2026-04-14T13:47:15.000Z",
     "1cgeo/prototipo_busca_llm": "2025-11-11T10:26:46.468Z",
     "1cgeo/prototipo_colaboracao_tempo_real": "2025-11-11T10:26:46.468Z",
-    "1cgeo/controle_acervo": "2026-12-15T17:47:59.000Z",
+    "1cgeo/controle_acervo": "2026-12-16T19:39:35.000Z",
     "1cgeo/ferramentas_acervo": "2025-11-11T10:26:46.468Z",
     "dsgoficial/pto_controle": "2026-07-30T11:36:04.000Z",
     "dsgoficial/servico_autenticacao": "2026-07-25T12:26:44.000Z",
@@ -57,7 +57,7 @@
     "1cgeo/github_dashboard": "2026-11-30T18:20:20.000Z",
     "1cgeo/pit_ia_2025": "2026-01-21T17:48:57.000Z",
     "1cgeo/autolabeller": "2026-11-10T10:06:18.000Z",
-    "1cgeo/chefe_dgeo": "2026-12-16T01:44:05.000Z",
+    "1cgeo/chefe_dgeo": "2026-12-16T19:47:11.000Z",
     "dsgoficial/curso_dsgtools": "2026-06-12T16:24:12.000Z",
     "1cgeo/ebgeo_backend": "2026-07-18T17:11:51.000Z",
     "1cgeo/ebgeo_web@integracao_backend": "2026-09-30T21:37:52.000Z",
@@ -126,7 +126,7 @@
     "1cgeo/ebgeo_campo": true
   },
   "stats": {
-    "totalCommits": 12761,
+    "totalCommits": 12804,
     "commitsPerYear": {
       "2024": 1513,
       "2025": 1802
@@ -136,7 +136,7 @@
       "2025": 35
     },
     "commitsByRepo": {
-      "1cgeo/ebgeo_web": 4530,
+      "1cgeo/ebgeo_web": 4561,
       "1cgeo/servico_nomes_geograficos": 29,
       "1cgeo/doc_ortoimagem": 48,
       "1cgeo/doc_topografica": 121,
@@ -145,7 +145,7 @@
       "1cgeo/mgcp": 19,
       "1cgeo/doc_mgcp": 36,
       "1cgeo/doc_capacitacao": 9,
-      "dsgoficial/modelagens": 182,
+      "dsgoficial/modelagens": 185,
       "dsgoficial/configuracoes_producao": 221,
       "dsgoficial/ferramentas_edicao": 515,
       "dsgoficial/DsgTools": 735,
@@ -155,7 +155,7 @@
       "dsgoficial/EBGeo_Desktop": 147,
       "1cgeo/prototipo_busca_llm": 26,
       "1cgeo/prototipo_colaboracao_tempo_real": 20,
-      "1cgeo/controle_acervo": 762,
+      "1cgeo/controle_acervo": 766,
       "dsgoficial/pto_controle": 48,
       "dsgoficial/servico_autenticacao": 14,
       "dsgoficial/servico_edicao": 20,
@@ -183,7 +183,7 @@
       "1cgeo/dsg-edit": 80,
       "1cgeo/pit_ia_2025": 8,
       "1cgeo/autolabeller": 154,
-      "1cgeo/chefe_dgeo": 1841,
+      "1cgeo/chefe_dgeo": 1846,
       "1cgeo/fotos_aereas": 32,
       "1cgeo/l2tools": 104,
       "1cgeo/ia_vegetacao": 67,
@@ -191,6 +191,393 @@
     }
   },
   "commits": [
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-16T19:47:11.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-16 (cont. 6 a 9, a EDGV Topo 2.0 sem extensão e o SAP 3.0 3.71.0 que a absorve): as quatro decisões do chefe com o raio final (controle_acervo 4bd89b11, SAP Operador 4.16.0 d08981de, SAP Gerente 2.16.0 4a2bb03a, edgv_topo_20 c2bee2b5, modelagens 8194218f); o PROJECT do sap3-conversao-carga com a obra no ar e o deploy na mesa; na wiki a completude em qualidade.completude_mi, a fonte externa fora do SAP e a Topo 2.0 que mora no SAP (metadados-feicao, edgv-topo-20, controle-acervo, modelagens, base-continua, dsg-versioning); as skills criar-bancos e converter-modelagens sem a Topo 2.0; no learnings da planejar-mudanca-sistema a função que perde a casa sem dono, o dublê que acompanha a recusa do motor e o banco de teste que se renomeia; no livro-razão a frente de fonte externa vetada\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "c360bec",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/c360bec27c78a0ac78f2876f26d116408824e5b1",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "dsgoficial/modelagens",
+      "date": "2026-12-16T19:40:11.000Z",
+      "author": "Maj Diniz",
+      "message": "A EDGV Topo 2.0 sai do modelagens: ela vive no SAP 3.0\n\nDecisão do Chefe da DGEO, 2026-12-16: o modelo, o SQL, os roteiros de\nmigração e o mapa do corte da carta ortoimagem vivem no SAP 3.0\n(1cgeo/controle_acervo, pasta modelo/, desde a 3.71.0, 4bd89b11), que cria o\nbanco dela e gera o banco de edição pelo motor. Sai a pasta\nedgv_300_topo/2_0 e a entrada edgv_300_topo_20 do criador_bancos (models,\nesquema, README). Testes do criador: 17 passaram.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "8194218",
+      "htmlUrl": "https://github.com/dsgoficial/modelagens/commit/8194218fed28e6df6df8fc83e2aff71aa3d3c7ea",
+      "repoUrl": "https://github.com/dsgoficial/modelagens"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-16T19:39:35.000Z",
+      "author": "Maj Diniz",
+      "message": "3.71.0: o SAP 3.0 absorve a EDGV Topo 2.0 1.1.0, sem extensão\n\nDecisões do chefe da DGEO de 2026-12-16 (docs/decisoes.md, cinco seções da\n3.71.0). A EDGV Topo 2.0 1.1.0 é só o DDL: sem gatilho, sem carga_fonte, sem\nproveniencia_feicao, sem completude na base. O SAP passa a fazer o que a\nextensão e as ferramentas de fora faziam.\n\n- Uma parte por feição: o modelo com single_part faz o motor recusar a\n  multiparte em toda escrita (multipart_not_allowed), a importação a divide,\n  a publicação que liga a regra recusa a base com multiparte\n  (multipart_existing, com a lista), e as rotas do gerente\n  /api/versionamento/multipartes (CLI: producao dividir_multipartes) dividem\n  pela linhagem e gravam a qualidade de cada divisão.\n- A completude da MI mora no SAP (qualidade.completude_mi): o nível é da regra\n  da subfase e do pacote, a conclusão o grava só na MI inteira coberta pela\n  união das UT concluídas (tolerância de 0,00005 grau), vale a cobertura mais\n  recente, a reabertura o derruba, e o retrato lê a tabela.\n- A casa do modelo é modelo/edgv_topo_20/ (cópia byte a byte de\n  dinizime/edgv_topo_20 a6b7b77), e o banco se cria em Node: sai o\n  criador_bancos Python e a chave MODELAGENS_DIR.\n- O banco de edição é gerado pelo motor (tarefa edition_db, crate\n  dsg-mapping, formato dsg-mapping/1 em modelo/mapas/): moldura do DsgTools,\n  recorte em UTM, feição na borda comum uma vez, inválida como perda com\n  amostra, uma parte por linha, e os 21 atributos de edição zerados (9999 ou\n  nulo); o corte da carta ortoimagem perde o visivel = 2. O SAP confere o\n  banco classe a classe e recusa o serviço que não anuncia edition_db. Saem\n  o conversor Python, o banco de passagem, o explodir e as chaves\n  CONVERSOR_PYTHON, MODELAGENS_DIR e CONVERSOR_TETO_MIN.\n- A grade de revisão (edgv.aux_grid_revisao_a) se lê pelo serviço no\n  acompanhamento.\n\nSOBE O PISO DO BANCO para 3.71.0 (migração 2026-12-16_a). Ordem do deploy:\no serviço de versionamento antes do servidor. A 3.70.0 ficou com o cadastro\nda origem PostGIS (aef904a9), que entrou sem subir o VERSION.\n\nFechamento: suíte Rust inteira no contêiner sap-versionamento-teste (919\npassaram, 0 falharam, 32 ignorados); servidor jest inteiro (8.254 de 8.276\nna primeira rodada; as 12 falhas da obra consertadas e as 12 suítes\nreexecutadas, 195 de 195; seguem as 10 que já falhavam no HEAD, em\nmodos.test.js e origens_postgis.test.js); client vitest (4.801, com as 2 da\nobra consertadas) e CLI de produção (123 de 123).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "4bd89b1",
+      "htmlUrl": "https://github.com/1cgeo/controle_acervo/commit/4bd89b112aa4befec441c2d6eb25b513d4e24b36",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T19:09:51.000Z",
+      "author": "1º Ten Pedro Martins",
+      "message": "atualizacao estilo topografica",
+      "sha": "8eab162",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/8eab1628d96c5e951aa8638e711f1bcf58612347",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-16T17:43:28.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-16 (obra 4 do Horizonte no ar): as decisões do chefe da luz como informação, das estrelas do Hipparcos com o NC aceito, das nuvens ligadas com as opções da vista e o deploy de 204385717 na DSG e na estática com o raio; o PROJECT do ebgeo-horizonte-ceu com a obra 4; na atualizar-ebgeo-dsg o script sondar-estatica.sh (a sondagem muda pela segunda vez), a bateria que reprova spec de frente nunca rodada e o cache da Ajuda na worktree; no learnings da planejar-mudanca-sistema e no livro-razão a obra seguinte proposta contra a regra de resolver tudo\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "c341f15",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/c341f15dc60d298bc78cd4f319ceede84b36ad9a",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-16T17:16:08.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-16 (auditoria GeoIDe Relevo): a decisão do chefe de tratar a análise da entrega como subsídio à DSG, com recomendação por alegação, faltantes como achado e o DSGDEM declarado; no voz-relatorio o RT de análise para quem decide (sugestões, não exigências; resultado em figura; achado principal na Síntese); no documento-docx o cabeçalho que perde o campo de página, as imagens órfãs do modelo e o keepNext das tabelas; no learnings da avaliar-mdt e na wiki da avaliação de MDT o controle negativo do PEC, o RH100 que não é dossel, a referência derivada e o config rodado contra o documentado; no livro-razão o tom de exigência e o texto em blocos\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKsvmrq83vjsDqnJPi",
+      "sha": "e99aff1",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/e99aff12414bc6f6e11b4b18e9f59b1dc9ed63df",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T16:58:20.000Z",
+      "author": "Maj Diniz",
+      "message": "Ajuda: as seis mídias do Horizonte regravadas com o céu, as nuvens ligadas e a engrenagem das opções\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "2043857",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/204385717c86490dadecaf9307ce2fe8a08d8ff3",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T16:53:19.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: a coluna em duas fileiras no celular deitado (a engrenagem passava do pé da vista) e as specs das opções tocam a linha da chave\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "94667c3",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/94667c391a45ee7b1a74dd4ec0d263ccda29421b",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "dsgoficial/modelagens",
+      "date": "2026-12-16T16:27:43.000Z",
+      "author": "Maj Diniz",
+      "message": "Conversor sem proveniência e sem os mapas da Topo 2.0, menos o corte da carta ortoimagem\n\nDecisão do Chefe da DGEO, 2026-12-16: a carga e a conversão para a EDGV\npassam a ser feitas pelo SAP 3.0, e os crosswalks se apagam. O bloco\n'proveniencia' sai do conversor (main, escritor PostGIS, config, esquema,\ndryrun, README, CLAUDE.md, teste), e uma config que ainda o traga é recusada\ncom o motivo, no esquema e no config.py. Saem 8 dos 9 mapas de\nedgv_300_topo/2_0/conversao/; fica o corte da carta ortoimagem, que o\nservidor do SAP 3.0 ainda lê para o banco de edição. Espelho da\nespecificação de dinizime/edgv_topo_20 a6b7b77.\n\nSuíte do conversor: 59 passaram.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "fa98c73",
+      "htmlUrl": "https://github.com/dsgoficial/modelagens/commit/fa98c73eb7786e63e1570602965625a245891c88",
+      "repoUrl": "https://github.com/dsgoficial/modelagens"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-16T16:27:39.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-16 (cont. 13, Guararapes v4): a decisão do chefe da maquete com relevo e chão realista, da obra moderna limpa do laser e dos quatro efeitos, com o raio no 1cgeo/batalhas (fd20cdb); o PROJECT do ebgeo-tuiuti com a mesa de Guararapes e o terreno limpo; na wiki da projeção em maquete a limpeza do laser de cidade, o relevo dobrado só na luz, a sombra por quadro que triplica o render, o holofote rasante como facho e o Claude Code que ceifa o render de fundo por memória, com os três caminhos\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFHYxhkYAxZmPehuK4z",
+      "sha": "9e4cced",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/9e4ccedb5308978627e31215ee42a7c097e30925",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-16T16:26:41.000Z",
+      "author": "Maj Diniz",
+      "message": "3.69.2: o banco de edição parte a multiparte por SQL, sem o gatilho da EDGV\n\nA EDGV Topo 2.0 1.1.0 não tem extensão SQL, e com ela saiu o gatilho\na_explode_geom de que o explodir dependia (decisão do chefe, 2026-12-16:\nquem divide a multiparte é o SAP). O explodir apaga cada multiparte e insere\numa linha por parte (ST_Dump, de volta a ST_Multi) numa transação só, com as\ncolunas lidas do catálogo; id e geocodigo vêm do DEFAULT, porque o banco de\nedição nasce sem linhagem. A conferência é a mesma (partidaConfere), e a\nexplosao, que ligava e desligava o gatilho, saiu.\n\nPrende: integration/banco_edicao_explodir.test.js (7 casos, banco real),\nque roda também o explodir de f71e400c e o vê reprovado; e a rota\nroutes/versionamento/banco_edicao.test.js.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "9b70479",
+      "htmlUrl": "https://github.com/1cgeo/controle_acervo/commit/9b70479b56ad26060ddace29ff0ba28a9a34ce83",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "dsgoficial/modelagens",
+      "date": "2026-12-16T16:02:43.000Z",
+      "author": "Maj Diniz",
+      "message": "EDGV Topo 2.0 1.1.0: espelho sem a extensão SQL; o criador não a aplica mais\n\nEspelho de dinizime/edgv_topo_20 8ca8a72: master, SQL, changelog, ET em HTML\ne o roteiro migracoes/1.0.0_1.1.0.json. Sai edgv_topo_20_extension.sql, e o\ncriador_bancos deixa de apontá-la para edgv_300_topo_20: o geocodigo nasce\nno próprio DDL.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "f38bd3e",
+      "htmlUrl": "https://github.com/dsgoficial/modelagens/commit/f38bd3e249d057564ce4ae8a75af94f61fe2f788",
+      "repoUrl": "https://github.com/dsgoficial/modelagens"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T15:45:58.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: as novidades uma linha por função e os testes da vista salva, do Esc e dos censos com o painel de opções e as nuvens desligadas na vista antiga\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "3f85d0a",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/3f85d0a6cdf359fda745d3eb70ff2f810f9c2cf3",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T14:59:35.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: chaves no laço do teste do grão do cúmulo (lint)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "ef7f50b",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/ef7f50b509d6c7e09bd11e1608c3662b119e42a8",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T14:56:53.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: o teste da fiação das cristas tolera a chave da tinta entre os uniformes\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "2d617c9",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/2d617c9d49a4c242fb1430fad84385fa08c8a542",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T14:56:31.000Z",
+      "author": "Maj Diniz",
+      "message": "Merge branch 'hc4-opcoes' into hc4-junta\n\n# Conflicts:\n#\tfrontend/src/js/horizon_tool/render-cilindrico.js",
+      "sha": "3ddfe00",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/3ddfe002dc71b68f62808098f763d944694fd82b",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T14:55:06.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: a noite só nos programas da noite, as estrelas presentes em 1x, o crepúsculo sem degrau e o cúmulo sem grão no miolo\n\n- a leitura da noite do relevo vira o define NOITE, trocado quando o peso da noite cruza o zero e compilado fora do quadro abaixo de -3°; a forma pela luz do céu e o ombro com o que não muda no quadro vindo da placa\n- o laço das estrelas pelo deslocamento no céu, a extinção lida uma vez por pixel; em 1x ganho 2, reforço das brilhantes e sigma mínimo de 0,9 px do buffer, nada muda de 2x para cima\n- a entrada do crepúsculo vira uma cúbica na altura do Sol, de -6° a -9°, com passo de meio grau de no máximo 0,147\n- o grão de 2300 m só na borda da camada baixa, o miolo do encoberto liso\n- testes da obra 4 e a seção O custo na wiki\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "29d79a8",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/29d79a8ec54d497c4d30f13c2418719adcfe8816",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T14:13:32.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: a Ajuda, a novidade e a wiki das Opções da vista; o painel cabe no celular\n\n- horizon.css: o painel das opções com box-sizing border-box (a 390 px ele passava 18 px da borda\n  esquerda, medido na bancada) e sem a dica da engrenagem enquanto aberto.\n- Ajuda: a página do Horizonte com as Opções da vista (320 palavras), a linha nova de 2026-12-16 e a\n  linha das nuvens ilustrativas dizendo o que elas fazem hoje (uma linha por função).\n- docs/wiki/horizonte.md: as nuvens ligadas por padrão, a vista salva sem a chave reabrindo desligada,\n  e a seção nova com o antes e depois do Olhar para o astro (100 cliques em 5 telas e 2 exageros), a\n  prova pixel a pixel dos 7 efeitos em 5 telas contra os piores casos e a altura da barra.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "8956b9d",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/8956b9dad3f22626d8b87cd44fa1bdde833cf305",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T14:02:05.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: Opções da vista, nuvens ligadas por padrão e o Olhar para a Lua com o relevo\n\nO chefe da DGEO (2026-12-16) pediu testar o Olhar para a Lua, as nuvens ligadas por padrão, chaves\npara desligar os efeitos e um botão que abre como as opções da quadrícula.\n\n- olhar-para.js (enquadrarAstro): o astro no rumo, entre a régua (ou as pílulas do centro) e a barra,\n  com o relevo em pelo menos 20% da altura livre sempre que os dois cabem até 120° de campo; abaixo do\n  horizonte ou atrás do relevo, a vista vai à crista. A regra antiga deixava a Lua a 30° sem relevo,\n  o Sol a 73,6° fora da tela e o astro abaixo do horizonte olhando o chão a -45°.\n- Nuvens ligadas na vista nova; a vista salva e o slide sem a chave reabrem desligadas, como foram\n  salvos (o servidor só grava o true).\n- efeitos-da-vista.js: estrelas e Via Láctea, sombra do relevo, névoa da distância, linhas de crista,\n  discos e trajetórias, cada um com chave, guardados no navegador. No render, uniformes e um ponto só\n  (definirEfeitos, porOsEfeitos), e a sombra pausa o forno (pausar).\n- O botão Opções da vista na coluna abre o painel grid-options da quadrícula com as chaves switch da\n  casa; fecha fora, no Esc (devolvendo o foco) e pelo botão. A chave das nuvens saiu da barra e da coluna.\n- Testes: horizonte-olhar-para, horizonte-opcoes, horizonte-nuvens atualizado e o horizonte.spec.js\n  (não rodado).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "9f2b945",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/9f2b94587740f669c0753d747eabd2a29cda3743",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T13:26:22.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: as estrelas do catálogo num programa só delas e a entrada suave do crepúsculo\n\nO passe do céu ganha um segundo programa com #define ESTRELAS, compilado fora\ndo quadro quando o catálogo chega e desenhado só enquanto há estrelas: de dia o\nprograma não tem o código do catálogo. O peso da noite sai de -6° com\ninclinação zero (cúbica de Hermite até -9°), com os mesmos valores em -9° e -14°.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "6b16da8",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/6b16da8f76c46ef1cc0ceb8e9df6b1b868b939da",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T13:11:13.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: na wiki, a contagem da régua da barra antes e depois (eca6996f1, selo em célula própria, selo sob a hora)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "8e49ab3",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/8e49ab31ad84dcd297de82a3ce0db30fca5c6021",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T13:04:29.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: o selo do instante vai para baixo da hora e a barra cabe em toda tela\n\nO juiz da obra 4 reprovou a barra em três telas: a célula própria do selo (153 px) a levou de 659 para 774 px no celular deitado, sob a coluna de ferramentas; quebrou a linha da data a 360 x 640 (203 para 251 px); e a 1366 e a 1280 px alcançou o mini-mapa, que subiu 91 px para a cena.\n\n- O selo fica sob a hora, numa linha pequena, com largura fixa por faixa de vista (10,75 rem; 4,2 rem abaixo de 1344 px de vista, com o nome curto de uma palavra e o número nu, \"Náutico −10°\").\n- Onde a coluna desce até a barra, a barra se afasta dela para a esquerda (barraAoLadoDaColuna, --horizonte-desvio-da-barra); onde não há como, a primeira fileira se encosta à esquerda (horizonte--barra-sob-a-coluna).\n- No celular a régua perde o mínimo automático: some a rolagem de 2 a 3 px da linha do tempo.\n- Spec de tela a 390 x 844, 360 x 640 e 844 x 390 (com e sem nuvens) e a 1366 e 1280 (mini-mapa no canto), sem rodar; teste de unidade do nome curto; seção na wiki.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "8295546",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/82955467cb304b0cb048756ed444babd34d4c4a3",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-16T12:43:43.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-16 (SAP Gerente, Subfase vazia nas camadas de acompanhamento): a decisão do chefe de consertar no servidor (SAP 3.0 3.69.1, \"em andamento\" é não encerrado, 1cgeo/controle_acervo f71e400c com push, sem deploy); na wiki do SAP Gerente as camadas do SAP 3.0 e a regra nova; no learnings da planejar-mudanca-sistema a reprodução no QGIS 4 com interface contra o SAP 3.0 local, com a produção pela rota real e o dado no estado que o sistema deixa; no livro-razão o diagnóstico feito sobre dado semeado no caminho feliz\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "b9b7733",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/b9b7733fc6968454becbab46fd0ee2aaa0754cd7",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-16T12:39:07.000Z",
+      "author": "Maj Diniz",
+      "message": "3.69.1: \"em andamento\" no catálogo das camadas de acompanhamento é não encerrado\n\nO diálogo \"Carregar Camadas de Acompanhamento\" do SAP Gerente abre com\nem_andamento_projeto e em_andamento_lote marcados, e o catálogo exigia o\nstatus Em execução. Nada no SAP leva o lote a esse status sozinho: o lote\nNão iniciado ou Pausado que já produzia sumia das camadas de linha e de\nsubfase sem aviso, e o grupo Subfase vinha vazio (reproduzido no QGIS 4\ncontra um SAP 3.0 local, com o lote configurado pelo assistente).\n\nAgora em andamento é nem Concluído nem Concluído parcialmente, como o\ncontrato.emAndamento do SAP Gerente e o filtro da camada lote. Sem migração:\no piso do banco fica em 3.69.0.\n\nProva: catalogo_em_andamento.test.js reprova a 3.69.0 (2 de 3 casos) e passa\ncom o conserto; test:rapido 234 suítes e 5.051 testes verdes; test:banco\n3.150 de 3.152, as 2 falhas em routes/producao/modos.test.js são anteriores\n(o teste ainda espera \"Empreitada\" depois da troca do nome para \"Temática\").\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "f71e400",
+      "htmlUrl": "https://github.com/1cgeo/controle_acervo/commit/f71e400cb593e1257deca417057755195eea427a",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-16T12:32:27.000Z",
+      "author": "1º Ten Marcel",
+      "message": "Versionamento: cadastro do banco PostGIS de origem do Criar base pela tela\n\nA aba Versionamento ganha 'Bancos de origem': GET, POST e DELETE em\n/api/versionamento/origens_postgis. O POST grava o dado de producao tipo 3\ncom servidor:porta/banco, exige PRODUCAO_DB_HOSTS e nao abre conexao; a\nlista nao devolve o endereco; o DELETE recusa tipo 4 e dado em uso.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+      "sha": "aef904a",
+      "htmlUrl": "https://github.com/1cgeo/controle_acervo/commit/aef904a9a2083877527517490be11ca598ace7ff",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T11:09:18.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: chaves no laço do teste da luz da noite (lint)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "3abd415",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/3abd41592ab7e1360f4dd938968f3a690d761cfa",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T11:06:54.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: o teste da fiação das cristas aceita o fim de linha do Windows\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "456675e",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/456675e8339d00562618decf833f0739ecb7be48",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T11:06:20.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: o contorno da mesa fica, sem o ar acima do topo da sombra (decisão do dono)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "6ee986e",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/6ee986e5e18603d4a1ca19bd3c7d71d011f8429f",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T11:06:06.000Z",
+      "author": "Maj Diniz",
+      "message": "Merge commit '4f1de3988' into hc4-junta",
+      "sha": "4a03e36",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/4a03e36e95683d065f1fe4497780bcfac9234f2e",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T11:04:00.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: a crista abaixo do olho guarda a tinta pelo chão que ela esconde\n\nO horizonte distante de uma planície vista de um olho baixo saía como uma pilha de linhas de crista\nparalelas: cada ondulação salta o inverso da profundidade além do limiar. A crista abaixo do olho agora\nsó guarda a tinta se o chão que ela esconde ocuparia alguns pixels na tela, com a exigência crescendo\ncom a distância até 10 pixels a 20 km (PIXELS_DO_CHAO_ESCONDIDO); a crista acima do olho e o contorno\ncontra o céu ficam sempre. Escolhida por seleção contra o limiar que cresce com a distância, o limiar\nem pixels em volta do pixel e o comprimento mínimo do traço, no par 3 e no par 6 de Santa Maria e com\nos pares 1, 4 e 5 e a Serra do Rio do Rastro de controle.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "4f1de39",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/4f1de39881e3c6d0c283921f0a9252db90f5d89b",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T11:03:36.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: a normal lida no pixel nativo do MDE, sem as faixas do chão perto do olho\n\nCom o olho baixo e o Sol rasante (par 1 de Santa Maria, olho a 30 m, Sol a 8°), o chão sem imagem saía\nem faixas e blocos. Não era a sombra: era a normal, lida numa base de 1 m sobre o MDE bilinear, um\nmosaico de facetas com a inclinação quebrando em cada linha de pixel. A base mínima passou a 30 m, o\npixel nativo do MDE (BASE_MINIMA_DA_NORMAL_M); a conta roda no worker e não custa nada por quadro.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "847ca79",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/847ca7937ddac5b4592d3664f19bed4122f47f13",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T10:50:39.000Z",
+      "author": "Maj Diniz",
+      "message": "Merge branch 'hc4-info' into hc4-junta",
+      "sha": "849a4b7",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/849a4b7b4cd6215b41b46b12b64383c2614bf773",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T10:50:37.000Z",
+      "author": "Maj Diniz",
+      "message": "Merge branch 'hc4-nuvens' into hc4-junta",
+      "sha": "47f37fb",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/47f37fb0cd747605f948a4be78143dea358af39b",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T10:50:36.000Z",
+      "author": "Maj Diniz",
+      "message": "Merge branch 'hc4-estrelas' into hc4-junta",
+      "sha": "9729b2a",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/9729b2ab1fb6ebed3ba84c5be413d59fe5694cb6",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T10:47:45.000Z",
+      "author": "Maj Diniz",
+      "message": "Ajuda do Horizonte: crédito das estrelas do catálogo Hipparcos na linha \"o céu\"\n\nO chefe pôs o crédito \"estrelas: ESA, Hipparcos (CC BY-NC 3.0 IGO)\" só na tabela \"Ler o resultado\"\n(2026-12-16), e não na legenda da imagem salva. A página segue no teto, com 320 palavras.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "8ca3177",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/8ca3177928226690ef4684937091e408f4c09737",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T10:44:23.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: a luz como informação (régua de luz, selo, pílula do que é ilustração, Sol de frente, imagem ampliada)\n\nDecisões do Chefe da DGEO de 2026-12-16:\n- a régua da hora pinta os crepúsculos civil, náutico e astronômico e a noite em tons, sem rótulo,\n  com traços no ICMN e no FCVN, pelo modelo de luz da régua do mapa (criarLuzDaRegua, opção\n  astronomico); a faixa do dia segue a do nascer e pôr reais;\n- o selo do instante ao lado da hora (Dia, Crepúsculo civil, náutico, astronômico, Noite) e a\n  altura do Sol, com a dica dos horários teóricos e reais; a classe sai das faixas (classeEm), que\n  batem com o USNO a um minuto, e não da altura aparente, que atrasa 2,2 a 2,6 min;\n- uma pílula discreta do que é ilustração (relevo clareado, céu e ar de dia limpo, nuvens), também\n  na legenda da imagem salva e na dica das nuvens;\n- o Sol de frente (abaixo de 15°, a até 20° do eixo, acima do relevo; convenção dita na dica) e o\n  raio do azimute do Sol no mini-mapa;\n- o aviso da imagem ampliada pelo chão mais próximo da grade, com o limiar 30 medido numa varredura\n  da altura do olho no relevo e na imagem reais da DSG.\n\nTestes de unidade novos (USNO 2026 em Porto Alegre e Brasília, controle negativo do selo pela\naltura), trecho de tela no horizonte.spec.js (não rodado), Ajuda (horizonte.mdx a 319 palavras,\nnovidades) e a seção da wiki.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "5f0e4bf",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/5f0e4bfd9bd9f4dd91a6aedc11a58372f67eb68c",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T10:43:34.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: estrelas do catálogo Hipparcos no lugar das sorteadas\n\nO céu da noite troca as estrelas sorteadas por hash pelo catálogo principal do\nHipparcos (ESA SP-1200), até V 6,5: 8.874 estrelas, com o crédito \"ESA, Hipparcos\n(CC BY-NC 3.0 IGO)\". O uso não comercial foi decisão do chefe.\n\n- frontend/scripts/estrelas/gera.py gera estrelas-do-catalogo.js (45 kB gzip),\n  com o movimento próprio levado de J1991.25 a 2026,0. O renderer só o carrega\n  por import() quando a noite aparece na vista.\n- estrelas.js faz a precessão IAU 1976 até a data, o tempo sideral, a latitude\n  e a refração do Sol (suncalc), mais a grade do cubo (128 células por face,\n  margem de 0,3°), a cor pelo B-V e a extinção pelo próprio ar do céu.\n- O shader percorre a lista da célula com texelFetch e desenha cada estrela\n  como gaussiana de 0,6 a 1,2 px, com o mesmo apagar de hoje pelo céu, pelo\n  luar e pelas nuvens. A Via Láctea fica no plano galáctico real.\n- horizonte-estrelas.test.js confere cinco estrelas em três instantes contra\n  o astropy (ERFA) com a nova redução do Hipparcos: pior desvio de 0,028°. Sem\n  a precessão o desvio vai a 0,89°. Confere também o polo sul celeste, a grade\n  e a Via Láctea.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "8895cac",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/8895cac6edc3e76e90317db86c789a066aad2045",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T10:35:54.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: a wiki conta as leituras do ruído do cúmulo como são (quatro)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "5a74729",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/5a7472968ab5b7b1f33e93d201ea98c156fb92ed",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T10:35:02.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: o cúmulo pela espessura, laranja e rosa no pôr do Sol, volume ao meio-dia e borda macia\n\nContra o protótipo (pares de Santa Maria) as nuvens saíam num laranja pálido ao\npôr do Sol, cinza-azuladas e chapadas ao meio-dia, com borda firme e miolo liso.\nAs três causas estavam no desenho do cúmulo, não no ruído:\n\n- A luz do Sol no cúmulo era a do chão com o Sol um mergulho inteiro acima (a\n  do Sol a 0,5° saía como a do Sol a 2°, verde a 0,38 do vermelho). Pela marcha\n  do ar dos dois caminhos, o feixe na camada vale 0,45 do mergulho:\n  solNaCamadaBaixa (verde a 0,30). A camada apaga onde apagava. O piso 0,35 de\n  compensacaoDaExposicao não era a causa (0,15 e 0,25 provados nas fotos\n  deixaram o cúmulo rosa acinzentado) e ficou.\n- A luz lia a opacidade, 1 em quase toda a nuvem. camadaBaixa devolve opacidade\n  e espessura das mesmas duas leituras, e a luz lê a espessura: a luz que\n  atravessa cai com ela, a do céu chega menos à base grossa, e o lado visto\n  perto do horizonte só é o aceso com a fonte atrás do olho.\n- A rampa da opacidade é 0,06 mais larga de cada lado, com o mesmo meio\n  (mesmo contorno e mesma cobertura); cobertura 0 continua céu limpo.\n\nRuído, quantis do original, deriva pelo instante e camada alta sem mudança.\n\nBancada (relevo e imagem reais da DSG, UHD 770, 11 poses antes e depois):\nnenhum pixel de terreno muda; desligadas, fotos idênticas; borda mais larga e\nmiolo com mais variação em todas as poses; meio-dia menos azul (b-r de 14 para\n3 a 9); pôr do Sol mais vermelho (r-b 86 contra 59) e mais saturado; o mesmo\ninstante dá a mesma foto. Custo a 1080p com cobertura 0,6 igual ao de antes\ndentro do ruído (parado: ligadas agora contra antes -0,20 ms).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "2637025",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/2637025d9e58e427d971c4c01041aa25fd7e2c25",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T10:27:20.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: a fase da Lua legível à noite, o disco do Sol à tarde, sem a laje da Lua cheia, a forma do relevo sem Lua e o crepúsculo náutico mais claro\n\n- A luz cinzenta da Lua com teto na tela (0,12 do céu atrás do disco): no par 6 o lado escuro foi de +149 para +5 níveis do céu em volta.\n- O disco do Sol mais claro e mais branco com o Sol alto (a cor vai de 0,35 a 0,15 entre 2° e 8°): a 7,4° o centro passa de +2 para +15 de luminância sobre o céu, e o pôr do Sol segue dourado.\n- O ombro da leitura da noite (ombroDaNoite): o chão de perto sob a Lua cheia de 98 para 79, a ordem com a noite sem Lua mantida.\n- A forma pela luz do céu (formaPeloCeu): a encosta escurece 4 vezes o que já escurecia, só na leitura da noite; o relevo sem Lua e sem imagem deixa de ser chapa.\n- O crepúsculo náutico: o peso a -9° de 0,30 para 0,63, as pontas de -6° e -14° iguais; o relevo longe de 44,5 para 50,8 (F2: 56,9).\n- Controles de dia e o crepúsculo a -6° idênticos pixel a pixel; testes em horizonte-luz-da-noite.test.js; seção na wiki.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "2258930",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/2258930c22162f998c7aee6325ef139d09b2ab62",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T05:45:51.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: a prova das nuvens no celular mede o grupo, não uma altura fixa da barra\n\nO teste do celular tem o Alvo dos símbolos na barra, que já dobra a linha dos ajustes: a\naltura fixa de 60 px reprovava sem defeito. A prova passa a ser o grupo desligado sem caixa e\na fileira a mais quando liga. Na wiki, o arquivo do protótipo sai das crases, que o teste de\nintegridade lê como caminho deste repositório.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "eca6996",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/eca6996f1a94059ee29647916467b5afbc3bf5ee",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T05:24:02.000Z",
+      "author": "Maj Diniz",
+      "message": "feat(horizonte): nuvens no celular pela coluna e luz do cúmulo casada com o protótipo\n\nCelular (decisão do dono): a chave \"Nuvens\" vira botão de 44 px da coluna\nde ferramentas (nuvens-coluna) e o grupo da barra só aparece com as nuvens\nligadas. Desligadas, a barra é a do main: a 390 px a linha dos ajustes tem\n53 px e a barra 155; ligadas, 101 e 203. Desktop (40/41 px) e tablet\n(44/45 px) sem mudança. O spec de tela e o teste de unidade seguem o lugar\nnovo.\n\nQualidade, contra o protótipo no mesmo instante e na mesma geometria:\n- o shader do cúmulo é o mesmo do original, e a borda firme e o miolo liso\n  de uma amostra só também são do original;\n- o ruído do cliente tinha outra distribuição (média 0,50 contra 0,53 e\n  0,58): cada canal agora casa por posto com os quantis do protótipo;\n- a exposição da vista levava o cúmulo do Sol a 8° a 3,3 vezes o do\n  meio-dia, no ombro da curva de tom, chapado e creme. A luz do Sol nas\n  nuvens passa por compensacaoDaExposicao (lei do protótipo, piso 0,35) e\n  sai 1,5 vez, com miolo cinza e borda dourada como no original.\nLer o zênite como o protótipo foi provado e recusado: acendia a base do\ncúmulo no crepúsculo.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "16c4f17",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/16c4f176be583fc614e3ef719c34b626f7055d53",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-16T03:25:40.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: nuvens ilustrativas, desligadas por padrão, com chave e cobertura\n\nDecisão do dono (2026-12-15): \"procedural com chave\". As nuvens do protótipo\n\"Horizonte em movimento\" entram pelo mesmo método (cúmulos a 2.200 m, cirros e\nescamas a 8.500 m), desligadas por padrão, com o grupo \"Nuvens\" na linha dos\najustes da barra e a cobertura de 0% a 100%. A tela diz que é céu inventado:\n\"Nuvens ilustrativas: não são previsão do tempo\", e a imagem salva leva\n\"nuvens ilustrativas, não são previsão\" na legenda.\n\n- horizon_tool/nuvens.js: o ruído gerado no cliente, com semente e tileável\n  (256 x 256 RGBA, a receita do mat_nuvem do protótipo, sem binário no\n  repositório), a geometria pela elevação verdadeira e pela cota do olho, a\n  deriva pelo instante da régua de hora, a luz por camada (o Sol até o mergulho\n  do horizonte da camada, a Lua, a noite quase preta) e o GLSL.\n- render-cilindrico.js: as nuvens só nos pixels de céu, antes da exposição e do\n  tom, tapando estrelas e discos; custo zero desligadas (define NUVENS, sem\n  textura nem uniforme por quadro); definirNuvens e o retrato do quadro.\n- interface.js, vista-salva.js, slide do briefing, assinatura da miniatura,\n  vigia da vista e servidor (fecharVistaDoHorizonte): as chaves nuvensLigadas e\n  coberturaDasNuvens só quando ligadas, e as vistas de antes não mudam.\n- Testes de unidade (frontend e backend) e o celular do horizonte.spec.js.\n- Wiki do Horizonte (seção \"As nuvens ilustrativas\"), a página da Ajuda e as\n  novidades.\n\nCusto na UHD 770 em 1920 x 1080 (relevo e imagem reais da DSG, cobertura 60%,\n4 rodadas intercaladas): parado 120° +0,55 a +0,60 ms, órbita +0,03 ms;\ndesligadas contra o main dentro do ruído.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFLBWBi3Ttvf2NuEuYb",
+      "sha": "89482fc",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/89482fcd1d7b695c440a601b4829a527246c258a",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
     {
       "repo": "1cgeo/ebgeo_web",
       "date": "2026-12-16T01:44:38.000Z",
