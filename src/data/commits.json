@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2026-12-17T01:22:46.990Z",
+  "lastUpdate": "2026-12-17T16:23:30.838Z",
   "repoLastUpdate": {
-    "1cgeo/ebgeo_web": "2026-12-16T19:09:51.000Z",
+    "1cgeo/ebgeo_web": "2026-12-17T12:03:14.000Z",
     "1cgeo/ebgeo_web@egbeo1.1": "2025-11-11T10:26:46.468Z",
     "1cgeo/servico_nomes_geograficos": "2026-07-26T14:30:30.000Z",
     "1cgeo/ebgeo_web_2": "2025-11-11T10:26:46.468Z",
@@ -57,7 +57,7 @@
     "1cgeo/github_dashboard": "2026-11-30T18:20:20.000Z",
     "1cgeo/pit_ia_2025": "2026-01-21T17:48:57.000Z",
     "1cgeo/autolabeller": "2026-11-10T10:06:18.000Z",
-    "1cgeo/chefe_dgeo": "2026-12-16T21:47:43.000Z",
+    "1cgeo/chefe_dgeo": "2026-12-17T14:29:02.000Z",
     "dsgoficial/curso_dsgtools": "2026-06-12T16:24:12.000Z",
     "1cgeo/ebgeo_backend": "2026-07-18T17:11:51.000Z",
     "1cgeo/ebgeo_web@integracao_backend": "2026-09-30T21:37:52.000Z",
@@ -126,7 +126,7 @@
     "1cgeo/ebgeo_campo": true
   },
   "stats": {
-    "totalCommits": 12807,
+    "totalCommits": 12825,
     "commitsPerYear": {
       "2024": 1513,
       "2025": 1802
@@ -136,7 +136,7 @@
       "2025": 35
     },
     "commitsByRepo": {
-      "1cgeo/ebgeo_web": 4561,
+      "1cgeo/ebgeo_web": 4570,
       "1cgeo/servico_nomes_geograficos": 29,
       "1cgeo/doc_ortoimagem": 48,
       "1cgeo/doc_topografica": 121,
@@ -183,7 +183,7 @@
       "1cgeo/dsg-edit": 80,
       "1cgeo/pit_ia_2025": 8,
       "1cgeo/autolabeller": 154,
-      "1cgeo/chefe_dgeo": 1847,
+      "1cgeo/chefe_dgeo": 1856,
       "1cgeo/fotos_aereas": 32,
       "1cgeo/l2tools": 104,
       "1cgeo/ia_vegetacao": 67,
@@ -191,6 +191,168 @@
     }
   },
   "commits": [
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-17T14:29:02.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-17 (pedido da Esc Sau/3ª RM no SAP 3.0): a carta das OM do RS do EBGeo catalogada como produto temático antes do pedido, com a moldura tirada do quadro da carta; na skill mapa-om-ebgeo o passo 10 e o script produto_acervo.py; decisão com o raio (produto 7363, pedido 278); estado no PROJECT do mapa das OM\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "7b03618",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/7b03618511781b9f5ccb36d58e7d4d33e5e85ad8",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-17T14:16:05.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-17 (mapas das OM de RS, SC e PR em 80 x 62 cm): skill nova mapa-om-ebgeo com os scripts da série estadual (busca de rótulo no centro visual, estilo legível, organograma recortado, gravação e releitura pela API) e os parâmetros de cada estado; na wiki ebgeo-web o defeito do mapa criado pela API de sync e o remédio; decisões do RS e de SC e PR com o raio; estado no PROJECT do mapa das OM; dois eventos no livro-razão\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "135e6af",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/135e6af6526066f92d5b6e66c280c986e52f7b10",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-17T14:08:58.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-17 (DPI da carta topográfica: de onde vem o 600)\n\nNa wiki do ferramentas-edicao o critério do 600 (2 pixels na curva de 0,1 mm, dpi ≥ k × 25,4 / w, com k = 1 bastaria 300; o juiz é a impressão na T1700) e o LZW P1 a 1,7 vez o DEFLATE P1. Em conventions/fontes.md a conta montada por mim que se apresenta com o limiar à vista. No livro-razão a conta apresentada como derivação.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "6250ea7",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/6250ea79c183719baebdf8386019557776bc0cb9",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-17T13:23:49.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-17 (editor da base contínua, DSG 2028): os dez relatórios das frentes guardados em 01-Projects/dsg2028/editor/relatorios, inclusive os inventários do que herdar do DsgTools, da ferramentas_edicao e do SAP Operador; a tolerância em metro no terreno, porque o vetor da base não tem escala, no PROJECT, no motor-logico e nas peculiaridades; na wiki, o dsg-edit como protótipo que não é referência, os atalhos globais e a configuração que o pacote manda e ninguém lê no sap-operador, a célula do GAIT que guarda combinações de atributo e não ids, e as regras de domínio do editor na base-continua; no MEMORY o ponteiro do editor; em escrita.md a lista de pendências como pergunta com caso concreto; em subagentes.md a decisão antiga como hipótese no briefing; três eventos no livro-razão\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3U35oYf4aDMmwX33Cz",
+      "sha": "88fc71a",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/88fc71ac86d845f7b219a1ef6fafe354c87d3459",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-17T13:10:08.000Z",
+      "author": "Maj Diniz",
+      "message": "DSG 2028, editor da base contínua: o artefato de discussão do software próprio que substitui o QGIS e os plugins, copiado em 01-Projects/dsg2028/editor/index.html, com a seção de interface (janela principal, radial, prévia de divisão, painel Para finalizar, fila de revisão, tela de conflito e o mapa de teclas herdado do DsgTools); as quatro entradas de decisão do chefe de 2026-12-17 (divisão e fusão com sucessoras e linhagem, geocódigo como identidade, desfazer divisão restaurando a original, núcleo local, carta na primeira versão, sem escala no vetor, primitiva como feição própria, conflação de todo insumo, roteamento e endereços, desktop primeiro e modo deslogado); o estado no PROJECT do dsg2028\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3U35oYf4aDMmwX33Cz",
+      "sha": "b8f2c1a",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/b8f2c1a2990249d3ac1264c8afc9be3a0c6eb36e",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-17T12:17:42.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-17 (fechamento das triagens de software): no passo 16 da retrospectiva, o guard de caminhos que barra a barra invertida escapada num literal de código e o conserto pelo marcador path-ok com o porquê\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Sdnp8sb3WxJKdmJNH",
+      "sha": "85a5dad",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/85a5dad8046c87798500dba7a0866ddc84badd36",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-17T12:11:20.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-17 (sete triagens de software para o EBGeo Web): as decisões do chefe sobre RustGIS, GeoLibre, God's Eye View, Kepler.gl, World Monitor, Placemark e CalTopo, juntadas no REF_SOFTWARES_2026_12_17.md do ebgeo_web com 24 ideias depois da conferência no código, e as quatro decisões anteriores revistas (ArcGIS, zona de pouso, elipsoide, localizar e substituir); 160 linhas no catálogo da radar-ideias-ebgeo; na skill o modo de triagem de um software com os scripts da página e do catálogo, e a conferência das aprovadas antes de gravar; no livro-razão as negativas no código e as decisões anteriores não mostradas; na wiki do God's Eye View as nuvens do GOES que já existiam\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Sdnp8sb3WxJKdmJNH",
+      "sha": "09666ed",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/09666ed1dc222bd8aa84ac58eca8216af6b1eb83",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-17T12:03:14.000Z",
+      "author": "Maj Diniz",
+      "message": "docs: as sete triagens de software num arquivo só, conferidas no código\n\nREF_SOFTWARES_2026_12_17.md junta o RustGIS, o GeoLibre, o God's Eye\nView, o Kepler.gl, o World Monitor, o Placemark e o CalTopo, agrupados\npor área do EBGeo. A conferência das 26 aprovadas contra a main tirou\nduas que já existiam (as nuvens do GOES e a lista \"Neste ponto (N)\"),\ne o chefe decidiu as cinco que contrariavam decisão anterior: o ArcGIS\nREST volta, a zona de pouso usa manual americano, toda medida vai ao\nelipsoide e localizar e substituir entra ao lado do Preencher. Ficam 24.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Sdnp8sb3WxJKdmJNH",
+      "sha": "f4622f2",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/f4622f2f268c29457094b9c8cc7de2f6947c66a8",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-17T11:48:17.000Z",
+      "author": "Maj Diniz",
+      "message": "docs: triagem do CalTopo com o parecer do chefe (2 de 19 entram)\n\nAchar zona de pouso pelo terreno e cobertura de celular por operadora. As\n17 recusadas ficam listadas para não voltarem.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Sdnp8sb3WxJKdmJNH",
+      "sha": "0a82c4f",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/0a82c4fc6552abe43306f4f0fda3063b9a409d8d",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-17T11:48:17.000Z",
+      "author": "Maj Diniz",
+      "message": "docs: triagem do Placemark com o parecer do chefe (6 de 15 entram)\n\nÂngulo reto ao desenhar, coordenada digitada do vértice, escolha entre\nfeições sobrepostas, localizar e substituir na tabela, apagar vários\nvértices e a caixa envolvente como opção do Contorno Externo. Continuar a\nlinha pela ponta já existia; as 8 recusadas ficam listadas.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Sdnp8sb3WxJKdmJNH",
+      "sha": "2bab63b",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/2bab63b80d454a5a66e6da588d0c9d2b1d80e4ca",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-17T11:44:59.000Z",
+      "author": "Maj Diniz",
+      "message": "livro-razão: a triagem dos DEMANDAS do ebgeo_web feita sobre clone defasado, sem fetch (desfeita)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "ad92562",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/ad925624ee8a364d207fabf0645de0daddeb5238",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-17T11:41:21.000Z",
+      "author": "Maj Diniz",
+      "message": "docs: triagem do World Monitor com o parecer do chefe (nenhuma das 18 entra)\n\nAs 18 ideias ficam listadas como recusadas, para não voltarem sem fato\nnovo.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Sdnp8sb3WxJKdmJNH",
+      "sha": "d570b54",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/d570b54f4f00e6fe1944ae45b2a5d9785c596596",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-17T11:40:28.000Z",
+      "author": "Maj Diniz",
+      "message": "docs: triagem do Kepler.gl com o parecer do chefe (nenhuma das 21 entra)\n\nAs 21 ideias ficam listadas como recusadas, para não voltarem sem fato\nnovo.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Sdnp8sb3WxJKdmJNH",
+      "sha": "76877c4",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/76877c45c9bc652034255b48b07e268a6e3766a6",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-17T10:44:27.000Z",
+      "author": "Maj Diniz",
+      "message": "docs: triagem do God's Eye View com o parecer do chefe (6 de 21 entram)\n\nDo alvo à câmera ao vivo mais próxima, órbita e travelling dentro do\nslide, estado honesto de cada camada ao vivo, área queimada, nuvens do\nsatélite meteorológico na linha do tempo e raios. As 15 recusadas ficam\nlistadas para não voltarem.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Sdnp8sb3WxJKdmJNH",
+      "sha": "9eea38b",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/9eea38b9c75757ad020f3cb58007fd579d351b9b",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-17T10:36:56.000Z",
+      "author": "Maj Diniz",
+      "message": "docs: triagem do GeoLibre com o parecer do chefe (6 de 24 entram)\n\nComprimento de cada lado do polígono, medida no elipsoide, caneta na\napresentação do briefing, quilômetro da rodovia como ponto, cache do\ntrabalho no navegador (com os testes que o chefe pediu) e seguir quem\napresenta, que reverte a decisão de 2026-11-28. As 18 recusadas ficam\nlistadas para não voltarem.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Sdnp8sb3WxJKdmJNH",
+      "sha": "16bbea5",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/16bbea573b57c6284f99d4466fb5cd0e65c90546",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-17T10:31:23.000Z",
+      "author": "Maj Diniz",
+      "message": "docs: ideias de nível de detalhe da malha do Horizonte para a placa integrada\n\nNota sem código: por que a integrada paga vértices, quatro ideias de LOD com o máximo\npreservado, o plano de medir o teto na UHD 770 antes de construir, e quem já fez.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qamgv4r1AK62SdiiJ",
+      "sha": "b932525",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/b932525423f05bd56271367baa6639f0deeb11d7",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-17T10:29:37.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-17 (Horizonte em Rust e LOD): a decisão do chefe de não portar o Horizonte para Rust, porque o quadro é de GPU e na integrada pesam os vértices; na wiki do EBGeo Web o porquê e o LOD da malha ainda em ideia; no PROJECT do ebgeo-horizonte-ceu a nota de LOD na raiz do ebgeo_web, com o teto por medir na UHD 770; na medir-desempenho-web a leitura da máquina antes de propor o plano (reincidência de 2026-11-19, que subiu para o passo 1) e um item movido para o detalhe; no livro-razão a placa prometida sem ler a máquina\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Qamgv4r1AK62SdiiJ",
+      "sha": "92d3544",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/92d354442073d34501fcf33e88e0297d8779f033",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-17T10:27:32.000Z",
+      "author": "Maj Diniz",
+      "message": "docs: triagem do RustGIS com o parecer do chefe (6 de 42 entram)\n\nPlanilha XLSX e ODS com coordenada, GetFeatureInfo no clique do WMS,\no mais próximo e a matriz pela estrada, OGC API Features e ArcGIS REST\npor endereço, importar sem perder o que o arquivo traz e modelo de atlas.\nAs 36 recusadas ficam listadas para não voltarem.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3Sdnp8sb3WxJKdmJNH",
+      "sha": "aa9d3fd",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/aa9d3fdf5d60b128b8af568bba1cbb3e56397c8e",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
     {
       "repo": "1cgeo/chefe_dgeo",
       "date": "2026-12-16T21:47:43.000Z",
