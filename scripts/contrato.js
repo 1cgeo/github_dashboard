@@ -70,6 +70,26 @@ export const repositories = [
   { repository: '1cgeo/l2tools', branch: '' },
   { repository: '1cgeo/ia_vegetacao', branch: '' },
   { repository: 'dsgoficial/curso_dsgtools', branch: '' },
+  // A sap3 e a branch viva do SAP 3.0 nestes plugins; a padrao e legado.
+  { repository: 'dsgoficial/SAP_Gerente', branch: 'sap3' },
+  { repository: 'dsgoficial/SAP_Operador', branch: 'sap3' },
+  { repository: 'dsgoficial/ferramentas_edicao', branch: 'sap3' },
+  { repository: '1cgeo/ebgeo_acervo', branch: '' },
+  { repository: '1cgeo/ebgeo_3d', branch: '' },
+  { repository: 'dsgoficial/ebgeo_campo-app', branch: '' },
+  { repository: '1cgeo/sap_dsg', branch: '' },
+  { repository: '1cgeo/ferramentas_drone', branch: '' },
+  { repository: '1cgeo/geoagro-smooth', branch: '' },
+  { repository: '1cgeo/tarja-1cgeo', branch: '' },
+  { repository: '1cgeo/dsgdem', branch: '' },
+  { repository: '1cgeo/video_operacoes', branch: '' },
+  { repository: '1cgeo/horizonte-cenario', branch: '' },
+  { repository: '1cgeo/editor-apresentacoes', branch: '' },
+  { repository: '1cgeo/batalhas', branch: '' },
+  { repository: 'dsgoficial/ebgeo-apresentacao', branch: '' },
+  { repository: 'dsgoficial/dsg-apresentacao', branch: '' },
+  { repository: 'dsgoficial/ebgeo', branch: '' },
+  { repository: 'dsgoficial/ebgeo-video', branch: '' },
 ];
 
 export const authorMapping = {
@@ -108,7 +128,9 @@ export const authorMapping = {
   'e-tadeu': "Cap Tadeu",
   'J Estevez': "2º Sgt Alvarez",
   'JeanAlvarez': "2º Sgt Alvarez",
+  'Estevez Codando': "2º Sgt Alvarez",
   'Matheus Campos': "1º Ten Campos",
+  'matheusfields': "1º Ten Campos",
   'Thiago Arruda': "1º Sgt Arruda",
   'IsaacuchoaIME': "1º Ten Isaac",
   'JaimeGuilherme': "1º Ten Jaime",
@@ -134,6 +156,24 @@ export const authorMapping = {
 // Diferente de shouldIncludeCommit (dependabot, github-actions): la o commit
 // inteiro e ruido e sai da conta. Aqui o commit fica e so o nome sai.
 export const AUTORES_NAO_EFETIVO = new Set(['Claude']);
+
+// Autores de FORA da DGEO cujo commit sai da conta inteira.
+//
+// Fork de projeto externo traz o historico do autor original: o trabalho e
+// dele, nao do efetivo. Caso medido: o 1cgeo/geoagro-smooth (variante do
+// projeto MIT da GeoAgro) tinha 18 commits de Mariano Bonelli em dezembro de
+// 2026 e 1 da DGEO (decisao do chefe da DGEO, 2026-12-21). Casa o login do
+// GitHub ou o nome do autor no git.
+export const AUTORES_EXTERNOS = new Set(['marianobonelli', 'Mariano Bonelli']);
+
+/** O commit e de autor externo a DGEO? */
+export function ehAutorExterno(commit) {
+  const nome = commit && commit.commit && commit.commit.author
+    ? commit.commit.author.name
+    : undefined;
+  const login = commit && commit.author ? commit.author.login : undefined;
+  return AUTORES_EXTERNOS.has(nome) || AUTORES_EXTERNOS.has(login);
+}
 
 // O nome do agente vem com SUFIXO variavel ("Claude (Chefe DGEO)"), entao um
 // Set de literais casa so a grafia que alguem lembrou de cadastrar. Em
@@ -188,6 +228,10 @@ export function shouldIncludeCommit(commit) {
   // Sem pessoa ele sai da conta inteira, e nao so da coluna Efetivo: a 5.1
   // reporta o trabalho do efetivo (decisao do chefe da DGEO, 2026-08-31).
   if (autorDoCommit(commit) === null) {
+    return false;
+  }
+
+  if (ehAutorExterno(commit)) {
     return false;
   }
 

@@ -178,3 +178,28 @@ test('o CSV separa o efetivo por ponto e virgula mais espaco', () => {
   assert.equal(linhas[1], 'a,3,Maj Diniz; Ten Marcel')
   assert.equal(linhas[2], 'b,1,Maj Borba')
 })
+
+test('commit de autor externo sai da conta, pelo login ou pelo nome, e o da DGEO no mesmo fork fica', () => {
+  // Formas reais do 1cgeo/geoagro-smooth (API do GitHub, 2026-12-21).
+  const externo = { author: { login: 'marianobonelli' }, commit: { author: { name: 'Mariano Bonelli' }, message: 'smooth: renest' } }
+  const soNome = { author: null, commit: { author: { name: 'Mariano Bonelli' }, message: 'x' } }
+  const dgeo = { author: { login: 'dinizime' }, commit: { author: { name: 'dinizime' }, message: 'atalho exato no renest' } }
+  assert.equal(shouldIncludeCommit(externo), false)
+  assert.equal(shouldIncludeCommit(soNome), false)
+  assert.equal(shouldIncludeCommit(dgeo), true)
+})
+
+test('nomes crus do commits.json de 2026-12-21 viram o militar, e reaplicar o mapa e idempotente', () => {
+  const casos = {
+    'Estevez Codando': '2º Sgt Alvarez',
+    'matheusfields': '1º Ten Campos',
+    'ventura': '1º Ten Ventura',
+    'venturaluisbr': '1º Ten Ventura',
+    'kretzer': 'Alu Kretzer',
+    'Antônio Ignacio': 'Alu Ignacio'
+  }
+  for (const [cru, militar] of Object.entries(casos)) {
+    assert.equal(authorMapping[cru], militar, cru)
+    assert.equal(authorMapping[militar] || militar, militar, militar)
+  }
+})

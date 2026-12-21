@@ -3,6 +3,7 @@ import React, { useState, useEffect, lazy, Suspense } from 'react';
 import { Container, Box, CircularProgress, Chip, useTheme, useMediaQuery } from '@mui/material';
 import { Schedule } from '@mui/icons-material';
 import commitData from '../data/commits.json';
+import { normalizeAuthorName } from '../../scripts/contrato.js';
 
 // Componentes com lazy loading agrupados por funcionalidade
 const DashboardHeader = lazy(() => import(/* webpackChunkName: "header" */ './dashboard/DashboardHeader'));
@@ -49,9 +50,14 @@ function GitHubDashboard() {
 
   useEffect(() => {
     try {
+      // O fetchData normaliza o autor no momento da coleta e nunca revisita
+      // commit ja gravado: handle mapeado depois ficaria cru no historico.
+      // Reaplicar o authorMapping na leitura conserta, e e idempotente (o
+      // dashboard_cli/lib/dados.js faz o mesmo).
       const repoPrivate = commitData.repoPrivate || {};
       const commits = commitData.commits.map(commit => ({
         ...commit,
+        author: normalizeAuthorName(commit.author),
         date: new Date(commit.date),
         isPrivate: repoPrivate[commit.repo] === true
       }));
