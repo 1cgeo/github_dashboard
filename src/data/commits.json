@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-24T17:09:58.876Z",
+  "lastUpdate": "2026-12-25T00:02:52.949Z",
   "repoLastUpdate": {
     "1cgeo/ebgeo_web": "2026-12-24T00:07:18.000Z",
     "1cgeo/ebgeo_web@egbeo1.1": "2025-11-11T10:26:46.468Z",
@@ -25,7 +25,7 @@
     "dsgoficial/EBGeo": "2026-04-14T13:47:15.000Z",
     "1cgeo/prototipo_busca_llm": "2025-11-11T10:26:46.468Z",
     "1cgeo/prototipo_colaboracao_tempo_real": "2025-11-11T10:26:46.468Z",
-    "1cgeo/controle_acervo": "2026-12-24T09:42:00.000Z",
+    "1cgeo/controle_acervo": "2026-12-24T22:57:25.000Z",
     "1cgeo/ferramentas_acervo": "2025-11-11T10:26:46.468Z",
     "dsgoficial/pto_controle": "2026-12-23T17:23:21.000Z",
     "dsgoficial/servico_autenticacao": "2026-07-25T12:26:44.000Z",
@@ -61,12 +61,12 @@
     "dsgoficial/curso_dsgtools": "2026-06-12T16:24:12.000Z",
     "1cgeo/ebgeo_backend": "2026-07-18T17:11:51.000Z",
     "1cgeo/ebgeo_web@integracao_backend": "2026-09-30T21:37:52.000Z",
-    "1cgeo/fotos_aereas": "2026-12-24T02:55:15.000Z",
+    "1cgeo/fotos_aereas": "2026-12-24T17:32:21.000Z",
     "1cgeo/ia_vegetacao": "2026-12-11T14:56:21.000Z",
     "1cgeo/l2tools": "2026-12-14T13:54:47.000Z",
     "1cgeo/dsg_topology": "2026-10-04T09:47:16.000Z",
     "1cgeo/dsg_versioning": "2026-10-12T21:03:12.000Z",
-    "1cgeo/dsg-edit": "2026-12-24T02:25:28.000Z",
+    "1cgeo/dsg-edit": "2026-12-24T23:27:48.000Z",
     "1cgeo/ebgeo_produtor": "2026-12-23T19:41:42.000Z",
     "1cgeo/sap_master": "2026-11-09T12:17:34.000Z",
     "1cgeo/ebgeo_campo": "2026-12-23T10:04:04.000Z",
@@ -161,7 +161,7 @@
     "dsgoficial/ebgeo-video": false
   },
   "stats": {
-    "totalCommits": 14562,
+    "totalCommits": 14624,
     "commitsPerYear": {
       "2024": 1513,
       "2025": 1802
@@ -190,7 +190,7 @@
       "dsgoficial/EBGeo_Desktop": 147,
       "1cgeo/prototipo_busca_llm": 26,
       "1cgeo/prototipo_colaboracao_tempo_real": 20,
-      "1cgeo/controle_acervo": 796,
+      "1cgeo/controle_acervo": 799,
       "dsgoficial/pto_controle": 49,
       "dsgoficial/servico_autenticacao": 14,
       "dsgoficial/servico_edicao": 20,
@@ -215,11 +215,11 @@
       "1cgeo/github_dashboard": 65,
       "1cgeo/dsg_topology": 186,
       "1cgeo/dsg_versioning": 151,
-      "1cgeo/dsg-edit": 876,
+      "1cgeo/dsg-edit": 934,
       "1cgeo/pit_ia_2025": 8,
       "1cgeo/autolabeller": 154,
       "1cgeo/chefe_dgeo": 1950,
-      "1cgeo/fotos_aereas": 47,
+      "1cgeo/fotos_aereas": 48,
       "1cgeo/l2tools": 104,
       "1cgeo/ia_vegetacao": 67,
       "dsgoficial/curso_dsgtools": 59,
@@ -243,6 +243,321 @@
   },
   "commits": [
     {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T23:27:48.000Z",
+      "author": "Maj Diniz",
+      "message": "Erro na base: o operador relata, da edição da carta, o erro da base contínua\n\nO programa busca a feição como está na base, propõe o valor certo de cada campo que difere e manda o relato ao SAP 3.0 (3.84.0 em diante). A forma da carta nunca vai. Nada trava a conclusão: o que mudou e não se relatou aparece como lembrete. Sem rede o relato espera na fila da cópia. Quem corrige a base lê o apontamento, ou responde que não procede.\n\nProvado contra o SAP de verdade por crates/sessao/tests/erro_na_base_sap.rs.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJFyWus62KDdjCt1t7",
+      "sha": "f9df35c",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/f9df35c6040066c72badc39546595896100f3115",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T23:27:47.000Z",
+      "author": "Maj Diniz",
+      "message": "Carta: a feição que não entra na moldura não sai na folha nem aparece na tela\n\nO símbolo de quem fica logo fora invadia a beira da carta (chefe, 2026-12-24). A régua é a DaFolha, um metro para dentro da moldura. No modo carta o clique também não a pega, e fica à vista só a de fora com o nome posto na folha, que é erro a desfazer.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJFyWus62KDdjCt1t7",
+      "sha": "f9984e4",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/f9984e4978e9107a50313be37bc3c10efa235d1c",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T23:27:37.000Z",
+      "author": "Maj Diniz",
+      "message": "Generalização: os pedaços da edificação cortada na moldura se julgam juntos\n\nA generalização roda antes da edição, sobre o banco cortado por folha. O doc diz o limite: a curva fechada que a moldura corta perde o cume.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJFyWus62KDdjCt1t7",
+      "sha": "6bda6f0",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/6bda6f0d972c3ae3d540776f6c16d7dc5ce19f66",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-24T22:57:25.000Z",
+      "author": "Maj Diniz",
+      "message": "Erro na base: o DSGEdit pode fazer o papel do operador no roteiro\n\nCom SAP_DSGEDIT, quem relata no passo 4 e lê o que corrigir no passo 5 é o programa, e a conferência no banco é a mesma. Sem ela, o roteiro segue pelas rotas.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJFyWus62KDdjCt1t7",
+      "sha": "ca93ac7",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/ca93ac7a3497020eaddacf0b27310f0a1f94199c",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-24T22:38:35.000Z",
+      "author": "Maj Diniz",
+      "message": "D054: a base de edição se refaz do zero, e a atualização incremental sai do desenho\n\nDecisão do chefe da DGEO de 2026-12-24.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJFyWus62KDdjCt1t7",
+      "sha": "0a7ffb0",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/0a7ffb0167089586e5029300b9f429b4bb1ebd08",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-24T22:28:53.000Z",
+      "author": "Maj Diniz",
+      "message": "3.84.0: o banco de edição em 4674 e o erro que volta à base\n\nO banco de edição nasce em SIRGAS 2000 geográfico (4674), na grade de 7 casas, cortado\npor folha e refeito a cada edição. Cada feição leva em geocodigo_base a feição da base\ncontínua de onde veio (EDGV Topo 2.0 1.4.0). O UTM fica para o lote que ainda se edita\nno QGIS.\n\nO operador que acha na carta um erro da base o aponta da própria atividade, com o texto e\no valor certo do atributo, e nunca com a geometria. O gerente acompanha em Andamento,\nCorreções, por lote, folha, classe e idade, com o mapa, e junta vários numa correção\npontual. Quando ela integra, os apontamentos ficam Corrigidos.\n\nNada disso trava a conclusão da edição nem a criação de outro banco: o SAP só lembra o\natributo que mudou na carta e que a base ainda tem com outro valor.\n\nDecisões do chefe da DGEO de 2026-12-24, em docs/decisoes.md. A 3.83.0 é de outra entrega.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFJFyWus62KDdjCt1t7",
+      "sha": "d67e177",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/d67e1778b332f14a7a715d097ed5e8d7196c9c59",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T20:35:43.000Z",
+      "author": "Maj Diniz",
+      "message": "Junta os limites e o MI no programa\n\nOs mapas da margem e a região saem dos limites embutidos, e a busca acha as molduras pelo nome do QGIS.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "c4f15e3",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/c4f15e3ac94c7ec2007f08cacde3471f34195b1d",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T20:09:19.000Z",
+      "author": "Maj Diniz",
+      "message": "Junta os dados da folha\n\nA moldura desistida volta com o arquivo de onde veio e segue a atividade.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "a7b9c21",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/a7b9c21e7c3579e4e54e750cae16d8f2fa6f922c",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T19:55:58.000Z",
+      "author": "Maj Diniz",
+      "message": "Carta: outro comando não escolhe a moldura sugerida\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "aeb31a2",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/aeb31a236c79b16f1962a14d18ca2ccc2df96a20",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T19:53:23.000Z",
+      "author": "Maj Diniz",
+      "message": "Limites e molduras: o que a revisão achou\n\nBolívia, Colômbia e Panamá vinham da tabela do plugin com \"?\" no lugar da letra acentuada, e a\ncarta de fronteira saía \"BOL?VIA E BRASIL\". O gerador põe o nome certo e recusa qualquer outro\nestragado, e um teste olha todos os nomes do arquivo. O trecho de divisa que não emenda no\nseguinte também se recusa.\n\nA linha que corre por cima da borda traz as folhas dos dois lados. A camada de molduras só de\nleitura diz por que nada se grava. O número que é MI de uma folha e MIR de outra vale pela escala\nda carta, e o aviso diz qual foi. A pasta dos limites que sumiu se diz, em vez de se culpar o\nlimite.\n\nNa documentação: o ano dos limites na margem é um campo da folha, e não sai da pasta; o comando\ndas molduras leva --agente; e os vizinhos do GADM ficam, porque o programa é interno e não se\nredistribui.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "988ac4a",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/988ac4ab203138c387df89ececfc2f7972bda914",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T19:17:41.000Z",
+      "author": "Maj Diniz",
+      "message": "Dados da folha: a imagem, o banco e o desfazer são da folha\n\nO JSON gravado leva só as imagens da folha, com o EPSG que se escreveu, e o banco só com a folha\nque o trouxe. Salvar o projeto não estraga o JSON aberto: o endereço público fica, o que tem\nsegredo sai inteiro do arquivo e continua na memória. Desfazer mexe só na imagem que o passo mudou,\ngesto novo no mapa corta o que havia a refazer, e o teto da história entra na conta.\n\nTambém: fase sem executante, renomeada ou com o executante em texto, terceiros em texto e as\nobservações com a nota desligada não se perdem; o modelo de elevação do JSON que não serve aponta o\ndas Preferências; o grupo se diz ao leitor de tela, e o texto cortado se lê com o ponteiro em cima.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "168040f",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/168040f66daad95885c1ad294bc2dfc2703d5998",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T19:00:29.000Z",
+      "author": "Maj Diniz",
+      "message": "Junta carta-da-atividade: a escala e a folha vêm da atividade do SAP\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "38a006e",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/38a006e504203cf2f1a96fe3501276dfc6df25e9",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T18:50:43.000Z",
+      "author": "Maj Diniz",
+      "message": "Junta atividade-alheia: abrir a atividade de outro operador\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "332eccb",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/332eccb55f7f7b73981341454298bbdbc46dd4f6",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T18:49:13.000Z",
+      "author": "Maj Diniz",
+      "message": "Carta: Esc não troca a folha sugerida, escala sem folha continua sem ela, e Enter grava a moldura\n\nO centro da sugestão passa a ser o de quando ela se fez, e não o da última entrada na carta.\nTrocar a escala sem folha escolhida troca só a escala. Concluir a carta especial, por Enter ou\npelo botão, põe no projeto a moldura que a atividade sugeriu.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "cc183a6",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/cc183a6ede159880293e6abf67f16e7ee9008cf6",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T18:34:59.000Z",
+      "author": "Maj Diniz",
+      "message": "Molduras das folhas: a regra do MI e o gerador do DsgTools\n\nO processo \"Molduras das folhas\" cria as molduras de uma escala, de 1:1.000.000 a 1:1.000, em\naux_moldura_a, com a nomenclatura, o MI, a escala e o MIR. O lugar se diz pelas folhas, por uma\nárea, que se tira da tela ou da seleção, ou pelas feições a cobrir. Vale na janela e na linha de\ncomando. Porta o gridzonegenerator e o createframeswithconstraintalgorithm.\n\nO MI se lê com ou sem os zeros da frente, em todo campo de folha: o acervo do SAP grava 577-4-NO,\ne a carta abria na folha vizinha. Também valem minúscula, espaço, MI ou MIR antes do número, e o\nnúmero que é MI de uma folha e MIR de outra se pergunta.\n\nA regra confere com a do DsgTools em 1,7 milhão de folhas (ferramentas/bancada-dsgtools/roda_mi.py).\nDifere em dois pontos, os dois explicados em docs/processos.md: a folha dentro de uma excluída de\n1:50.000 não ganha número em escala nenhuma, e o número com letra se lê sem os zeros.\n\nO índice passa a morar em crates/quadricula, para os processos também o usarem.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "edf534b",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/edf534b55398cf34e358f1f80e68161b36f0b385",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T18:14:13.000Z",
+      "author": "Maj Diniz",
+      "message": "Barra: em janela estreita, o que não cabe vai para o mais\n\nNo modo carta, em 1280 de largura, a busca e os painéis se pintavam por cima da régua.\nAgora a barra sabe quanto os painéis tomam, e as ferramentas que não cabem saem da última\npara a primeira e aparecem no menu.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "c40be61",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/c40be61f8f8cbb1f58159e65985e3219779c07cc",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T18:07:28.000Z",
+      "author": "Maj Diniz",
+      "message": "Carta: a margem não some com o mapa andando\n\nA imagem da margem cobre a tela e um quarto em volta, e só se refaz com o mapa\nparado. Arrastando para a margem, o papel ficava branco até a tela parar. Agora uma\nimagem da folha inteira, feita uma vez por margem, cobre o que a de agora não alcança.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "27468c6",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/27468c64ce476d23f0980eaeb366b3aa40443dca",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T18:04:01.000Z",
+      "author": "Maj Diniz",
+      "message": "A fila de folhas é do documento em que começou\n\nTrocado o documento com folhas por exportar, as que faltavam saíam do que\nchegou depois, com o nome das pedidas. Agora a fila guarda de que documento é, e\nnenhuma folha começa em outro.\n\nA troca que a pessoa pede (começar outro, abrir, somar arquivo, voltar da\nvisita, outra atividade, pôr em dia) pergunta antes: parar a exportação ou\nesperar. A que não tem a quem perguntar larga as que faltam, e o diz. Enquanto\num arquivo se abre a fila espera.\n\nA contagem das folhas também dizia \"feições\".\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "f15e2cb",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/f15e2cba5c8603c5711dc171ee3b04a23c66f17b",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T17:49:18.000Z",
+      "author": "Maj Diniz",
+      "message": "Junta a janela dos dados da folha\n\nO aviso de acesso restrito cita a lei e fica fixo na folha: a pessoa só marca se ele\nsai. A falta do relevo manda às Preferências, onde o arquivo se escolhe.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "ebebc23",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/ebebc23e10e6d245dfa2d77b118571a5bce54e91",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T17:44:48.000Z",
+      "author": "Maj Diniz",
+      "message": "Dados da folha: tudo o que faz sentido do JSON de edição se edita na janela, se desfaz e volta ao JSON\n\nA janela se agrupa pelo lugar da folha em que a coisa sai, diz quantas faltas há em cada grupo e\nleva à próxima. Entram a observação da homologação, os comandos da OM, a lista de imagens com o\nEPSG, vários sensores, o aviso de acesso restrito e o modelo de elevação, que se escolhe nas\nPreferências e vale para toda carta da máquina. O do JSON vale na folha dele.\n\nGravar o JSON devolve o arquivo que o plugin aceita, com o que o programa não conhece no lugar, e diz\no que o plugin ainda pede. O endereço do banco não entra no projeto. O desfazer da folha anda com o\ndo mapa, e o clique num quadro da folha abre o campo dele.\n\nMexer num campo da folha sugerida guarda também qual é a folha, que antes se perdia.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "352e82e",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/352e82ef4047c5ef94067bdd8e8feb1cbfa55459",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T17:38:01.000Z",
+      "author": "Maj Diniz",
+      "message": "Limites: os do IBGE e dos países vêm dentro do programa\n\nA malha municipal do IBGE de 2025 e os vizinhos do GADM 4.1 passam a vir em\nrecursos/limites/limites.bin (14,9 MB), feito por ferramentas/limites/gera.py. Cada divisa se\nguarda uma vez, na grade de 1e-7 grau, e só se abre o pedaço que a folha toca. A pasta escolhida\ncontinua a mandar, e --limites fica opcional. Na página, o arquivo só vem quando a carta monta a\nfolha.\n\nO desenho é o mesmo dos shapefiles: em 360 folhas, a região e os municípios saem iguais, com nome\ne número, e nos 680 mapas pequenos o pior difere em 0,04% dos pontos.\n\nA folha com o meio fora de município não perde mais o mapa de localização.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "a87316e",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/a87316e566c9e5723ea7b8a892a11c3dd59c25a4",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T17:35:54.000Z",
+      "author": "Maj Diniz",
+      "message": "Carta da atividade: especial, várias folhas, desistência e escala sem mínimo\n\nA carta especial, que o SAP manda sem nomenclatura nem número, abre com a\nárea da unidade por moldura, se ela é um retângulo que cabe no papel. Se\nnão, abre sem folha, e o aviso diz onde pôr a moldura. Fora da Edição,\ndas folhas que a área cobre vem a que está na tela ou, senão, a mais\nperto do meio, com aviso. A folha listada que não se reconhece também se\navisa. Desistir da moldura especial refaz a sugestão, se o pacote chegou\nno meio. O painel diz a escala a que a configuração não dá mínimo.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "604b9c2",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/604b9c268c5f1005d1e713f58ed7d617fefc6324",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/fotos_aereas",
+      "date": "2026-12-24T17:32:21.000Z",
+      "author": "Maj Diniz",
+      "message": "feat(download): original, georreferenciada (GeoTIFF) ou as duas\n\nA fotografia com geotiffUrl na grade oferece a escolha no cartão, na lista uma a\numa e no ZIP. No ZIP, o GeoTIFF vai em georreferenciadas/, com três colunas no\nfim do metadados.csv e um LEIA-ME que lista quem ficou sem. Sem nenhum GeoTIFF na\nseleção, nada muda na tela.\n\nO limite da grade de um voo sobe de 25 para 40 MB, para caber os campos novos, e\na soma do GeoTIFF viaja em arquivo próprio nos derivados. O CLI mostra a versão\ngeorreferenciada e se ela está em disco.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFHmAQsULPvcHqAGUdL",
+      "sha": "75d9ae2",
+      "htmlUrl": "https://github.com/1cgeo/fotos_aereas/commit/75d9ae2f33fe5cf432c512a2837a83877fa08b41",
+      "repoUrl": "https://github.com/1cgeo/fotos_aereas"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T17:27:31.000Z",
+      "author": "Maj Diniz",
+      "message": "O que a sequência de processos tem por guardar não some com o documento\n\nOs achados aceitos sem Guardar, e a justificativa escrita e ainda não aceita,\nsumiam calados quando a visita entrava. Agora seguram a visita, a coluna os diz,\ne toda troca de documento pergunta por eles, também ao voltar da visita e ao\nfechar. \"Salvar e ...\" grava a sequência. Quando o programa reabre o mesmo\ntrabalho sem perguntar, como ao pôr em dia, a sequência por guardar vai junto.\n\nA conclusão que ficou no meio no SAP já não promete que ele a acaba sozinho:\nisso só vale em conclusao_em_curso.\n\nO campo de texto em foco também segura a visita, menos a busca por que ela se\npede. Com trabalho novo à espera, a coluna continua com o botão de voltar.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "c152999",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/c152999b720016b448ae30e536f6a45d74bf2d1c",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T17:25:08.000Z",
+      "author": "Maj Diniz",
+      "message": "Rede: o que se grava uma vez só vai por conexão nova\n\nA conexão guardada pode morrer sem aviso, e a medida que saía por ela se dava por\nperdida. O pedido que não se repete abre a dele; a leitura e o que o servidor\nreconhece repetido seguem pela guardada.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "3d0bc13",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/3d0bc133174573978dc3618da053eac4da383444",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T17:07:07.000Z",
+      "author": "Maj Diniz",
+      "message": "Junta a escala e a folha da atividade, e a folha modelo sem a caixa da legenda\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "d2bf97e",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/d2bf97e9452b570984323ceea192599333d58aa2",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T17:07:07.000Z",
+      "author": "Maj Diniz",
+      "message": "Teste da medida: cada entrada tem a conta dela, como no programa\n\nA saída da conta de antes chegava tarde e derrubava a entrada seguinte, em 12 de 40\nvezes.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "d94b484",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/d94b4842f1c540e26228ed8d7fa5484db6aea9f0",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T17:01:25.000Z",
+      "author": "Maj Diniz",
+      "message": "Folha: a legenda sai sem caixa, e o título de mapa não sai sem o mapa\n\n- A caixa de 0,3 mm era da legenda, nas topográficas civis e militares de todas as\n  escalas. O modelo do plugin a declara com cor transparente, e por isso ela nunca\n  saiu na carta. A moldura da coluna da margem fica.\n- Localização, divisão e município só levam título com o mapa desenhado, como já era\n  no diagrama de elevação. A falta diz o que fazer e onde.\n- Com mais de uma imagem, a tabela da ortoimagem é a de seis colunas do plugin, uma\n  linha por sensor. Antes cada sensor repetia seis linhas e invadia o quadro de baixo.\n- O aviso de acesso restrito é vermelho, de 1 mm e em negrito, como o modelo da DSG.\n- No .dsgfolha, `lista.varios` serve em `quando`, e a linha com menos células que\n  colunas as reparte por igual.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "c610116",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/c6101168dd40de445f545bbd12be2a5bc6290fde",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T16:54:28.000Z",
+      "author": "Maj Diniz",
+      "message": "Junta o microcontrole ao limite, ao conflito e à conexão reaproveitada\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "5380cf8",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/5380cf8cb3f33a6702f6a0207612de390142a0ef",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T16:32:48.000Z",
+      "author": "Maj Diniz",
+      "message": "Rede: os pedidos seguidos vão pela mesma conexão\n\nO ureq só guarda a conexão de quem se apresenta como o cliente dele, e o nome\ndo programa ia na configuração de cada pedido. Cada pedido ao SAP e às imagens\nde fundo refazia a conexão e a cifra. O nome vai agora no cabeçalho do pedido.\n\nO servidor de mentira dos testes serve vários pedidos na mesma conexão: uma por\npedido esgotava as portas do Windows, e os testes caíam como se faltasse rede.\nNo teste do conflito, cada entrada tem a conta dela, como no programa: a saída\nda conta de antes chegava tarde e derrubava a entrada seguinte.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "5646019",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/56460195e97b7e9e6a3eb2ea509ae418fd83e3f6",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T16:18:21.000Z",
+      "author": "Maj Diniz",
+      "message": "A visita à atividade alheia não entra por cima do que sumiria com o documento\n\nA regra de quem entra sem ser chamado passa a ser uma só: escolhas de pôr em dia, texto do fecho,\nnota da conclusão, célula e ação da tabela e janela aberta também a seguram, e o que a tela guarda\nela diz à sessão a cada quadro. O que o Abrir perde se diz antes. A fila de folhas a exportar acaba\nantes da troca: a folha seguinte sairia do dado da outra pessoa. A conclusão que já está com o SAP\nnão se dá mais por perdida.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "ff7ff15",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/ff7ff15e2fbee8a5631c8c2843ede6e8d7e6924e",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T16:09:19.000Z",
+      "author": "Maj Diniz",
+      "message": "Carta: abre na escala e na folha da atividade do SAP\n\nSem folha escolhida no projeto, a carta, os tamanhos mínimos e o roteiro\nusam a escala da atividade, e não 1:25.000 fixo. A folha é a que a\natividade faz; de várias, a mais perto do meio da área; sem nenhuma no\npacote, a do meio da área, e não a do meio da tela. A sugestão segue a\natividade que chega e não vai para o projeto. Sem escala que sirva fica\n1:25.000, e isso se diz.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "a6f8f49",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/a6f8f4939e1a399dee4c1da878f78dcdd8dae5fe",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T15:34:37.000Z",
+      "author": "Maj Diniz",
+      "message": "Medição do trabalho: o diário na versão 2, o conserto aceito e o que se desfaz\n\nO diário que diz o que é consequência sobe de versão: o programa anterior o recusa e o deixa no\nlugar, em vez de o ler deslocado. O da versão 1 continua voltando.\n\nDesfazer devolve também de quem era o que havia, e o nome desfeito na via cuja posição o motor\nrefez não fica na conta. O conserto que a pessoa aceita e só mexe na área conta nela.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "c40f66e",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/c40f66e06b24ea2200811cec355c065443a02f80",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T15:34:37.000Z",
+      "author": "Maj Diniz",
+      "message": "Merge branch 'entrega-b-limite' into microcontrole\n\nO corta-rede da prova atende as rotas da medição e a do levar que se atrasa, e MEDE e VIZINHA\nsobem juntos.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "500fe01",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/500fe01686927870fcd58f78d8b8ba721725269a",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T14:58:01.000Z",
+      "author": "Maj Diniz",
+      "message": "Parar a visita que ainda carrega volta ao trabalho próprio, e o que ela interrompe se diz\n\nA leitura do documento da visita deixa de ocupar o lugar do que se baixa: parar nela, ou ela cair,\nvolta ao que estava aberto. Fechar a pergunta sem responder solta a visita, que fica à mão. O que ia\nvoltar com uma cópia que não reabriu já não a prende. A conclusão que espera a rede se diz antes de\nAbrir e se retoma ao voltar. O programa que reabre a mesma atividade não larga a visita que espera.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "49bf059",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/49bf059790d2da6710026a7c1b5ad79db1aad27d",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
       "repo": "dsgoficial/SAP_Operador",
       "date": "2026-12-24T14:53:40.000Z",
       "author": "Maj Diniz",
@@ -250,6 +565,96 @@
       "sha": "3132bf6",
       "htmlUrl": "https://github.com/dsgoficial/SAP_Operador/commit/3132bf6b6642751b35445a852cc8132d7301bb78",
       "repoUrl": "https://github.com/dsgoficial/SAP_Operador"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T14:46:34.000Z",
+      "author": "Maj Diniz",
+      "message": "Medição do trabalho: conta só o que a pessoa editou\n\nA área que o motor refaz do delimitador e do centroide, a que a edição cartográfica gera ao\nentrar, a marca de bloco que cai sozinha e a posição do nome que segue a linha não entram mais\nna medida. Quem fez o quê fica na feição até o Salvar, e no diário, para a queda não o apagar.\n\"Gerar áreas\" é pedido, e continua contando.\n\nA trava da fila separa a vez de outro programa do erro do disco, que vai ao diagnóstico. Entra o\nteste do SAP que recusa a hora (400) e cai ou responde 503 na segunda.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "43db65f",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/43db65fd9527aed15257d6574754e6123140c87d",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T14:39:25.000Z",
+      "author": "Maj Diniz",
+      "message": "Conclusão: a fila do lote no SAP se mostra e se pode parar, e igual é só o que o sentido perguntou\n\n- `espera_da_vez` é a mesma espera da recusa por outra conclusão no lote: a tela diz, e tem Parar.\n- Sem saber a etapa, a tela não diz mais que fechar o programa não interrompe.\n- O tempo na fila do SAP não gasta os 10 min de insistência.\n- Dois lados só são iguais se o motivo é o sentido: a altitude não se vê na lista.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "35adcad",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/35adcad23645197b293aeaa8b43f740f15edff07",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T13:53:01.000Z",
+      "author": "Maj Diniz",
+      "message": "Merge commit 'f71b7bfb' into entrega-b-limite",
+      "sha": "4d649f1",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/4d649f1d3bb848ae97ed778fa7c036532f285c69",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T13:49:18.000Z",
+      "author": "Maj Diniz",
+      "message": "Conflito: lados iguais, dono das escolhas, e a conclusão que espera a vez\n\n- Dos dois lados iguais o serviço grava sempre o mesmo, e qualquer das duas escolhas vale. Sem a\n  forma, é o porquê gravado que diz se a escolha chegou. Não se pede o porquê, que nada se perde.\n- Com o histórico cortado ou recusado, só vai a escolha confirmada, e por outra se pergunta.\n- As escolhas, as frases e a pergunta não passam a outra conta que baixe a mesma atividade.\n- A escolha trocada que o SAP já não lista se diz pelo nome, e se revê ali.\n- O motivo do agente fica com a feição dele quando se clica em outra.\n- A que não valeu com o lote já servido não manda corrigir no mapa.\n- Quem conclui ao mesmo tempo no mesmo lote espera a vez e tenta de novo sozinho, com limite.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "f71b7bf",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/f71b7bfb407c881956332c757997852743601f3b",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T13:19:42.000Z",
+      "author": "Maj Diniz",
+      "message": "A visita à atividade alheia espera a mão, não deixa cópia e diz o que mostra\n\nQuando entra: o que se baixa só troca o mapa com a sessão parada (traço, ficha,\ntile, gesto longo, abertura, leitura do disco, conflito, pedido ao SAP em curso\nou por repetir). Até lá a coluna diz \"Pronta\", com Abrir e Desistir. O que chega\natrasado do documento de antes se larga, e o pedido que outro cancela se diz.\n\nDe quem é a pasta: a cópia tem dono desde antes de baixar, que a apaga em\nqualquer fim. Nasce sem vínculo com o SAP e com marca própria, e toda outra porta\na recusa. A placa perdida reabre o trabalho de quem gerencia.\n\nQuem está na conta: sair, ou entrar com quem não gerencia, para o que se baixa e\nfecha a visita.\n\nA lista do que mudou para no envio que o mapa mostra, diz quando foi cortada, e\nescreve as linhas uma vez. A etapa de integração diz que o mapa é o do lote.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "5e59481",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/5e594812117ffdc0d0233e1efb3846f44ae36384",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T13:06:26.000Z",
+      "author": "Maj Diniz",
+      "message": "Medição do trabalho: marca em trânsito, hora do Salvar e quem não se mede\n\nA medida já não sai do disco antes de ir: marca-se com a conexão feita e\nantes de o corpo sair. Ao reabrir, a sem marca vai, e a marcada, que pode\nter chegado, se descarta com registro. Fechar espera até 1 s pela rede e 3 s\nao todo.\n\nNão se mede quem saiu do SAP, a atividade que o SAP recusou, a edição parada\nnem a visita. A fila tem teto por tipo, a ilegível se guarda ao lado, e só um\nprograma envia por vez. O diagnóstico usa chaves que ele aceita.\n\nA feição leva a hora do Salvar. O SAP que não a conhece responde 400, e ela\nvai outra vez sem a hora.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "ab53f14",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/ab53f14ebcc1ebb9a506d4ad71297001411094d2",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T12:56:52.000Z",
+      "author": "Maj Diniz",
+      "message": "Conflito com o lote: vale a última escolha, conferida com o que o SAP guarda antes de toda conclusão\n\nUma comparação só, com as decisões lidas do serviço. A que difere vai de novo; já aplicada, diz-se em\nquais feições não valeu, também com pergunta nova. Pergunta velha não trava, o agente diz o motivo em\ntoda escolha, e a frase de uma rodada só passa à outra se alguém o disser.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "976c39a",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/976c39a845f0c259e9b76c9ba4a214dad3d52073",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T12:18:39.000Z",
+      "author": "Maj Diniz",
+      "message": "Merge branch 'entrega-b-limite' into microcontrole\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "4921aa0",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/4921aa0f6780caca2ebfe4c95dcb36a907e98df2",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T12:11:05.000Z",
+      "author": "Maj Diniz",
+      "message": "O limite da unidade volta a compilar para a página do navegador\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "d1a23d9",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/d1a23d92dabdfdf7a6cf506b91977e9e07c14c12",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T12:08:26.000Z",
+      "author": "Maj Diniz",
+      "message": "O DSGEdit mede o trabalho onde o lote pede\n\nPor feição, cada Salvar conta por camada e operação o que o arquivo ganhou, e não os gestos. Por tela, a cada 30 s em que o mapa mudou vão o retângulo e a escala, de 5 em 5. A fila é por conta e por atividade, em disco e com teto. O servidor não reconhece o repetido, e só se reenvia o que comprovadamente não foi gravado. O cenário local ganha, com MEDE, o banco do microcontrole.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "2c6700c",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/2c6700c4ebb60418805609e05bd723981567aa6e",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
     },
     {
       "repo": "1cgeo/chefe_dgeo",
@@ -306,6 +711,33 @@
       "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
     },
     {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T12:00:21.000Z",
+      "author": "Maj Diniz",
+      "message": "O teste do próximo trabalho conta só as rotas que começam\n\nAberta a atividade, a rota verifica passou a dizer se ela parou em conflito.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "e1d80c9",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/e1d80c99f703dc4f836f92adef200813ad161298",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T11:58:23.000Z",
+      "author": "Maj Diniz",
+      "message": "Merge branch 'atividade-alheia' into entrega-b-limite",
+      "sha": "bbf0c22",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/bbf0c2251b2dd6be1f22e5b2876c8c6966cc56e6",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T11:35:05.000Z",
+      "author": "Maj Diniz",
+      "message": "Quem gerencia abre a atividade de outra pessoa, só para ver\n\nNa coluna Atividade, com conta de gerente, há a busca por pessoa, lote,\nunidade ou número. A atividade abre com os menus, os estilos e a área de\nquem a faz, sempre em consulta: não se edita, não se salva em outro\narquivo nem se envia. A coluna diz de quem é, a etapa e a hora do último\nenvio. Atualizar mantém o lugar no mapa e a seleção, e a lista do que\nmudou, a pedido, leva a cada feição.\n\nA cópia fica à parte das de trabalho, sem o vínculo com o SAP, e se apaga\nao fechar. O que estava aberto antes volta como estava. `--atividade N`\nabre a janela nela.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "db78e2a",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/db78e2a19f210b2de9aae34539b58bcbc01b4b43",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
       "repo": "1cgeo/chefe_dgeo",
       "date": "2026-12-24T11:29:46.000Z",
       "author": "Maj Diniz",
@@ -313,6 +745,33 @@
       "sha": "79858c7",
       "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/79858c7e99679bfdd51c8f39f3a81a015c8035b6",
       "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T10:52:02.000Z",
+      "author": "Maj Diniz",
+      "message": "Conflito com o lote: a pergunta só se dá por velha com prova, e a linha de comando não diz que não há o que não perguntou\n\nA sessão do serviço guarda a geração como seq.schema, e o status diz a soma. Comparar os textos\ntomava a pergunta de agora por velha, e o motor a respondia pelo operador. Achado na prova contra\no SAP de verdade; o servidor falso agora fala na mesma forma.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "9293164",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/9293164baf1ac9fc45a62e34f881a6d83eae27f1",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T10:19:28.000Z",
+      "author": "Maj Diniz",
+      "message": "Conflito com o lote: a tela e o agente com o que a revisão achou, e o porquê de cada minha que descarta a do outro\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "f5bdaed",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/f5bdaedfc6a24cd6fdd282474f8cb7eeeb7a5cbf",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T10:09:11.000Z",
+      "author": "Maj Diniz",
+      "message": "Conflito com o lote: o que a revisão achou na sessão, com a prova de cada um\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "67b9545",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/67b9545fc695186dd1b2a18b908310b6b47f7825",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
     },
     {
       "repo": "1cgeo/controle_acervo",
@@ -324,6 +783,15 @@
       "repoUrl": "https://github.com/1cgeo/controle_acervo"
     },
     {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T09:26:47.000Z",
+      "author": "Maj Diniz",
+      "message": "Junta a tela do conflito ao concluir\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "6432a08",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/6432a083c186b1cedb6b2826b78de99c348f120b",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
       "repo": "1cgeo/chefe_dgeo",
       "date": "2026-12-24T09:15:04.000Z",
       "author": "Maj Diniz",
@@ -331,6 +799,24 @@
       "sha": "f8d0f93",
       "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/f8d0f93da4fcd8a740bbcecfcfb09f5e02a89035",
       "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T03:58:22.000Z",
+      "author": "Maj Diniz",
+      "message": "Conflito com o lote: a documentação do que passou a existir, e a prova de quem fica com as duas\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "300eea2",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/300eea2e44bfe3985d40332fa5efab24ea2d2205",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T03:51:31.000Z",
+      "author": "Maj Diniz",
+      "message": "O conflito ao concluir se resolve na tela, pelo operador\n\nA conclusão que para em conflito lê o que falta decidir, põe a cópia em dia e mostra a lista na coluna Atividade, com os dois lados, quem mudou e quando, e a forma do lote no mapa. As escolhas ficam nesta máquina até se confirmar, e a conclusão segue sozinha. Pelo agente, três verbos no dsgedit-cli, uma feição por pedido.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "92c7fdf",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/92c7fdfc41403c3ca339bf1a7ea6135e99bd22ac",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
     },
     {
       "repo": "1cgeo/chefe_dgeo",
@@ -342,6 +828,60 @@
       "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
     },
     {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T03:09:25.000Z",
+      "author": "Maj Diniz",
+      "message": "Junta o motor do conflito ao concluir\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "60d3ea8",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/60d3ea8a75b51037de2b391703ccb9d24dc24f2b",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T03:09:25.000Z",
+      "author": "Maj Diniz",
+      "message": "Junta o rascunho que grava só a justificativa nova\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "7dab5fe",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/7dab5fe0e2ee4cb834ee94e84e2586e6be4f5cc5",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T03:07:43.000Z",
+      "author": "Maj Diniz",
+      "message": "Conflito ao concluir: o motor, sem tela\n\nA conclusão que para em conflito diz em que sessão, e o operador pode ler o que falta, decidir e concluir de novo. Os lados do serviço trocam entre o clone e o lote, e só um lugar os traduz: quem usa conhece a minha, a do lote e as duas. A decisão sem resposta se repete com a mesma chave. Trazer do lote e pôr a cópia em dia entram junto.\n\nProvado contra o SAP 3.82.0 desta máquina, com duas contas, relendo o lote por fora.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "cb0240d",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/cb0240d4c06edacfa67f18241bd1522bb7c1669e",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T03:07:43.000Z",
+      "author": "Maj Diniz",
+      "message": "Cenário do SAP local: duas atividades que se encostam, para o conflito\n\nCom VIZINHA=1 há uma segunda atividade, da outra conta, e feições que cruzam a divisa. Um intermediário entre o SAP e o serviço grava no lote logo antes de ele receber o clone: é o que faz o conflito nascer no lote. Sem a variável, o cenário é o de sempre.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "ab52268",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/ab5226816ad8092dae9c0df12e3e4966749fea18",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T03:00:15.000Z",
+      "author": "Maj Diniz",
+      "message": "O agente que justifica milhares grava só a justificativa nova\n\nA guarda contra a queda escrevia um projeto inteiro, num arquivo novo, a cada\nresposta. O retrato continua a ser a primeira linha do rascunho, e o que depois\nsó muda nos ignorados se acrescenta em baixo, uma linha por resposta, com a soma\ndela e confirmada no disco antes de responder. Qualquer outra mudança, 4 MB de\nlinhas ou a linha que o disco recuse levam a outro retrato.\n\nA linha que a queda cortou não conta. A inteira que não confere se diz ao\nrecuperar, e o arquivo fica à parte.\n\nDois defeitos de antes saem junto: o rascunho que alguém tirou da pasta nascia\nde novo com o mesmo nome e se apagava em seguida; e quem salvava, ou voltava\natrás, recebia a resposta antes de o rascunho sair do disco.\n\nDez mil justificativas pelo agente: de 237 a 366 s para cerca de 20 s.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "fffa0ef",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/fffa0ef7ad0ca3ef8ed120ed482bbb2a1483bd45",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T02:59:19.000Z",
+      "author": "Maj Diniz",
+      "message": "A área da atividade não perde erro com muitas feições nem com Parar\n\nAcima de trezentas feições mudadas de uma vez, a de fora da área só se acusava quando alguém\npedia a conferência, e a troca em massa escondia o erro que já se via. E Parar no meio da\nconferência deixava em dia o que ela não chegou a responder: o que mudou agora volta a esperar.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "6c734ad",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/6c734ad53328e9b8cf51c07481f3fdfb60ea0c57",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
       "repo": "1cgeo/fotos_aereas",
       "date": "2026-12-24T02:55:15.000Z",
       "author": "Maj Diniz",
@@ -349,6 +889,24 @@
       "sha": "6faa729",
       "htmlUrl": "https://github.com/1cgeo/fotos_aereas/commit/6faa729f5f55a773e2fab27ccac0305c782a3612",
       "repoUrl": "https://github.com/1cgeo/fotos_aereas"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T02:55:11.000Z",
+      "author": "Maj Diniz",
+      "message": "Junta a main (porta única e mosaico da anotação) ao limite da unidade\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "e2e01a1",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/e2e01a10fa27eeb1dee5c23486858463e078749b",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-24T02:43:11.000Z",
+      "author": "Maj Diniz",
+      "message": "Limite da unidade: a linha, o lado de fora e o erro no gesto, provados contra o SAP\n\nA feição que fica inteira fora da unidade de trabalho se acusa no roteiro assim que o gesto\nacaba, sem se desfazer e sem aceitar justificativa. A regra é a do serviço, com a borda\ndentro: treze casos contra o SAP 3.82.0 de verdade respondem igual dos dois lados.\n\nJunta o ramo limite-da-unidade à main. O lado de fora passa a cinza, porque da cor do papel\no vazio de fora era igual ao de dentro, e na Edição cartográfica o limite não se desenha.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "6d4a84f",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/6d4a84fb699defa079d630add2fecb8eb419cf3b",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
     },
     {
       "repo": "1cgeo/dsg-edit",
