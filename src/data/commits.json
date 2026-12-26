@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2026-12-26T16:08:53.864Z",
+  "lastUpdate": "2026-12-26T23:31:56.269Z",
   "repoLastUpdate": {
-    "1cgeo/ebgeo_web": "2026-12-25T16:48:05.000Z",
+    "1cgeo/ebgeo_web": "2026-12-26T21:12:32.000Z",
     "1cgeo/ebgeo_web@egbeo1.1": "2025-11-11T10:26:46.468Z",
     "1cgeo/servico_nomes_geograficos": "2026-07-26T14:30:30.000Z",
     "1cgeo/ebgeo_web_2": "2025-11-11T10:26:46.468Z",
@@ -57,7 +57,7 @@
     "1cgeo/github_dashboard": "2026-12-21T09:56:59.000Z",
     "1cgeo/pit_ia_2025": "2026-01-21T17:48:57.000Z",
     "1cgeo/autolabeller": "2026-11-10T10:06:18.000Z",
-    "1cgeo/chefe_dgeo": "2026-12-26T16:01:23.000Z",
+    "1cgeo/chefe_dgeo": "2026-12-26T22:47:55.000Z",
     "dsgoficial/curso_dsgtools": "2026-06-12T16:24:12.000Z",
     "1cgeo/ebgeo_backend": "2026-07-18T17:11:51.000Z",
     "1cgeo/ebgeo_web@integracao_backend": "2026-09-30T21:37:52.000Z",
@@ -66,7 +66,7 @@
     "1cgeo/l2tools": "2026-12-14T13:54:47.000Z",
     "1cgeo/dsg_topology": "2026-10-04T09:47:16.000Z",
     "1cgeo/dsg_versioning": "2026-10-12T21:03:12.000Z",
-    "1cgeo/dsg-edit": "2026-12-26T15:52:33.000Z",
+    "1cgeo/dsg-edit": "2026-12-26T22:47:10.000Z",
     "1cgeo/ebgeo_produtor": "2026-12-23T19:41:42.000Z",
     "1cgeo/sap_master": "2026-11-09T12:17:34.000Z",
     "1cgeo/ebgeo_campo": "2026-12-23T10:04:04.000Z",
@@ -161,7 +161,7 @@
     "dsgoficial/ebgeo-video": false
   },
   "stats": {
-    "totalCommits": 14890,
+    "totalCommits": 14942,
     "commitsPerYear": {
       "2024": 1513,
       "2025": 1802
@@ -171,7 +171,7 @@
       "2025": 35
     },
     "commitsByRepo": {
-      "1cgeo/ebgeo_web": 5007,
+      "1cgeo/ebgeo_web": 5009,
       "1cgeo/servico_nomes_geograficos": 29,
       "1cgeo/doc_ortoimagem": 48,
       "1cgeo/doc_topografica": 121,
@@ -215,10 +215,10 @@
       "1cgeo/github_dashboard": 65,
       "1cgeo/dsg_topology": 186,
       "1cgeo/dsg_versioning": 151,
-      "1cgeo/dsg-edit": 1134,
+      "1cgeo/dsg-edit": 1176,
       "1cgeo/pit_ia_2025": 8,
       "1cgeo/autolabeller": 154,
-      "1cgeo/chefe_dgeo": 1982,
+      "1cgeo/chefe_dgeo": 1990,
       "1cgeo/fotos_aereas": 48,
       "1cgeo/l2tools": 104,
       "1cgeo/ia_vegetacao": 67,
@@ -242,6 +242,474 @@
     }
   },
   "commits": [
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-26T22:47:55.000Z",
+      "author": "Maj Diniz",
+      "message": "Registra no DSGEdit as decisões do GAIT, as 297 validações e os custos de memória",
+      "sha": "1b9f932",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/1b9f93206afbecdbc58c4c6f5c3278dfcd2a929f",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T22:47:10.000Z",
+      "author": "Maj Diniz",
+      "message": "Registra 297 execuções da Topo, os custos da fila, a gravação dos nomes e as decisões do GAIT",
+      "sha": "040c03a",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/040c03aa81977682c9106a98c829c7eeb86c6cdd",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T22:18:24.000Z",
+      "author": "Maj Diniz",
+      "message": "Descarta áreas distantes por eixo antes de medir a folga circular no preparo dos nomes",
+      "sha": "2d39aca",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/2d39acae0c077eeb994b44952d1b45bf5bb73f9f",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T22:05:18.000Z",
+      "author": "Maj Diniz",
+      "message": "Mede o custo da montagem de geometria com controle por lote",
+      "sha": "0ec104c",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/0ec104c3ef76b7876aa49cfe5529cc5c525b3182",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T22:05:18.000Z",
+      "author": "Maj Diniz",
+      "message": "Distingue toque de travessia no ponto selecionado sem alterar a conferência",
+      "sha": "77dbc0c",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/77dbc0c905c39c417cd4d3f2fa54cb7a80fb6c10",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T22:05:18.000Z",
+      "author": "Maj Diniz",
+      "message": "Partilha a geometria entre lotes até a próxima mudança do documento",
+      "sha": "28ff467",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/28ff46717ac7133fdb9679483a3d8df55d6c6f73",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T22:05:17.000Z",
+      "author": "Maj Diniz",
+      "message": "Consulta a geometria dos blocos por endereço e evita testar extremos fixos",
+      "sha": "a340fcb",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/a340fcb38a6b0751472eacd1469734f371ea5f3d",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T22:02:59.000Z",
+      "author": "Maj Diniz",
+      "message": "Grava códigos de nomes conforme o tipo da coluna e confere a reaplicação ao reabrir",
+      "sha": "982ac6d",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/982ac6d7ad86ec58e999e5432f8986fbfa1359ca",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T22:02:59.000Z",
+      "author": "Maj Diniz",
+      "message": "Verifica as travessias pelo identificador de origem após a ordenação espacial",
+      "sha": "ef50764",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/ef507641f0ad595b70ad26f284e4a67b0fda2cf9",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T21:29:48.000Z",
+      "author": "Maj Diniz",
+      "message": "Reutiliza a malha com a mesma geometria, evita cópias por camada e mostra o vão das pontas",
+      "sha": "458f542",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/458f5424d16de2a46ab6df8f615d2e17b8045e54",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T21:29:48.000Z",
+      "author": "Maj Diniz",
+      "message": "Consulta os contornos urbanos por faixa e sem copiar anéis no preparo dos nomes",
+      "sha": "3136020",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/3136020b38a79d638f5174028ede0c3e1a6d42f1",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-26T21:17:22.000Z",
+      "author": "Maj Diniz",
+      "message": "Registra a bancada da carta e as próximas medições do DSGEdit",
+      "sha": "fdd5d43",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/fdd5d43ffedd30be89ca89d612e55855836d1a55",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T21:16:50.000Z",
+      "author": "Maj Diniz",
+      "message": "Compara o desenho de 216 entradas na carta, os gestos e a exportação da Topo 2.0",
+      "sha": "cfa73ed",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/cfa73ed98b50056451bca5ed354c517c7906cc6c",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-26T21:12:32.000Z",
+      "author": "Maj Diniz",
+      "message": "Documentação: basta o teste de integridade para mudanças só de texto",
+      "sha": "87357cf",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/87357cfc9c9627e0a1377f6cccd82083d1b6fbed",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-26T21:11:36.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-26: limita a verificação de documentação do EBGeo Web",
+      "sha": "60c6ccb",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/60c6ccbd7bb68b7e54dbd59073590ce0dba2abfb",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-26T21:09:47.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: documenta o plano para a Realidade virtual e inclui o Markdown na verificação",
+      "sha": "0a9fbec",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/0a9fbec9fe2218aea7b0ff9f6c06b78e54809c30",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T21:08:01.000Z",
+      "author": "Maj Diniz",
+      "message": "Integra o andamento do preparo e a saída da atividade concluída no SAP",
+      "sha": "4a00b22",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/4a00b22961ee805fcfd1e65550edf8748372ce02",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-26T21:07:59.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-26: troca de atividade e grade no DSGEdit, e o método do vídeo dele\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "5675e8c",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/5675e8c8736d9f7b923316ea9719a2d482098847",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T21:05:25.000Z",
+      "author": "Maj Diniz",
+      "message": "Concluída, a atividade sai da tela, e a preparação diz em que passo está\n\n- \"Quer começar outra?\" se pergunta com a tela já em branco. Fica aberta só a que\n  voltou do SAP com nota, a que tem dado de outro arquivo por salvar e a que se exporta.\n- O envio que a conclusão faz já não diz que se pode continuar a editar.\n- A preparação da folha mostra a barra e o passo, e o painel perde o Ensaiar.\n- O quadro atual da varredura também escurece depois de visto.\n- A barra não diz mais o nome do arquivo da atividade.\n- A recusa de concluir o bloco diz que falta olhar uma suspeita dele.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "8368803",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/8368803547035f1fb0a8f2da053d41105c163e23",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-26T20:45:35.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-26: registra os limites de terreno e cobertura no Horizonte",
+      "sha": "3c73a03",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/3c73a034f04bed361917975a9eebdb682b8b4a93",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-26T20:35:47.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-26: aponta o plano do Horizonte na fila do EBGeo Web",
+      "sha": "e3cd69b",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/e3cd69ba9ced001a8ffee12ecce651ff321544ab",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T20:25:07.000Z",
+      "author": "Maj Diniz",
+      "message": "Verifica a margem antiga enquanto a nova curva aguarda a base",
+      "sha": "b22ada6",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/b22ada620a45d3b0c88c8f381d3dc49fac111787",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T20:25:06.000Z",
+      "author": "Maj Diniz",
+      "message": "Integra as mudanças da quadrícula, da margem e da troca de atividade ao desenho da carta",
+      "sha": "78e18d3",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/78e18d324472effc29111e14c7607728ef4d92e5",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T19:45:39.000Z",
+      "author": "Maj Diniz",
+      "message": "Confere a cena, as letras e o envio ao medir a entrada na carta",
+      "sha": "54ec2ed",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/54ec2ed6072589c147e21b8c9dccbd5c091fb896",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T19:39:10.000Z",
+      "author": "Maj Diniz",
+      "message": "Reaproveita a medição dos letreiros e prepara a carta por bloco no tempo do quadro",
+      "sha": "41ba28c",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/41ba28c956f215074f5716cdad46c9db32075082",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T19:39:09.000Z",
+      "author": "Maj Diniz",
+      "message": "Evita repetir as emendas e os envios da vista à placa",
+      "sha": "43d9898",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/43d989895fb57c631d981e4005e411933ceab610",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T19:39:09.000Z",
+      "author": "Maj Diniz",
+      "message": "Calcula os interiores da margem por faixa e reaproveita a métrica das fontes",
+      "sha": "1d78592",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/1d785925ea375ae9598ba52bb605cc853bdc1635",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T19:30:11.000Z",
+      "author": "Maj Diniz",
+      "message": "Mede as etapas do desenho, os envios e a assinatura dos letreiros ao entrar na carta",
+      "sha": "4a29c0e",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/4a29c0eebc94e6627954e6d50647ed49ad2b28ef",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T19:28:28.000Z",
+      "author": "Maj Diniz",
+      "message": "Troca de atividade sem pergunta, grade sem repetição e visto por objeto da margem\n\nComeçar outra fecha a atividade concluída sem perguntar e limpa a tela antes de a próxima vir; o\nprojeto que tem arquivo se salva sozinho. A grade gravada nas camadas do QGIS deixa de se desenhar\npor cima da que a folha tira da moldura, e o preparo e o roteiro não a pedem mais. A torre e o\nescudo deslizam até largar o número da grade. Na revisão, cada objeto da margem tem o seu visto, e\na legenda não tem.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "a1b38f2",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/a1b38f2e52897bda4b7ce6336868f58e233932a9",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-26T19:22:54.000Z",
+      "author": "Maj Diniz",
+      "message": "Registra as medições da grade, do F4 e as próximas provas do DSGEdit",
+      "sha": "4cd8a61",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/4cd8a612ed87a61bfda66d2c74aef0254ec5a79a",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T19:22:02.000Z",
+      "author": "Maj Diniz",
+      "message": "Registra 288 entradas do mapa à carta e separa a margem do desenho final",
+      "sha": "3460445",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/34604458e0ac8289e78427470407e9c8e8bbafc9",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T18:50:27.000Z",
+      "author": "Maj Diniz",
+      "message": "Reutiliza a textura visível quando ela já cobre todo o papel da carta",
+      "sha": "28959e9",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/28959e93bf36f3b20e98d03fd38c0f93174f5d0f",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T18:37:17.000Z",
+      "author": "Maj Diniz",
+      "message": "Registra 110 validações, 1.200 ciclos de leitura, escalas e 150 reaberturas da Topo",
+      "sha": "89506c3",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/89506c3a2e08f2028e1fde01b8a8b8772494f93b",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T18:28:41.000Z",
+      "author": "Maj Diniz",
+      "message": "Prepara a margem com os estilos e reaproveita os mapas sem copiar os vértices",
+      "sha": "a271cc1",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/a271cc1deb18b31285ba2c8f64947c38f9359f46",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T18:27:49.000Z",
+      "author": "Maj Diniz",
+      "message": "Mede do F4 à margem visível, inteira e estável na carta",
+      "sha": "10f8618",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/10f8618875ae458917e1b7274db967aaace526fc",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T18:18:57.000Z",
+      "author": "Maj Diniz",
+      "message": "Compara padrões de leitura de duas versões com a mesma folha",
+      "sha": "5c3f4f0",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/5c3f4f0d6726943823f24d1444a4862688368e2d",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T18:14:18.000Z",
+      "author": "Maj Diniz",
+      "message": "Integra a centralização de folhas da main à conferência otimizada",
+      "sha": "a970c94",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/a970c94f373ef7305021760ea0694f1a8265a791",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T18:13:49.000Z",
+      "author": "Maj Diniz",
+      "message": "Centraliza a folha da atividade que chega e diz que a próxima está abrindo\n\n- Ao começar outra atividade, o mapa se enquadra na folha dela. Antes valia a folha da atividade anterior, e o arredondamento do fuso na saída do modo Carta impedia o novo enquadramento. Quem já andou no mapa fica onde está.\n- Enquanto a próxima não chega, a coluna e a barra de baixo dizem \"Abrindo a próxima atividade\", com o sinal que gira e o andamento.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "8f61dcc",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/8f61dccfdaf18f5e5ce987cc9b60214afe1af743",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T18:03:14.000Z",
+      "author": "Maj Diniz",
+      "message": "Integra a simplificação sem alvos ao preparo e à fila de conferência",
+      "sha": "081dcce",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/081dcce4bd18a3b6ba81d42e4b387758c8195032",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T18:02:51.000Z",
+      "author": "Maj Diniz",
+      "message": "Evita construir a malha da folha sem vértices a simplificar",
+      "sha": "fefc1a8",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/fefc1a82e3fdce498e00c44e22b753e01387c2e1",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T17:38:57.000Z",
+      "author": "Maj Diniz",
+      "message": "Integra o preparo de nomes da main às otimizações de validação e leitura",
+      "sha": "2bd6a20",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/2bd6a207b5232a392cdae19edd4d5b9b8bf19bd4",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T17:38:47.000Z",
+      "author": "Maj Diniz",
+      "message": "Compara a validação integral e mede cada reabertura do banco por fase",
+      "sha": "953331a",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/953331ab14a04c1f099c0381adb0b24a0445bde4",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T17:38:47.000Z",
+      "author": "Maj Diniz",
+      "message": "Ajusta o paralelismo da leitura de GeoPackages pequenos no Windows",
+      "sha": "a781ba1",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/a781ba138d20312bae8ea93274f063589fae0869",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T17:38:46.000Z",
+      "author": "Maj Diniz",
+      "message": "Compartilha expressões do produto entre escalas sem reter as classes da folha",
+      "sha": "8d56206",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/8d56206a39a6174e1a564977ad233c9572647004",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T17:38:46.000Z",
+      "author": "Maj Diniz",
+      "message": "Reutiliza o índice de ortografia na fila e confere os textos antes de cada uso",
+      "sha": "67bb42d",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/67bb42d85d331bf4e6fa56abc637fa3e5ab126fc",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T17:38:46.000Z",
+      "author": "Maj Diniz",
+      "message": "Usa grade limitada por memória na simplificação com muitas consultas de vizinhança",
+      "sha": "f507913",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/f507913ffdd45864246e48ac9232bd28fe1c81bb",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T17:19:28.000Z",
+      "author": "Maj Diniz",
+      "message": "Consolida a bancada Topo 2.0, custos do histórico, estabilidade e navegação nas 100 folhas",
+      "sha": "5d63c18",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/5d63c1847ed724690348d6649fe08366f692509d",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T17:16:56.000Z",
+      "author": "Maj Diniz",
+      "message": "Junta os nomes ao preparo da folha e corrige o que a revisão do vídeo apontou\n\n- Tela inicial: os botões ficam centralizados e da mesma largura.\n- Preparar a folha é um botão só, e os nomes da carta são o último passo dele. Na folha com símbolos e nome nenhum, \"Terminar a preparação\" os põe.\n- A ponte, o viaduto e as outras obras nascem com a largura e o comprimento da via.\n- A seta da corrente só se põe no rio em área, a até 1 cm da moldura e dentro da folha.\n- Um sinal que gira acompanha toda espera: SAP, preparo, processos, conferência, exportação e abertura.\n- A moldura da folha vizinha, que vem no recorte do SAP, não se desenha fora do modo Carta nem conta no enquadramento.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019yZGFKVXsKV6vDFcohauCS",
+      "sha": "40e203d",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/40e203da3519769c9180c63c75009a33d7262fea",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T17:08:03.000Z",
+      "author": "Maj Diniz",
+      "message": "Compara grades e a árvore de Hilbert nas consultas de validação da Topo 2.0",
+      "sha": "d4b17a3",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/d4b17a3edcb20ef07add2416c80e9ba22478099a",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-26T17:01:02.000Z",
+      "author": "Maj Diniz",
+      "message": "Anota as prioridades de desempenho e a prova de contornos da Topo 2.0",
+      "sha": "f67f939",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/f67f939124471034c050a425d0ca61b07792e6fe",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T16:53:43.000Z",
+      "author": "Maj Diniz",
+      "message": "Registra prioridades e testa a seleção de arestas por faixa em duas folhas da Topo",
+      "sha": "5ce6b45",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/5ce6b4525fd595347eb89939add21993ee684e19",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-26T16:47:38.000Z",
+      "author": "Maj Diniz",
+      "message": "Distingue recusas de parâmetros das falhas reais em todas as voltas da bancada",
+      "sha": "efa82f6",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/efa82f6dfe7ba8c0993cc50c2b5b028a8a155a3a",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
     {
       "repo": "1cgeo/chefe_dgeo",
       "date": "2026-12-26T16:01:23.000Z",
