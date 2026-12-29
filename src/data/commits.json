@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-28T20:44:01.573Z",
+  "lastUpdate": "2026-12-29T17:50:58.015Z",
   "repoLastUpdate": {
     "1cgeo/ebgeo_web": "2026-12-27T17:06:32.000Z",
     "1cgeo/ebgeo_web@egbeo1.1": "2025-11-11T10:26:46.468Z",
@@ -25,7 +25,7 @@
     "dsgoficial/EBGeo": "2026-04-14T13:47:15.000Z",
     "1cgeo/prototipo_busca_llm": "2025-11-11T10:26:46.468Z",
     "1cgeo/prototipo_colaboracao_tempo_real": "2025-11-11T10:26:46.468Z",
-    "1cgeo/controle_acervo": "2026-12-28T13:52:45.000Z",
+    "1cgeo/controle_acervo": "2026-12-29T15:07:54.000Z",
     "1cgeo/ferramentas_acervo": "2025-11-11T10:26:46.468Z",
     "dsgoficial/pto_controle": "2026-12-23T17:23:21.000Z",
     "dsgoficial/servico_autenticacao": "2026-07-25T12:26:44.000Z",
@@ -57,7 +57,7 @@
     "1cgeo/github_dashboard": "2026-12-21T09:56:59.000Z",
     "1cgeo/pit_ia_2025": "2026-01-21T17:48:57.000Z",
     "1cgeo/autolabeller": "2026-11-10T10:06:18.000Z",
-    "1cgeo/chefe_dgeo": "2026-12-28T20:29:49.000Z",
+    "1cgeo/chefe_dgeo": "2026-12-29T16:01:21.000Z",
     "dsgoficial/curso_dsgtools": "2026-06-12T16:24:12.000Z",
     "1cgeo/ebgeo_backend": "2026-07-18T17:11:51.000Z",
     "1cgeo/ebgeo_web@integracao_backend": "2026-09-30T21:37:52.000Z",
@@ -66,7 +66,7 @@
     "1cgeo/l2tools": "2026-12-14T13:54:47.000Z",
     "1cgeo/dsg_topology": "2026-10-04T09:47:16.000Z",
     "1cgeo/dsg_versioning": "2026-10-12T21:03:12.000Z",
-    "1cgeo/dsg-edit": "2026-12-28T17:33:13.000Z",
+    "1cgeo/dsg-edit": "2026-12-29T15:57:45.000Z",
     "1cgeo/ebgeo_produtor": "2026-12-23T19:41:42.000Z",
     "1cgeo/sap_master": "2026-11-09T12:17:34.000Z",
     "1cgeo/ebgeo_campo": "2026-12-23T10:04:04.000Z",
@@ -161,7 +161,7 @@
     "dsgoficial/ebgeo-video": false
   },
   "stats": {
-    "totalCommits": 15103,
+    "totalCommits": 15124,
     "commitsPerYear": {
       "2024": 1513,
       "2025": 1802
@@ -190,7 +190,7 @@
       "dsgoficial/EBGeo_Desktop": 147,
       "1cgeo/prototipo_busca_llm": 26,
       "1cgeo/prototipo_colaboracao_tempo_real": 20,
-      "1cgeo/controle_acervo": 832,
+      "1cgeo/controle_acervo": 834,
       "dsgoficial/pto_controle": 49,
       "dsgoficial/servico_autenticacao": 14,
       "dsgoficial/servico_edicao": 20,
@@ -215,10 +215,10 @@
       "1cgeo/github_dashboard": 65,
       "1cgeo/dsg_topology": 186,
       "1cgeo/dsg_versioning": 151,
-      "1cgeo/dsg-edit": 1239,
+      "1cgeo/dsg-edit": 1245,
       "1cgeo/pit_ia_2025": 8,
       "1cgeo/autolabeller": 154,
-      "1cgeo/chefe_dgeo": 2068,
+      "1cgeo/chefe_dgeo": 2081,
       "1cgeo/fotos_aereas": 48,
       "1cgeo/l2tools": 104,
       "1cgeo/ia_vegetacao": 67,
@@ -242,6 +242,195 @@
     }
   },
   "commits": [
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-29T16:01:21.000Z",
+      "author": "Maj Diniz",
+      "message": "Decisions 2026-12-29: limpeza da estação\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RX3EwsFMAfMRfbJ4t",
+      "sha": "57b435b",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/57b435be1142a6ac06376c51e0ae736f4ff30146",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-29T15:57:45.000Z",
+      "author": "Maj Borba",
+      "message": "Trava o rascunho num arquivo ao lado para o SQLite gravar no macOS\n\nO rascunho se travava com flock no próprio arquivo, e o SQLite o abre e\ntrava com fcntl. No Linux e no Windows as duas travas não se veem; no\nmacOS se barram, e a folha nova, a cópia limpa e a entrada por cópia\ndavam \"database is locked\". A trava agora mora em <rascunho>-trava, só\ndo dono, e sai junto com ele. A varredura de sobras confere essa trava,\ne o rascunho sem ela, de versão anterior, ainda se confere sozinho.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "sha": "03c0c8b",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/03c0c8b781ea75293be78d32696cce6015c64606",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-29T15:11:31.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-29: Ajuda e telas do SAP 3.100.0\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RX3EwsFMAfMRfbJ4t",
+      "sha": "2a7b941",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/2a7b94171681fa0c500652dbdcac0a4ec6814a33",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-29T15:07:54.000Z",
+      "author": "Maj Diniz",
+      "message": "SAP 3.100.0 refaz a Ajuda com vídeos e simplifica as telas para quem nunca usou o sistema\n\nAjuda em 11 grupos por assunto, com o porquê antes dos passos, 176 figuras e vídeos gravados por comando com dados fictícios, e teste que cobra uma página para cada tela.\n\nNas telas: abrir o ano já cria o R0, as folhas planejadas entram em lote por lista de MI, a 2.3 do RPCMTec sai da produção a partir de janeiro de 2027, a Configuração tem dois níveis de aba, o pedido impresso passa a Em andamento, a saída a campo registra quem leva e o grava no arquivo de campo, e o mês fechado avisa em campo e capacitação.\n\nO catálogo do DSGEdit mostra também o lote que aguarda a liberação.\n\nExige as migrações 2026-12-29_a e 2026-12-29_b. Cliente, servidor e banco sobem juntos.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RX3EwsFMAfMRfbJ4t",
+      "sha": "f52d24a",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/f52d24a3c744963dd90205da5a6d943f4a37a155",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-29T15:06:39.000Z",
+      "author": "Maj Diniz",
+      "message": "Deixa a atividade do SAP, o campo e a revisão de blocos mais claros para quem começa\n\nO impedimento mostra desde o início o que falta para enviar e já traz os tipos. Preparar a folha ganha botão em Falta na folha. O bloco se marca como visto, e a coluna se chama Minha atividade no SAP.\n\nA atividade levada ao campo abre com o nome e o UUID de quem o SAP 3.0 registrou na saída (dados.em_campo_com do pacote). A coluna de classes abre com os nomes, e a escolha de quem a recolhe fica guardada. L, Shift+W e Shift+Q saem da tabela de teclas.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RX3EwsFMAfMRfbJ4t",
+      "sha": "4cf7b8b",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/4cf7b8bbdd2ae3fbebb9f2068fbfe2b85c4ff00e",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-29T14:54:13.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-29 sobre verificação final no SAP local",
+      "sha": "90c9860",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/90c9860eea3da94bf4b0c1fdc3f9828bcba7b568",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-29T10:49:09.000Z",
+      "author": "Maj Diniz",
+      "message": "Mede a prévia da folha sintética sem misturar a série de PDF definitivo\n\nA folha tem pendências que bloqueiam o PDF definitivo. Confere a existência das prévias e inclui os erros separados dos avisos no total de achados. O caso de folha real continua pedindo PDF definitivo.",
+      "sha": "a9234c9",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/a9234c97ca21370ecc76c20d31fb1c127757e524",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-29T10:22:23.000Z",
+      "author": "Maj Diniz",
+      "message": "Verifica a topologia compartilhada e contabiliza a atualização de áreas no quadro\n\nA prévia inclui as duas áreas devolvidas pelo motor. A fila não duplica o cruzamento já detectado pela topologia. Exercita também a prévia do processo onde o perfil exclui o par.\n\nRedistribui o orçamento de bytes do traço e as visitas, alocações e bytes das áreas entre gesto e quadro, sem aumentar a soma. Na soltura, 10 vértices ficam no gesto e 82 são escritos ao derivar os dois polígonos. Os tetos passam de 75 + 0 a 16 + 88 para esse trabalho. A folha dez vezes maior preservou as contagens. O limite de 8 ms continua igual.",
+      "sha": "ed1a409",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/ed1a409469d06e5f8514aed0c26416ca3df301f7",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-29T09:53:06.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-29: limites da Topo 2.0 e ensaio web com o SAP",
+      "sha": "0201c97",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/0201c97c077e0ae1e599b60354cd4f77fb38aa50",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-29T09:48:48.000Z",
+      "author": "Maj Diniz",
+      "message": "Mantém o fluxo visível com as alças, libera a ocorrência com Esc e confere os dois ambientes",
+      "sha": "68afc9a",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/68afc9ae1a15e25529b4d946b04db9319372c1e8",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/dsg-edit",
+      "date": "2026-12-29T09:25:14.000Z",
+      "author": "Maj Diniz",
+      "message": "Aprimora a edição contextual e a topologia da Topo 2.0 e leva o SAP e a anotação ao navegador\n\nPrepara o DSGEdit 1.0.0-alpha.4, atualiza a captura de Extração e cobre a geração por distrito, o movimento de divisas e a troca de tipo em limites especiais.",
+      "sha": "0dd102e",
+      "htmlUrl": "https://github.com/1cgeo/dsg-edit/commit/0dd102e6ee092368e2c2b73e885d29f407a1b99f",
+      "repoUrl": "https://github.com/1cgeo/dsg-edit"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-29T01:22:42.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-28: geração de limites na Topo 2.0",
+      "sha": "6a86aeb",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/6a86aebbb6330d62c7459fa94cc22090d750f510",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-29T00:45:56.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva: identidade da folha local na Topo 2.0",
+      "sha": "76b5aae",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/76b5aae075a3cabde430ee4ca364138b603b2122",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-29T00:04:33.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-28",
+      "sha": "74ba6e8",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/74ba6e8ab6dd7859a764c880d52509489c331553",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-28T23:23:43.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-28",
+      "sha": "0e49b12",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/0e49b127d518cb3142b750df8305a593ed520b7e",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-28T22:33:10.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-28",
+      "sha": "2a46bd8",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/2a46bd8ce3ff470ce83ecc3bd35da1509de3ab0a",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-28T21:49:06.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-28",
+      "sha": "7106165",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/710616581348ad6b284e3d35dc88a813dd66aff8",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-28T21:26:59.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-28",
+      "sha": "f22b740",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/f22b74003c69f6ec33df4ec0c86580749d223472",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-28T21:01:19.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-28",
+      "sha": "5cdf58a",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/5cdf58a36ce94774e4c8a91a56917fe6c247648b",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-28T20:53:58.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-28",
+      "sha": "879acb2",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/879acb296641e907815cdc2ee271dacd42fa585e",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-28T20:52:15.000Z",
+      "author": "Maj Diniz",
+      "message": "Organiza a Ajuda do SAP em Geral, Produção e DSGEdit e liga a anotação de imagens ao trabalho da equipe",
+      "sha": "3e7de2f",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/3e7de2fa7d65dba61c353f10befd4cb8242d1361",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
     {
       "repo": "1cgeo/chefe_dgeo",
       "date": "2026-12-28T20:29:49.000Z",
