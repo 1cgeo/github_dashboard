@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2026-12-30T17:34:52.570Z",
+  "lastUpdate": "2026-12-31T00:59:47.151Z",
   "repoLastUpdate": {
-    "1cgeo/ebgeo_web": "2026-12-30T17:15:12.000Z",
+    "1cgeo/ebgeo_web": "2026-12-30T18:45:14.000Z",
     "1cgeo/ebgeo_web@egbeo1.1": "2025-11-11T10:26:46.468Z",
     "1cgeo/servico_nomes_geograficos": "2026-07-26T14:30:30.000Z",
     "1cgeo/ebgeo_web_2": "2025-11-11T10:26:46.468Z",
@@ -25,7 +25,7 @@
     "dsgoficial/EBGeo": "2026-04-14T13:47:15.000Z",
     "1cgeo/prototipo_busca_llm": "2025-11-11T10:26:46.468Z",
     "1cgeo/prototipo_colaboracao_tempo_real": "2025-11-11T10:26:46.468Z",
-    "1cgeo/controle_acervo": "2026-12-30T08:52:29.000Z",
+    "1cgeo/controle_acervo": "2026-12-30T18:46:34.000Z",
     "1cgeo/ferramentas_acervo": "2025-11-11T10:26:46.468Z",
     "dsgoficial/pto_controle": "2026-12-23T17:23:21.000Z",
     "dsgoficial/servico_autenticacao": "2026-07-25T12:26:44.000Z",
@@ -57,7 +57,7 @@
     "1cgeo/github_dashboard": "2026-12-21T09:56:59.000Z",
     "1cgeo/pit_ia_2025": "2026-01-21T17:48:57.000Z",
     "1cgeo/autolabeller": "2026-11-10T10:06:18.000Z",
-    "1cgeo/chefe_dgeo": "2026-12-30T17:11:51.000Z",
+    "1cgeo/chefe_dgeo": "2026-12-30T19:03:02.000Z",
     "dsgoficial/curso_dsgtools": "2026-06-12T16:24:12.000Z",
     "1cgeo/ebgeo_backend": "2026-07-18T17:11:51.000Z",
     "1cgeo/ebgeo_web@integracao_backend": "2026-09-30T21:37:52.000Z",
@@ -161,7 +161,7 @@
     "dsgoficial/ebgeo-video": false
   },
   "stats": {
-    "totalCommits": 15291,
+    "totalCommits": 15419,
     "commitsPerYear": {
       "2024": 1513,
       "2025": 1802
@@ -171,7 +171,7 @@
       "2025": 35
     },
     "commitsByRepo": {
-      "1cgeo/ebgeo_web": 5070,
+      "1cgeo/ebgeo_web": 5071,
       "1cgeo/servico_nomes_geograficos": 29,
       "1cgeo/doc_ortoimagem": 49,
       "1cgeo/doc_topografica": 122,
@@ -190,7 +190,7 @@
       "dsgoficial/EBGeo_Desktop": 147,
       "1cgeo/prototipo_busca_llm": 26,
       "1cgeo/prototipo_colaboracao_tempo_real": 20,
-      "1cgeo/controle_acervo": 845,
+      "1cgeo/controle_acervo": 971,
       "dsgoficial/pto_controle": 49,
       "dsgoficial/servico_autenticacao": 14,
       "dsgoficial/servico_edicao": 20,
@@ -218,7 +218,7 @@
       "1cgeo/dsg-edit": 1330,
       "1cgeo/pit_ia_2025": 8,
       "1cgeo/autolabeller": 154,
-      "1cgeo/chefe_dgeo": 2092,
+      "1cgeo/chefe_dgeo": 2093,
       "1cgeo/fotos_aereas": 48,
       "1cgeo/l2tools": 104,
       "1cgeo/ia_vegetacao": 67,
@@ -242,6 +242,42 @@
     }
   },
   "commits": [
+    {
+      "repo": "1cgeo/chefe_dgeo",
+      "date": "2026-12-30T19:03:02.000Z",
+      "author": "Maj Diniz",
+      "message": "retrospectiva 2026-12-30: Conciliador no Sul, com a sigla oficial nas rodovias e o nome da ANA e do IBGE nos rios\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "sha": "7b5696b",
+      "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/7b5696bce27ea2ccdf4efb6fd17159a99002c9e1",
+      "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T18:46:34.000Z",
+      "author": "Maj Diniz",
+      "message": "O teste do recolhimento antigo entra pelo banco, porque o cadastro também o recusa\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "a0a1012",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/a0a10124df6db90aeb877013ccedaf7464a68e3f",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/ebgeo_web",
+      "date": "2026-12-30T18:45:14.000Z",
+      "author": "Maj Diniz",
+      "message": "Horizonte: a mata ao longe em grupos de copas, e inteira na análise de visibilidade\n\nA vista rareava a mata com a distância (1 árvore em 36 células além de 1.450 m), e a crista\ndo morro coberto ficava com árvores soltas. Agora cada árvore além de 880 m vale por duas ou\ntrês copas, assentadas na rampa do chão, e a via abre caminho até o fim da mata.\n\nA análise de visibilidade usava a mesma mata rala e dava por visto o que a mata esconde. Ela\npassa a contar uma árvore em cada célula até 2,6 km. Em Pancas, três observadores e alvo de\n1,80 m: 80% a 97% dos pontos vistos entre 880 e 1.450 m passam a ocultos; até 460 m nada muda.\n\nCusto na RTX 4070 Ti: análise de 2,5 km de 0,2 para 0,8 s; a mata se refaz em 0,5 s ao andar\n(era 0,15 a 0,2 s), em fatias. A placa integrada não foi medida.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3R4ouvm4YDFirhCL1s",
+      "sha": "a0f19a6",
+      "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/a0f19a66556cba7afb061d3e5810d886f73abe45",
+      "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T17:21:22.000Z",
+      "author": "Maj Diniz",
+      "message": "A entrega do arquivo de campo não pede outra conexão enquanto segura o clone\n\nA leitura da qualidade ia ao pool dentro da transacao da entrega. Com o pool ocupado por pedidos do mesmo arquivo, que esperam essa linha, ninguem andava. O teste da ficha passa a esperar a curva auxiliar que o JSON ja manda.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "dccdb7c",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/dccdb7ca4bc279a5ee50f3aeae1ef4efc6b41e7f",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
     {
       "repo": "1cgeo/ebgeo_web",
       "date": "2026-12-30T17:15:12.000Z",
@@ -286,6 +322,15 @@
       "sha": "1c8744b",
       "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/1c8744b47bd07b02cd2e999da0bed6b0376f1165",
       "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T16:30:24.000Z",
+      "author": "Maj Diniz",
+      "message": "Quem volta por outra aba não vê o aviso de sessão encerrada\n\nA conta e gravada antes do token: a outra aba recebia o token sem ela, concluia que a pessoa tinha saido e oferecia recarregar, o que descartava o formulario aberto.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "7661a8f",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/7661a8ff0b3ab2540bfeefbf1bfe7f9d9f991d14",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
     },
     {
       "repo": "1cgeo/ebgeo_web",
@@ -378,6 +423,15 @@
       "repoUrl": "https://github.com/1cgeo/ebgeo_web"
     },
     {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T15:16:41.000Z",
+      "author": "Maj Diniz",
+      "message": "A carta militar que esperava na fila volta a ser gerada, e o Desfazer da fila não para na primeira recusa\n\nA carta militar gerada pela 3.100.0 podia trazer o quadro das fases, e aprová-la não a gerava\nde novo. A migração a devolve a pendente, só na passagem da 3.100.0. O desfazer da migração\ntira os insumos dos pacotes, que quebrariam o servidor anterior.\n\nCaça de 2026-12-30, revisão: r6-1 a r6-4.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "292cda1",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/292cda10c7c2b08c3954f3c93da7df0eda232e2f",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
       "repo": "1cgeo/chefe_dgeo",
       "date": "2026-12-30T15:11:35.000Z",
       "author": "Maj Diniz",
@@ -439,6 +493,15 @@
       "sha": "ce22315",
       "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/ce223159e720c71d573bfe5a6e4b5f8b9baf476d",
       "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T14:29:15.000Z",
+      "author": "Maj Diniz",
+      "message": "A conclusão com roteiro aceita até 10.000 justificativas\n\nO teto de 1.000 é o de cada envio. A conclusão vai num pedido só, e a atividade com mais\nde mil justificativas nunca se concluía.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "631c9d3",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/631c9d382ffd0c104a2fdfa451b8aaa10c0c77fc",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
     },
     {
       "repo": "1cgeo/ebgeo_web",
@@ -567,6 +630,51 @@
       "repoUrl": "https://github.com/1cgeo/ebgeo_web"
     },
     {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:54:28.000Z",
+      "author": "Maj Diniz",
+      "message": "A documentação diz como a carta militar leva o quadro de atualidade\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "507e1e0",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/507e1e0c77dd586480aa611ae6b380d3f3b70f69",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:54:14.000Z",
+      "author": "Maj Diniz",
+      "message": "SAP 3.101.0: a migração única dos consertos de 2026-12-30\n\nJunta num arquivo os cinco trechos dos consertos da caça e sobe o piso, porque o RPCMTec\nlê colunas novas. O ensaio aplicou duas vezes sobre o banco 3.100.0 e chegou ao esquema\nda instalação nova.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "01c3abf",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/01c3abfa71648b469179c2df7e476042368e555a",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:46:10.000Z",
+      "author": "Maj Diniz",
+      "message": "O teste da cópia em descarte cobra a operação do início no 409\n\nEle afirmava o defeito r2-1: `operacao: 'descarte'` na resposta do Iniciar, que o SAP\nOperador não sabe repetir. A etapa continua `descarte`.\n\nCaça de 2026-12-30, revisão: r2-1.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "c78e722",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/c78e722f4ec9a9e30f62d8206c007a30612a9863",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:45:46.000Z",
+      "author": "Maj Diniz",
+      "message": "As decisões e a Ajuda acompanham os consertos da revisão\n\nCaça de 2026-12-30, revisão: r1-1, r1-2, r1-3, R3-1, R3-2, r2-2 e r5-2.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "80f859f",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/80f859f7daaf38ea0af6e72231d579119e430e58",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:45:45.000Z",
+      "author": "Maj Diniz",
+      "message": "O instalador diz a saída que funciona quando a telemetria falha\n\nA mensagem mandava criar o banco à mão com arquivos que não rodam no `psql`. Agora\nensina a repetição que anda, com o custo dela (o config.env é refeito), e só com o\nnome já usado sugere `--no-micro-create`. O banco que já existe pode ter sobrado de uma\ninstalação interrompida, e a frase manda apagá-lo em vez de reaproveitar.\n\nCaça de 2026-12-30, revisão: r5-3 e r5-4.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "0b485a1",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/0b485a12f73675df797eeeafd64408e0efea367c",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
       "repo": "1cgeo/chefe_dgeo",
       "date": "2026-12-30T13:45:16.000Z",
       "author": "Maj Diniz",
@@ -574,6 +682,123 @@
       "sha": "7549860",
       "htmlUrl": "https://github.com/1cgeo/chefe_dgeo/commit/754986019a9c174945fd6db0bc4ca3cabea45a8b",
       "repoUrl": "https://github.com/1cgeo/chefe_dgeo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:43:16.000Z",
+      "author": "Maj Diniz",
+      "message": "O início que espera o descarte se repete sozinho, e a sessão em aplicação não se descarta\n\nO 409 do início com a cópia em descarte dizia a operação `descarte`, que não casa com a\nrota do Iniciar: o SAP Operador mostrava erro em vez de esperar. Agora diz `inicia`,\ncomo a limpeza dos clones do lote já fazia, pela mesma função.\n\nO Finalizar com edição nova descartava a sessão do merge com a aplicação dela ainda no\nserviço. Quem responde agora é a tarefa guardada; terminada mal, a sessão superada sai\nno pedido seguinte.\n\nCaça de 2026-12-30, revisão: r2-1 e r2-2.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "4ee9ddf",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/4ee9ddff5a0346c3962ebfde3f7f4f29edbc3288",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:42:59.000Z",
+      "author": "Maj Diniz",
+      "message": "A recusa da versão em dois volumes diz como juntar os arquivos\n\nCaça de 2026-12-30, revisão: r2-3.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "5734607",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/573460795d542aab8c168fdde38eb8b0c212f6f0",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:42:56.000Z",
+      "author": "Maj Diniz",
+      "message": "O insumo que a cópia do lote deixou para trás chega a quem copiou\n\nO servidor devolvia `nao_copiado`, e ninguém o lia: o SAP Gerente só mostra a mensagem,\nque dizia sucesso, e o `lote configurar` descartava a resposta. O aviso entra na\nmensagem da rota e nos avisos da linha de comando.\n\nCaça de 2026-12-30, revisão: r5-2.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "4bed55c",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/4bed55c2a5d249b56582e5d5318a47bc1aff4d6f",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:42:54.000Z",
+      "author": "Maj Diniz",
+      "message": "Olhar um item do Catálogo não pergunta mais se descarta\n\nAbrir a regra, o botão ou o passo, e filtrar a lista, põem e tiram campos da tela, e a\ncomparação genérica do diálogo lia isso como alteração. Quem responde por eles é o\npróprio editor. O nome de campo digitado e ainda não adicionado continua a contar.\n\nCaça de 2026-12-30, revisão: r4-3.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "109aa62",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/109aa621856218e4a9d584c3edae0775a1bcebd5",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:42:52.000Z",
+      "author": "Maj Diniz",
+      "message": "O número que o navegador não entendeu não some da tela do pedido\n\nO navegador entrega o ilegível como vazio, e o campo vazio se esconde no pedido militar:\no Salvar barrava com o erro escrito onde ninguém via.\n\nCaça de 2026-12-30, revisão: r4-2.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "728fec7",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/728fec7a066937b1c0e32de9b27aaea7511ea135",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:42:51.000Z",
+      "author": "Maj Diniz",
+      "message": "A falha ao ler as metas do ano não apaga a meta escolhida no pedido\n\nMudar a data do pedido para outro ano com a leitura falhando deixava a lista vazia, e a\nmeta saía com um aviso de que era de outro PIT. Ela agora fica, o aviso diz a falha e\noferece tentar de novo, e o pedido com meta só avança com a lista do ano dele.\n\nCaça de 2026-12-30, revisão: r4-1.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "94ba17d",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/94ba17d52dcc52d8a640f34e9f70727cc0b6d270",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:42:49.000Z",
+      "author": "Maj Diniz",
+      "message": "Os textos do RPNP citam a anulação e o reforço do ano\n\nO residual já conta os dois (ORC-07), e a tela, o esquema e a linha de comando ainda\nexplicavam a conta sem o reforço.\n\nCaça de 2026-12-30, revisão: R3-5.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "012c7a3",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/012c7a3ee68e292a065c339c7243a9445fd039f1",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:42:47.000Z",
+      "author": "Maj Diniz",
+      "message": "Editar a NC de um rateio não trava mais com o empenho novo nas mesmas notas\n\nO PUT travava a NC editada e depois as outras do rateio, e a NE nova as trava por id: o\nciclo fechava, e um dos dois morria com 40P01. O PUT passa a travar o rateio inteiro\npor id, depois dos empenhos. Em 12 rodadas concorrentes, com e sem propagar, nenhum\nimpasse; antes eram 7 e 6.\n\nCaça de 2026-12-30, revisão: R3-2.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "79502e8",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/79502e8944d49a504b38af6235cf4c99ec64b15c",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:42:45.000Z",
+      "author": "Maj Diniz",
+      "message": "O pedido que sai do PIT limpa a meta e a data, e não trava com o item que muda de pedido\n\nDesmarcar o PIT tirava a meta dos itens e deixava a do pedido, que a linha de comando e\no SAP Gerente não mandam limpar. O servidor limpa a meta e a data prevista, por\nqualquer porta, só na passagem.\n\nO PUT do item que troca de pedido travava o item antes dos pedidos, na ordem contrária\nda do pedido que sai do PIT, e o PostgreSQL matava um dos dois. Agora trava os pedidos\nprimeiro. Se o item mudou de pedido na espera, sai 409.\n\nCaça de 2026-12-30, revisão: R3-1 e R3-4.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "bfe0481",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/bfe0481f6e2dcc75bea4f8bea658b679796f253b",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:42:44.000Z",
+      "author": "Maj Diniz",
+      "message": "A recusa do lote encerrado diz quem pode reabri-lo\n\n\"Reabra o lote antes\" mandava o gerente da Produção fazer o que o perfil dele pode não\nalcançar: a situação do lote é do operador ou do gerente do Acervo.\n\nTeste que mudou: `volta_lote_encerrado_banco` passa a cobrar a frase.\n\nCaça de 2026-12-30, revisão: r1-3.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "85157ad",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/85157ad35ec8463e2e4e3a08191b442a29162b14",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:42:42.000Z",
+      "author": "Maj Diniz",
+      "message": "A folha vizinha que só encosta não barra a criação das unidades\n\nA folga era de um milionésimo da área, e a moldura convertida de datum invadia a\nvizinha em mais que isso: o assistente recusava o lote. A tira fina passa por duas\nmedidas juntas, até um milésimo da área e uns 5 m de largura. A tira de cem metros e\no canto de cem metros seguem recusados.\n\nCaça de 2026-12-30, revisão: r1-2.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "05a927c",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/05a927c7f707d96d0bd72cae235e3aabb670ebc9",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:42:39.000Z",
+      "author": "Maj Diniz",
+      "message": "A reserva para quem pedir primeiro que ninguém pode receber não se cria\n\nA reserva de grupo tira a atividade da fila comum. Com o filtro de quem executou a\netapa anterior, a correção de quem saiu do lote ia para a frente e não saía para\nninguém, com a tela dizendo que deu certo. Agora a seleção em que ninguém passa é\nrecusada com o motivo e a instrução de escolher a pessoa. Se parte passa, o resto\nvolta em `sem_quem_receba` e na mensagem, que é o que o SAP Gerente mostra. Vale\npara as duas rotas.\n\nTestes que mudaram: o `frente_banco` reservava sem ninguém no lote, e agora prepara a\npessoa; o `revisao_e_correcao_banco` criava pela rota a reserva impossível, que era o\ndefeito, e agora a insere no banco como reserva antiga.\n\nCaça de 2026-12-30, revisão: r1-1.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "ad35413",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/ad35413243e9cb02e11b1853a5f5c149589ec608",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:39:28.000Z",
+      "author": "Maj Diniz",
+      "message": "A carta ortoimagem do SAP sai com o realce que o operador escolheu\n\nO realce, as bandas e a opacidade ficavam só no projeto do DSGEdit, e a carta que o SAP\ngera sozinho saía com a imagem no padrão, sem aviso. O chefe decidiu em 2026-12-30:\nguardam-se no SAP.\n\nO campo `ajuste_das_imagens` entra na ficha do operador, sem tabela nem coluna nova. O SAP\nconfere a faixa de cada número, casa o ajuste com a imagem pelo caminho de rede inteiro e o\nmanda ao dsgedit-exporta na chave `dsgedit`, que ele já lia. A imagem que o gerente troca\nsai no padrão. O bloco `folha` da ortoimagem leva o campo sempre, mesmo vazio: é como o\nDSGEdit sabe que pode mandá-lo.\n\nO gerente vê o ajuste em Dados da carta e pode tirá-lo. O exemplo dos testes é o mesmo do\nDSGEdit.\n\nCaça de 2026-12-30: s03-5.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "254f3db",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/254f3db80b692c9e257aab8797720275c0f54799",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
     },
     {
       "repo": "1cgeo/chefe_dgeo",
@@ -648,6 +873,33 @@
       "repoUrl": "https://github.com/1cgeo/ebgeo_web"
     },
     {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:06:01.000Z",
+      "author": "Maj Diniz",
+      "message": "A Ajuda acompanha os consertos da caça de 30 DEZ 2026\n\nVinte e duas páginas: as frases que ficaram falsas e as recusas novas que a pessoa\nencontra na tela.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "4e68969",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/4e689693d64b24fe4a7b333d518874e4556c014a",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:06:00.000Z",
+      "author": "Maj Diniz",
+      "message": "Os READMEs e os contratos dizem as recusas e as retomadas que os consertos trouxeram\n\nInstalação, CLIs da produção e da mapoteca, avulsa, anotação e a presença do lote.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "4940d1c",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/4940d1cdc813fa51b933f99ec6e00d37768065e1",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T13:05:59.000Z",
+      "author": "Maj Diniz",
+      "message": "As decisões da caça de 30 DEZ 2026 entram no registro\n\nTraz as três do chefe: a anulação no ano seguinte baixa o resto a pagar e o reforço\nsoma, o curso que atravessa o ano conta pelo término, e a demanda Extra-PIT sai no\nmês da entrega. As demais são regras dos consertos, sem atribuição a ele.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "b1467d1",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/b1467d11f4f919091343c7e4bb7e94f635ea47fa",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
       "repo": "1cgeo/ebgeo_web",
       "date": "2026-12-30T13:04:09.000Z",
       "author": "Maj Diniz",
@@ -655,6 +907,123 @@
       "sha": "f718cde",
       "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/f718cdeaa9c175d61338d319d535d297e1a9af70",
       "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:59:41.000Z",
+      "author": "Maj Diniz",
+      "message": "A carta militar leva ao exportador de que calcular o quadro de atualidade\n\nSem o quadro corrigido pelo operador a entrega parava (s03-4), e antes disso a carta\nsaía com o quadro das fases no lugar. O chefe decidiu em 2026-12-30: o quadro das fases\nnão sai em hipótese alguma, e o de atualidade se calcula.\n\nO JSON que o SAP dá ao dsgedit-exporta leva em `atualidade_da_folha` o que a rota da\natualidade responde ao DSGEdit aberto. O JSON de edição e os `erros` dele não mudam. A\nentrega só para se nem a correção nem as feições existem, e recusa a carta do exportador\nque não confirma ter calculado: o de antes imprime as fases sem acusar.\n\nO exemplo dos testes é o mesmo do DSGEdit.\n\nCaça de 2026-12-30: s03-4.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "afac9c0",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/afac9c08043fb52ceb745c53de2d2598d061e5af",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:38:26.000Z",
+      "author": "Maj Diniz",
+      "message": "No Relatório DMT, as colunas da transferência falam da descarga pendente\n\n\"Solicitado descarga\" saía de uma transferência e o documento, de outra: a descarga\nsem data de solicitação perdia para um recebimento antigo com data.\n\nCaça de 2026-12-30: s10-7.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "a3ce0e3",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/a3ce0e3a988135230b6fd2002aab832af0822553",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:38:25.000Z",
+      "author": "Maj Diniz",
+      "message": "O bem baixado não sai como indisponível na 7.1 nem no painel\n\nA baixa não encerra a indisponibilidade aberta, e as duas listas não olhavam a\nbaixa: o bem descarregado em maio continuava parado em novembro. Quem responde é\nsituacao_em, a mesma do cartão e do Relatório DMT.\n\nO teste traz também os casos do commit seguinte.\n\nCaça de 2026-12-30: s10-6.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "ccb9f95",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/ccb9f95ad81a3c3f470284cb1705983ec012db12",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:38:24.000Z",
+      "author": "Maj Diniz",
+      "message": "Mover item segue as mesmas regras nas duas portas, e ajusta a situação dos pedidos\n\nPUT /produto_pedido com outro pedido_id, o caminho do CLI, movia o item sem motivo\nem pedido Concluído, sem evento no histórico da origem e com meta própria para fora\ndo PIT. As duas portas agora chamam a mesma conferência e o mesmo registro.\n\nO item já impresso leva a situação junto, pela regra do registro da impressão\n(chefe, 2026-12-29): o destino em Pedido Recebido passa a Em andamento, e a origem\nsem impressão volta. Concluído e Cancelado ficam como estão.\n\nCaça de 2026-12-30: s10-4 e s10-5.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "cdf808b",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/cdf808bb68d775e6ba26c3d265da6cd0ac99cca5",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:38:22.000Z",
+      "author": "Maj Diniz",
+      "message": "Cliente sem sigla grava nulo, e a mesma OM não entra duas vezes\n\nPara a unique_cliente_nome_sigla a sigla vazia e a nula são diferentes, e pela API\nou pelo CLI a segunda ficha entrava. O servidor grava nulo, e o banco recusa a\nvazia (cliente_sigla_nao_vazia). A migração lista a OM já duplicada e para: juntar\nas fichas é de quem conhece a OM.\n\nCaça de 2026-12-30: s10-9.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "32057bd",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/32057bdd97d02aaa93e1f12c1470b212c6d5031d",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:37:29.000Z",
+      "author": "Maj Diniz",
+      "message": "A presença do lote mostra o salvamento da pessoa, e não o herdado\n\nO clone nasce com a história do lote, e quem só tinha iniciado aparecia com os\nsalvamentos dos outros. A hora vem agora de last_own_save, e sem ele a contagem\né zero.\n\nO teste da presença em conflitos.test.js afirmava o defeito: esperava três\nsalvamentos com o status dizendo que não havia nenhum próprio.\n\nCaça: s05-1\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "d58f311",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/d58f31190a375dec67bff5a5354da886186b9669",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:37:28.000Z",
+      "author": "Maj Diniz",
+      "message": "A base do dado de produção não troca com lote vivo\n\nO lote foi clonado da base e só nela se integra. A troca passava sem aviso,\ndeixava o lote sem destino, e desfazê-la não o soltava. A gravação agora recusa\ncom 409 base_com_lote_vivo e o nome dos lotes.\n\nCaça: s02-7\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "6954f55",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/6954f55983cb4747fcfd3d44b6eefce01bcbb17c",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:37:27.000Z",
+      "author": "Maj Diniz",
+      "message": "A integração do lote pausada leva a etapa aberta\n\nA pausa fecha a atividade e abre outra, e a etapa do portão ficava presa à\nencerrada: a retomada pedia as mesmas decisões de novo. Ela agora segue com a\natividade nova. O conflito por resolver continua recusado, na mesma sessão.\n\nCaça: s01-6\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "2198774",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/2198774345fdee4ddeaf6fd073d34d7306686f5d",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:37:25.000Z",
+      "author": "Maj Diniz",
+      "message": "A cópia em descarte não se entrega a quem inicia a atividade\n\nO descarte que passava do teto de espera deixava a linha viva, e o início\nentregava uma cópia que sumiria com o que se salvasse nela. O início agora\nespera a mesma tarefa e, terminada, cria outra cópia. A cópia mantida sem\ndescarte continua voltando com o trabalho.\n\nCaça: s04-5\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "6ae77a4",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/6ae77a40658bc21a4985a6e3c213f7d34c431193",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:37:24.000Z",
+      "author": "Maj Diniz",
+      "message": "A leitura que falha não derruba a criação do banco de edição\n\nUma leitura sem resposta da tarefa do motor marcava a criação como falhou, com\na tarefa ainda rodando no serviço. A leitura agora se repete. A tarefa que o\nserviço não conhece continua encerrando a criação.\n\nCaça: s04-4\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "bfedb27",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/bfedb27ec728cd78def9b8d3ad4de7264ce065b9",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:37:23.000Z",
+      "author": "Maj Diniz",
+      "message": "A tarefa que o serviço de versionamento perdeu não prende mais o lote\n\nO serviço que volta sem a fila dele responde 404 à tarefa guardada na linha, e\nnem o descarte nem a integração saíam disso. A criação agora se descarta, e a\nintegração submete a mesma etapa de novo. O serviço que não responde continua\nrecusando, porque a tarefa pode estar rodando lá.\n\nCaça: s04-3\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "dec8af1",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/dec8af17d8a926b76e3249adf07186178db4231d",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:37:21.000Z",
+      "author": "Maj Diniz",
+      "message": "A multiparte se divide pelo que ela é agora, e não pela listagem\n\nA execução longa lista tudo no começo, e a feição corrigida por uma conclusão\nnesse meio tempo se dividia com o desenho e os atributos velhos. Cada uma se lê\nde novo antes de cada tentativa. A que saiu, ou já tem uma parte só, vai em\npuladas.\n\nCaça: s04-2\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "bfefbac",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/bfefbace1035c3a7d5d5459234aa489814f6eb9b",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:37:19.000Z",
+      "author": "Maj Diniz",
+      "message": "A sessão de merge que a cópia deixou para trás sai, e a finalização conclui\n\nO operador resolvia o conflito, salvava mais uma edição e conferia a carta de\nnovo. A sessão guardada era de uma geração que não existe mais, e o Finalizar\nrecusava a conferência em todo pedido. A sessão agora se descarta com registro,\ne a finalização segue do começo. A conferência anterior à última edição continua\nrecusada, com a sessão e as decisões no lugar.\n\nCaça: s04-1\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "d3e3925",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/d3e39258c0c62e07f353917ddc2689f3838a017c",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
     },
     {
       "repo": "1cgeo/ebgeo_web",
@@ -702,6 +1071,69 @@
       "repoUrl": "https://github.com/1cgeo/ebgeo_web"
     },
     {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:36:07.000Z",
+      "author": "Maj Diniz",
+      "message": "O pedido que sai do PIT tira a meta dos itens dele\n\nA execução soma pela meta do item antes da do pedido: desmarcado o pedido, o item\ncom meta própria continuava contando, e a tela já não mostrava o campo. Cada item\nganha o evento dele, com a meta que saiu.\n\nCaça de 2026-12-30: s10-3.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "ddf0294",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/ddf029430f49d992e99bdcfc5faa210d3a223813",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:36:05.000Z",
+      "author": "Maj Diniz",
+      "message": "O item do pedido traz um PDF só, e a impressão dele não se registra em dobro\n\nA versão com o PDF principal e o do formato alternativo punha o item em duas linhas\nna tela de atendimento, e um pedido de 5 cópias registrava 10. O fragmento comum\nescolhe um arquivo por versão, o principal primeiro.\n\nCaça de 2026-12-30: s10-1.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "f77c75e",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/f77c75ec8150369b7a2417db5a64075cfd50fd24",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:36:04.000Z",
+      "author": "Maj Diniz",
+      "message": "O universo de folhas da 2.7 é o da área do Centro, e sem ele sai '-'\n\nO denominador era uma constante com os números do 1º CGEO, e o relatório de outro\nCentro dividiria a cobertura dele pelas folhas daqui. Ele passa a quatro colunas de\nlimites.area_suprimento, semeadas só para o 1º CGEO.\n\nO banco existente precisa da migração antes deste servidor.\n\nCaça de 2026-12-30: s12-6.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "b7bfc79",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/b7bfc791a6712a0f63779fc02fa5015a04b7bdb0",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:36:02.000Z",
+      "author": "Maj Diniz",
+      "message": "O RTM traz os meses do item que uma revisão posterior cancelou\n\nA EXEC_PIT tirava o Pronto do resumo do mês e os doze meses da grade de hoje, que\nnão tem o item cancelado: a linha saía com pronto 3 e os meses vazios. Os dois\nagora saem do resumo.\n\nCaça de 2026-12-30: s12-5.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "7d5a68c",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/7d5a68cb65201db3a2a2d7626db98e9f78e9e237",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:36:01.000Z",
+      "author": "Maj Diniz",
+      "message": "A demanda Extra-PIT entregue na virada sai na 3.3 e no RTM do mês da entrega\n\nA de 2026 entregue em 12/01/2027 não saía em mês nenhum, porque as duas consultas\ncobravam o ano da demanda junto com a data da entrega. Agora o ano é o da entrega,\nnas duas (chefe, 2026-12-30), e a pergunta do mês fechado segue a mesma régua.\n\nCaça de 2026-12-30: s12-4.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "5157454",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/515745460bdddf4723bbb0142cde02be2defce9b",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:35:59.000Z",
+      "author": "Maj Diniz",
+      "message": "A capacitação da meta de 2026 que termina em 2027 não conta em 2026\n\nO realizado filtrava pelo ano digitado na capacitação, e tirava o mês do término:\no curso de 14/12/2026 a 15/01/2027 saía realizado em janeiro de 2026. Agora vale o\nano do término, como no planejado, e o formulário avisa (chefe, 2026-12-30).\n\nO teste de banco vem no commit seguinte, com o da demanda Extra-PIT da virada.\n\nCaça de 2026-12-30: s12-3.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "6f9605c",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/6f9605c702b59946ca0b922de0e7e8cf8996afe4",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:35:33.000Z",
+      "author": "Maj Diniz",
+      "message": "Outro Centro instala com a UG dele, e a instalação que falha não deixa rastro\n\ns16-8: a UG e o posto se conferiam depois do CREATE DATABASE, e o banco órfão impedia a segunda tentativa. A conferência agora lê o banco/er/dominio.sql antes de criar qualquer coisa, a UG fora da lista se cadastra com o nome que quem instala digita (--om-ug-nome), a vazia instala sem orçamento, e a falha posterior apaga o banco que a tentativa criou. A pergunta do posto recusava todo código digitado, porque o inquirer valida o texto antes do filter.\ns16-4: a senha com '#' saía cortada no config.env, e com '/', '?' ou '%' quebrava a URL de conexão. O valor vai entre aspas quando precisa, e a conexão é objeto.\nO config.env se grava antes da telemetria, e a falha dela não deixa a instalação sem ele.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "8af2c0a",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/8af2c0a042a50ee7d18fc73c22d1f38c8e6654aa",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
       "repo": "1cgeo/ebgeo_web",
       "date": "2026-12-30T12:34:01.000Z",
       "author": "Maj Diniz",
@@ -709,6 +1141,78 @@
       "sha": "424ca67",
       "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/424ca6772274af85e535f601a0ba05fe0576992e",
       "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:33:13.000Z",
+      "author": "Maj Diniz",
+      "message": "O Painel conta a versão pausada como começada, e a do lote encerrado não\n\nA pausa abre uma linha sem data de início, e a versão caía em \"não iniciada\" no\nPainel, no lote e no projeto. E o lote Concluído parcialmente continuava com\nversões \"em execução\" no Painel e na lista de projetos.\n\nCaça de 2026-12-30: s17-1 e s17-2.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "2de6c79",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/2de6c79f276246d24ca8b618589bed334960a54c",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:33:11.000Z",
+      "author": "Maj Diniz",
+      "message": "O modo local consome a reserva da fila\n\nA reserva de quem foi a campo ficava apontando uma atividade finalizada, e\ntravava o \"Concluir sem fazer\" da etapa seguinte. Iniciar e finalizar em modo\nlocal retiram a reserva, como o `/inicia`.\n\nCaça de 2026-12-30: s17-5.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "93a494f",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/93a494f9e527235b777a5fed088f47c4001ab5ad",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:33:10.000Z",
+      "author": "Maj Diniz",
+      "message": "Não se volta atividade num lote encerrado\n\nA fila só entrega de lote em execução, e o que voltava ficava preso, com sucesso\nna tela. A prévia impede, e a volta, a decisão \"refazer\" e a devolução da entrega\nrecusam, com a mesma frase: reabra o lote antes.\n\nCaça de 2026-12-30: s17-4.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "18eee2d",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/18eee2da3bff8a7a1650bed75086fa91bc941c78",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:33:08.000Z",
+      "author": "Maj Diniz",
+      "message": "A revisão reaberta traz de volta a correção que o revisor dispensou\n\nO \"sem correção\" apaga a Correção, e a volta só recriava o que estava\nfinalizado: o erro que a revisão refeita achasse não teria quem corrigisse. A\nvolta passa a criar a Correção que falta depois da revisão, auditada.\n\nCaça de 2026-12-30: s01-2.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "fddcae4",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/fddcae4d3890c9fabaf051f845a1951f91c43a30",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:33:07.000Z",
+      "author": "Maj Diniz",
+      "message": "Quem executou não recebe a própria revisão por pedir primeiro\n\n\"Passar na frente, Quem pedir primeiro\" ignorava a restrição de operador entre\netapas, que a fila comum cobra. A fila de grupo passa a cobrá-la, na mesma\nunidade e entre subfases da linha, e a leitura de Pessoas concorda com ela. O\nfuro para uma pessoa é escolha do gerente, e não muda.\n\nO teste vem no commit da correção recriada.\n\nCaça de 2026-12-30: s01-3.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "9d8ab36",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/9d8ab3673208d0ae6cfc585e2aa2876be18cc7b7",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:33:05.000Z",
+      "author": "Maj Diniz",
+      "message": "A integração da correção por região conta como trabalho aberto\n\nA visão producao.trabalho_aberto deixava de fora toda integração do modo 3, e a\nda correção por região é de uma pessoa. Quem reabria o DSGEdit não a achava, e o\npedido seguinte lhe dava uma segunda atividade. As filas já faziam a distinção.\n\nO unit/avulsa/migracao comparava o banco/er/ só com a migração que criou a visão,\ne a mudança exige outra: agora vale a última migração que cria cada objeto. Ele\nfica vermelho até a migração desta mudança entrar.\n\nCaça de 2026-12-30: s01-1.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "25708c4",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/25708c4f1a27fdf92327f94149f491ef45d17fa3",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:33:04.000Z",
+      "author": "Maj Diniz",
+      "message": "O segundo de dois pedidos simultâneos ouve trabalho_aberto\n\n`/distribuicao/proximo` promete 409 `trabalho_aberto`, e quem perdia a corrida\nrecebia o 400 sem código do `/inicia`, que o DSGEdit não trata. O 400 fica só no\n`/inicia`, para o SAP Operador.\n\nO teste vem no commit da visão trabalho_aberto.\n\nCaça de 2026-12-30: s01-5.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "8815f74",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/8815f749fb7ec7c0a02f6a4c1ac509745a232b1f",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:33:03.000Z",
+      "author": "Maj Diniz",
+      "message": "O relato de conclusão incorreta repetido não abre outro caso\n\nO duplo clique, ou a resposta que se perdeu, abria dois problemas iguais, e o\ngerente decidia duas vezes. Sob a trava da pessoa, o relato aberto de mesma\natividade e mesmo texto responde pelo repetido.\n\nO teste vem no commit da visão trabalho_aberto.\n\nCaça de 2026-12-30: s01-4.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "a27f9cd",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/a27f9cd21cfdda1367e51959a6cfc7d3584b7cd2",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
     },
     {
       "repo": "1cgeo/ebgeo_web",
@@ -729,6 +1233,537 @@
       "repoUrl": "https://github.com/1cgeo/ebgeo_web"
     },
     {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:31:14.000Z",
+      "author": "Maj Diniz",
+      "message": "O insumo que é a fonte de feição concluída não se apaga\n\nA conclusão guarda em qualidade.ato os ids dos insumos usados, sem chave\nestrangeira. Apagar o insumo, pelo cadastro ou pela zona de perigo, respondia\nsucesso e as feições perdiam o ano e a ficha da fonte. As duas portas agora\nrecusam com o nome do insumo e o número de feições. O insumo que nenhuma\nconclusão usou continua a se apagar (caça s08-5).\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "f59647d",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/f59647db4454a4e8431d91b4ba4a9aa2d94ef362",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:29:26.000Z",
+      "author": "Maj Diniz",
+      "message": "A meta que perde a última declaração sai do PIT, e a que tem trabalho não a perde\n\nExcluir o rascunho que criou a meta apagava só a declaração. O item ficava sem\ntela nenhuma, e continuava recusando o recadastro da mesma numeração e a exclusão\ndo ano. Agora ele sai com a última declaração, e o grupo vazio com ele. O item que\ntem folha, pedido ou capacitação ligados fica, e o recadastro o reaproveita.\n\nTirar da revisão publicada a única declaração só olhava pit.execucao, e a meta\ncalculada não tem linha lá: as folhas prontas sumiam da grade. Agora é recusado, e\na recusa diz o que está ligado.\n\nCaça de 2026-12-30: s12-1 e s12-2.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "0fd5bbb",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/0fd5bbb115a487233bde910fdc121e6486f771cc",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:29:24.000Z",
+      "author": "Maj Diniz",
+      "message": "O pedido e a capacitação recusam o número ilegível, e a meta do pedido volta a nenhuma\n\nO número de imagens do pedido e o efetivo capacitado chegavam em branco quando o\nnavegador não entendia o texto (\"1.200\"), e gravavam calados. O combo da meta do\npedido não tinha a opção vazia, e a escolhida por engano não saía.\n\nform-fields.js é a cópia do que está em conserto/c10 (opcaoVazia, numeroLegivel).\n\nCaça de 2026-12-30: irmãos de s15-1 e s15-3.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "847c8d7",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/847c8d7e44a86bacacd13786586479f3f7b09a19",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:29:20.000Z",
+      "author": "Maj Diniz",
+      "message": "O pedido de dezembro lançado em janeiro oferece as metas do PIT de dezembro\n\nO assistente carregava as metas uma vez, pelo relógio, e a edição do mesmo\npedido usava o ano dele. Agora mudar a data do pedido para outro ano troca a\nlista. A meta escolhida no ano de antes sai, no pedido e nos itens, e a tela avisa.\n\nCaça de 2026-12-30: s10-2.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "bafee45",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/bafee45d5c0416c9c9047380f5cb5eaac3f138ae",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:28:48.000Z",
+      "author": "Maj Diniz",
+      "message": "Configurar o lote Não iniciado o põe em execução\n\nA fila só entrega trabalho de lote Em execução. O caminho com plano de liberação\nmuda o status na primeira liberação, mas o lote sem plano era configurado, com\nequipe e atividades, e ninguém recebia nada. O assistente passa a fazer a mesma\nmudança auditada, no mesmo lugar do código. O lote pausado ou encerrado não muda\n(caça s02-5).\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "70697b4",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/70697b4782275a56dd482be0687c2d9ab70db40f",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:28:47.000Z",
+      "author": "Maj Diniz",
+      "message": "Abrir de novo o assistente não cria unidade por cima da que existe\n\nO assistente comparava as folhas do lote com as unidades só pelo nome. Com outra\ndivisão, ou depois de unir duas unidades, o nome não casava e a subfase ganhava\numa segunda unidade na mesma área, com as atividades dela. Agora a comparação é\npela área: a folha coberta está pronta, a que não toca unidade nenhuma é nova, e\na coberta só em parte é recusada com o nome das unidades, na prévia e na\ncriação. A unidade que o gerente redesenhou continua valendo pela folha do mesmo\nnome, e a carta segue pela moldura do produto (caça s02-4).\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "6f4ece1",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/6f4ece15375f5fe583295f1f52378d1a7bed9a53",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:28:39.000Z",
+      "author": "Maj Diniz",
+      "message": "A ficha não oferece enviar arquivo ao Registro histórico\n\nO servidor já recusa por toda porta (s09-10). Caça de 2026-12-30.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "d09633e",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/d09633e9cc6e72456691edce1ccf96d326f2c103",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:51.000Z",
+      "author": "Maj Diniz",
+      "message": "O ano errado, digitado e corrigido, não apaga o item do PDR nem a meta\n\nNa edição da NC e na do item do PDR, a lista do ano digitado vem do servidor. A\nresposta atrasada, a que falhava e a que ainda não tinha chegado soltavam o\nvínculo, e salvar no ano de sempre gravava sem ele, calado. Os dois diálogos usam\nagora a mesma peça: ela guarda a escolha de cada ano, devolve-a na hora e\ndescarta a resposta de uma troca já vencida.\n\nCaça de 2026-12-30: s18-1 e s18-2.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "6e7d42d",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/6e7d42d079da7ed74949ea89320b5bd541791660",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:50.000Z",
+      "author": "Maj Diniz",
+      "message": "O recolhimento e o RPNP novos obedecem à regra de ano que a edição já cobra\n\nA edição recusava o recolhimento de ano anterior ao da NC e o RPNP de empenho do\npróprio ano, e o cadastro aceitava os dois. O cadastro passa a chamar a mesma\nvalidação, e a edição do RPNP a chama também quando só a NE muda.\n\nO teste da 4.3 resolvida criava o RPNP de 2026 sobre uma NE de 2026, que é o\npróprio defeito: a NE dele passa a ser de 2025.\n\nCaça de 2026-12-30: s11-9 e s11-10.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "d72242a",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/d72242ad33911bb9a6991ac743ba10fe4ad373fc",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:48.000Z",
+      "author": "Maj Diniz",
+      "message": "A anulação do ano baixa o resto a pagar, e o reforço soma\n\nA NE inscrita em RPNP e anulada no ano seguinte continuava com o valor cheio na\nlista e na 4.3, embora a ficha dela mostrasse saldo zero. O a liquidar passa a\ndescontar também as anulações e a somar os reforços datados no ano do RPNP, no\nmesmo corte das liquidações. O valor inscrito não muda (chefe, 2026-12-30).\n\nCaça de 2026-12-30: s11-1.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "399e9a0",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/399e9a017d5ca9a7fe66718bdabd49dfc4045600",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:46.000Z",
+      "author": "Maj Diniz",
+      "message": "A data do empenho não passa da data da anulação nem do reforço dele\n\nO documento já não podia vir antes do empenho, mas o PUT da NE levava o empenho\npara depois do documento, e o painel e a 4.1 do mês da anulação mostravam\nempenhado negativo. A edição que muda a data confere o primeiro documento da NE.\n\nCaça de 2026-12-30: s11-7.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "0170eda",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/0170edaa48b56604dc24e335d14b04272798b024",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:44.000Z",
+      "author": "Maj Diniz",
+      "message": "O dinheiro do empenho se compara em centavos, e não em ponto flutuante\n\n6292.37 + 905.02 dá 7197.389999999999: a NE em rateio anulada por inteiro era\nrecusada em toda edição, no servidor e na tela, porque o anulado ficava maior que\na soma. A soma e a comparação passam a ser em centavos inteiros. No painel, o\nrateio da anulação deixava resíduo abaixo do centavo e acusava saldo negativo\nonde não havia: o saldo de cada NC se arredonda antes de separar o negativo.\n\nCaça de 2026-12-30: s11-5 e s11-8.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "fb43269",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/fb43269475fd9f47849f7074ccdc04d24c1fee5e",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:42.000Z",
+      "author": "Maj Diniz",
+      "message": "Duas gravações simultâneas não passam mais do saldo da NE nem da NC\n\nA liquidação e o empenho liam o saldo sem travar a linha: duas gravações ao mesmo\ntempo viam o mesmo disponível e passavam as duas. A liquidação trava a NE, e o\nempenho trava as NCs em ordem de id, em comando anterior ao da soma.\n\nA ordem é sempre a NE e depois a NC. O PUT da NC, que pode mover as NEs dela,\npassa a travá-las antes da própria NC, para não fechar o ciclo.\n\nCaça de 2026-12-30: s11-4.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "aad3371",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/aad3371269ef15f1e9e6a0c1545625c299fe74a6",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:40.000Z",
+      "author": "Maj Diniz",
+      "message": "A data da NC e da NE fora do ano é recusada também no cadastro\n\nA troca de ano já recusava a data de emissão ou de empenho fora do ano, porque o\npainel e o RPCMTec cortam pelo ano e pela data. O cadastro e a edição da data\nnão: em janeiro, o ano velho digitado na data gravava um registro que não\naparecia em painel nenhum. A regra passa a valer nas duas portas, e só quando a\ndata muda, para a linha antiga continuar editável.\n\nA recusa da troca de ano da NC mandava corrigir antes a data da NE, o que agora\nseria recusado: ela passa a mandar deixar a data em branco e preenchê-la depois.\n\nDois testes criavam pelo cadastro a NE de 2025 com data de 2026, que é o próprio\ndefeito. O da troca de ano grava essa data direto na tabela, como registro\nantigo; o da trava usa uma data de 2025, que lá é indiferente.\n\nCaça de 2026-12-30: s11-3.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "632e25e",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/632e25eae98743fbc0b193e3f69510c5d0bee754",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:25.000Z",
+      "author": "Maj Diniz",
+      "message": "O cadastro recusa o INOM repetido quando o produto não tem MI\n\nA conferência saía antes de perguntar ao banco quando não havia MI, e o produto\nduplicado só aparecia na auditoria. Vale também na edição do produto (s09-9).\n\nO teste novo guarda ainda a renumeração, o download por produto, a sessão de\nenvio, a exclusão do volume e a miniatura (s09-5 a s09-8 e s09-11).\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "27519b7",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/27519b74c9da74b7af378e1daf0c1e563b413ccd",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:24.000Z",
+      "author": "Maj Diniz",
+      "message": "Mover o arquivo leva a miniatura junto\n\nA ficha da edição de origem continuava mostrando a carta que saiu dela, e a do\ndestino não ganhava a sua. A imagem morre com o movimento, e as duas versões são\nrefeitas depois do commit (s09-8).\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "f1a863a",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/f1a863a987aa6b0789aeae6e1c697dbbc8a6e4a6",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:23.000Z",
+      "author": "Maj Diniz",
+      "message": "O volume com envio do acervo em andamento não se exclui\n\nO destino do envio mora no rascunho da sessão, sem chave estrangeira, e só a\nsessão do ponto de controle era conferida. Quem estava copiando para o volume\nexcluído não conseguia confirmar (s09-11).\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "ade74f0",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/ade74f053063e7f3e4ba5062424b7e42558eb61c",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:22.000Z",
+      "author": "Maj Diniz",
+      "message": "O envio vencido se renova também depois da limpeza da Manutenção\n\nA limpeza fecha a sessão vencida com uma frase, e o confirm com outra. O\nrenovar-upload só reconhecia a segunda, e quem já tinha copiado centenas de GB\nprecisava preparar e copiar de novo (s09-7). No banco mudou só um comentário.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "176bb50",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/176bb500e221bca9cd87124e0de2b1fd8dd0214a",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:20.000Z",
+      "author": "Maj Diniz",
+      "message": "O download por produto leva a Regular, e diz que produto ficou sem arquivo\n\nA Planejada, com data futura e sem arquivo, vencia a Regular pela data, e a folha\nsumia do pacote sem aviso. A rota usa a escada da busca, a mensagem nomeia os\nprodutos que ficaram de fora, e o acervo_cli a mostra como aviso (s09-6).\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "9c6835d",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/9c6835da6bd3a5df0fbd960b81be4296b9ccaa98",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:18.000Z",
+      "author": "Maj Diniz",
+      "message": "Renumerar a série com lacuna não inverte nem desloca as edições sem precisar\n\nO rótulo livre saía da contagem das edições mais antigas, e não do número delas.\nCom só a 2ª Edição (1980) no acervo, a de 1990 recebia \"2ª Edição\" e a de 1980\nvirava a 3ª. Agora ele vem depois do maior número entre as mais antigas, e só\nanda o trecho contíguo que o ocupa. A prévia da tela faz a mesma conta (s09-5).\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "31ee910",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/31ee910d8b3999f1789a035a6bba539f73b3857b",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:16.000Z",
+      "author": "Maj Diniz",
+      "message": "A mesma edição convive em dois subtipos do produto, e nenhuma porta tropeça nisso\n\nA chave do banco é produto, rótulo e subtipo. O envio pela tela e a carga de\nproduto novo comparavam sem o subtipo e recusavam a 1-DSG ET-RDG ao lado da\n1-DSG T34-700 (s09-3).\n\nPreparar, mover e excluir versão perguntavam pela edição vizinha esperando uma\nlinha só, e davam erro interno quando ela existia nos dois subtipos (s09-4).\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "038f7cc",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/038f7cc497d82e5bf5624a38f1e6686fe76ed300",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:14.000Z",
+      "author": "Maj Diniz",
+      "message": "A substituição de arquivo recusa antes de entregar o caminho, e grava onde o arquivo está\n\nO replace-files não conferia de quem era o nome físico. Com o versao_id trocado\nele devolvia o caminho da carta de outro produto, a cópia a destruía, e só então\no confirm-upload recusava. Agora o prepare recusa com 409 o nome de outra versão,\no nome reservado por sessão aberta e o conteúdo que a versão já tem, e recusa o\nque não cabe no volume (s09-1).\n\nO destino é o volume do arquivo que sai, e não o primário do tipo, que pode ter\nmudado: a versão ficava partida em dois volumes e a tela não aceitava mais nada\nnela. O prepare-upload/files tinha o mesmo defeito, e a regra passou a ser uma\nsó, em versao_de_destino.js (s09-2).\n\nRegistro histórico não recebe arquivo por porta nenhuma: ele documenta a edição\ncujo arquivo não existe, e o que entrava virava defeito 3a na auditoria (s09-10).\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "ca793af",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/ca793af9b73e2eb76bd8f4ab7bb348925ffee145",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:27:01.000Z",
+      "author": "Maj Diniz",
+      "message": "A UG da nota de empenho é a da instituição, e acompanha a emitente da NC\n\nA constante trazia a UG do 1º CGEO, e toda NE de outro Centro nascia com ela:\na busca pela chave do SIAFI não achava o empenho. A UG passa a sair de\ndgeo.instituicao.ug_code, e o par 167035 -> 167382 vale só para o 1º CGEO. Sem\nUG configurada, a NE é recusada com a frase que diz o que falta preencher.\n\nCorrigir a UG emitente da NC também deixava as NEs com a UG velha, até alguém\nregravar cada uma. O PUT da NC agora leva a UG das NEs em que ela é a\nrepresentativa, com um evento de auditoria por NE, e recusa com 409 a que\ncolidiria.\n\nCaça de 2026-12-30: s11-2 e s11-6.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "f29520b",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/f29520b5a17271dcdde5578e381d391a47742eb0",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:26:05.000Z",
+      "author": "Maj Diniz",
+      "message": "Criar correção segue a regra de revisor do pacote escolhido\n\nA leitura do pacote anterior, chegando depois, escondia o campo Revisor. Sem o\npacote lido nada se envia, e a leitura que falhou recomeça no envio.\n\nItem s14-9 da caça de 2026-12-30.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "b6983c0",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/b6983c06c14390d19f1aa280c56628a9e226bd14",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:26:03.000Z",
+      "author": "Maj Diniz",
+      "message": "A prévia da temática é a da última área\n\nA resposta de uma área anterior, chegando depois, cobria os números da nova.\nO utilitário leitura-da-vez.js é o mesmo dos consertos da gerência web.\n\nItem s14-3 da caça de 2026-12-30.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "b9ef4a6",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/b9ef4a631d5cdf5d4bc419c983b6c8a73e194702",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:26:02.000Z",
+      "author": "Maj Diniz",
+      "message": "Quem baixou o arquivo excluído só sai para o gerente do acervo\n\nÉ a regra do histórico de downloads (ACV-B-07), que esta rota não seguia. O\nfiltro por pessoa responde 403 aos outros, como lá.\n\nItem s13-2 da caça de 2026-12-30.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "7a403db",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/7a403dbc24b40ca08011cda532692adaca0617fb",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:26:01.000Z",
+      "author": "Maj Diniz",
+      "message": "O histórico da produção segue a guarda do registro\n\nQuem tinha perfil de consulta lia pela auditoria o cadastro que a rota dele só\nmostra ao gerente, com a pasta de rede do insumo. A consulta fica com as\nentidades que o módulo já lhe mostra, e a ficha do lote sai sem o vínculo do\ninsumo para quem não é operador.\n\nItem s13-1 da caça de 2026-12-30.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "f481485",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/f4814858f9bb19394e1b7d9e29e833c80ce3da93",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:59.000Z",
+      "author": "Maj Diniz",
+      "message": "O assistente diz que a prioridade em branco leva o lote ao fim da fila\n\nPrometia a próxima posição livre, e o servidor não grava prioridade nenhuma.\n\nItem s07-8 da caça de 2026-12-30.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "4f17834",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/4f178344ce5f9ba580386cdabeeaa09f29a83fa3",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:57.000Z",
+      "author": "Maj Diniz",
+      "message": "A ficha do dataset traz o tamanho do pixel com as três casas do cadastro\n\n0,125 m saía como 0,13 m, e o manifesto do mesmo pacote trazia o valor certo.\n\nItem s07-7 da caça de 2026-12-30.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "aeaf4ac",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/aeaf4acf69ce9c375195a029f5fadd8b4ecaf823",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:54.000Z",
+      "author": "Maj Diniz",
+      "message": "A edição do trabalho avulso recusa a tela vencida\n\nO PUT grava a lista inteira de atividades, e a tela aberta antes apagava a que\noutro gerente tinha acabado de criar. O trabalho entra na concorrência\notimista (X-Versao-Registro, 409 registro_alterado). Sem o cabeçalho, como no\nCLI, grava como antes. Trocar as pessoas de uma atividade também vence a tela,\ne salvar sem mudar nada não vence.\n\nO teste da página afirmava a chamada sem versão nenhuma, que era o defeito.\n\nItem s07-6 da caça de 2026-12-30.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "0bd9ef0",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/0bd9ef04440fe134f7f2bc604280ae0711869dce",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:53.000Z",
+      "author": "Maj Diniz",
+      "message": "O tile de lote encerrado não se reabre\n\nO servidor respondia 200, e a revisão criada ficava aberta sem fila que a\nentregasse. Agora responde 409 lote_encerrado e pede para reabrir o lote.\n\nItem s07-4 da caça de 2026-12-30.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "1cbb59e",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/1cbb59ed643831adbd597b91d75e6c3e23df59b9",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:51.000Z",
+      "author": "Maj Diniz",
+      "message": "O lote de anotação não encerra com tile em execução ou pausado\n\nA base e a avulsa já recusavam. Sem a regra, o tile pausado ficava preso em\nnome da pessoa, fora de toda fila. A frase é a da base, que o servidor já\ntraduz em 409.\n\nO unit/anotacao/migracao.test.js compara os comentários do ER com a migração\nde criação do schema, e ganha a lista do que nasceu depois dela.\n\nItem s07-3 da caça de 2026-12-30.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "410948e",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/410948ebe9beac027f6e060941eba048827d9a8a",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:50.000Z",
+      "author": "Maj Diniz",
+      "message": "Corrigir o MI durante a busca traz a folha do MI novo\n\nA resposta do MI anterior sobrescrevia o corrigido e gravava o contorno da outra folha.\n\nCaça de 30 DEZ 2026: s18-3.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "e093ff7",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/e093ff73476480523f4ca3d696b47935aec4c44e",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:49.000Z",
+      "author": "Maj Diniz",
+      "message": "O acordo medido é um só, e o gabarito reaberto deixa de medir a pessoa\n\nA ficha do dataset e o resumo da pessoa tiravam a média dos acordos, e a aba\nQualidade soma os pixels. As três usam agora a conta de anotacao/medida.js.\n\nReabrir um gabarito diz que a verdade dele está em dúvida, e a nota dada por\nele deixa de contar. O gabarito só desmarcado continua como estava.\n\nItens s07-1 e s07-2 da caça de 2026-12-30.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "16eb301",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/16eb301aec28d36de7d1860d7084d50b11ae4ea7",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:48.000Z",
+      "author": "Maj Diniz",
+      "message": "Exportar os pontos selecionados leva todos eles\n\nO filtro de agora ia junto com os ids, e o servidor junta tudo com E.\n\nCaça de 30 DEZ 2026: s15-16.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "38679c6",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/38679c636c556e5a667da537d3044fb566e5ad28",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:46.000Z",
+      "author": "Maj Diniz",
+      "message": "Conferir a geometria não apaga o MI, e cantos inválidos não valem\n\nO editor devolvia MI e INOM nulos ao aceitar a geometria que já estava lá, e guardava o\nretângulo da penúltima tecla quando os cantos ou o WKT deixavam de formar área. Usar esta\ngeometria agora diz por que não responde.\n\nCaça de 30 DEZ 2026: s15-13 e s15-14.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "7a69bb0",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/7a69bb02f9effb355ab945a1e09b8b2e3dea48e9",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:43.000Z",
+      "author": "Maj Diniz",
+      "message": "A lista que não carrega não apaga o valor gravado\n\nCom a leitura das demandas ou dos subtipos falhada, o select abria vazio e salvar outro\ncampo desligava a demanda Extra-PIT da versão, ou o subtipo próprio do produto.\n\nCaça de 30 DEZ 2026: s15-9.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "d77c351",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/d77c35135d322d2af68f41d8d2f4a13234fc8710",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:42.000Z",
+      "author": "Maj Diniz",
+      "message": "Trocar o arquivo do trajeto troca o dia sugerido\n\nO dia que a tela sugeria contava como digitado. E o arquivo que não se lê deixa de\nimportar os pontos do anterior.\n\nCaça de 30 DEZ 2026: s15-8.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "4a609d8",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/4a609d8b4e062e5ea3c67bd97f7021a180509482",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:40.000Z",
+      "author": "Maj Diniz",
+      "message": "O lápis do PIT abre com os valores da revisão escolhida\n\nA resposta de uma revisão escrevia no mapa da seguinte, e as linhas da anterior ficavam\nclicáveis durante a espera.\n\nCaça de 30 DEZ 2026: s15-11.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "4720edf",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/4720edfbd05d4e24d5af421985ef2ab54a970ce8",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:37.000Z",
+      "author": "Maj Diniz",
+      "message": "A lista mostra o ano que está no filtro\n\nA resposta atrasada do ano anterior cobria a do ano novo. As telas usam\ncriarLeituraDaVez, o mesmo utilitário da produção (arquivo idêntico ao da frente c09).\n\nCaça de 30 DEZ 2026: s15-7 e s18-8.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "9a98c17",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/9a98c17c4842a9492022c4bde601e3aea8cdfd6f",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:35.000Z",
+      "author": "Maj Diniz",
+      "message": "A recarga pedida enquanto a aba abre sai quando ela termina\n\nrefreshActive não fazia nada antes da primeira carga, e o ano trocado na abertura do\npainel ficava sem números. O teste vem no commit seguinte, com o da troca de ano.\n\nCaça de 30 DEZ 2026: s15-15.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "b6b965b",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/b6b965bab668b728017f203c7714de25af4a28cd",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:34.000Z",
+      "author": "Maj Diniz",
+      "message": "O ano corrente fica sempre no filtro de ano\n\nSem pedido no ano, em janeiro, quem escolhia o ano anterior não tinha como voltar.\n\nCaça de 30 DEZ 2026: s15-6.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "2406077",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/24060773584c13fb57458783eb4e2f980011c394",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:30.000Z",
+      "author": "Maj Diniz",
+      "message": "O número que o navegador não entende não vale como campo vazio\n\n\"1.200\" chegava como vazio: a linha sumia do consumo, da impressão em lote e do\ninventário com mensagem de sucesso, e o estoque mínimo e a altura do ponto eram apagados.\nA conferência do equipamento (EQP-13) passa a form-fields e vale nessas telas.\n\nCaça de 30 DEZ 2026: s15-3.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "7c65c65",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/7c65c651b817f54c013e7178f0110e85c82d66f2",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:28.000Z",
+      "author": "Maj Diniz",
+      "message": "Nenhuma lista guarda o valor de antes da gravação\n\nA leitura em voo durante a gravação, ou durante o logout, devolvia ao cache o retrato\nvelho. gravarInvalidando descarta antes e depois do envio, também na falha, e a leitura em\nvoo não entra no cache. Renomear cliente ou insumo e criar pedido passam a descartar as\nlistas vizinhas.\n\nCaça de 30 DEZ 2026: s15-4 e s15-5.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "42f6454",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/42f6454a7248d581d63b39099d9439283c23f4db",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:26.000Z",
+      "author": "Maj Diniz",
+      "message": "Selecionar todos marca o resultado do filtro que está na tela\n\nTrocar a ordem ou a página antes de a resposta chegar descartava a única busca que\nrecarregaria o mapa. O pedido do mapa fica pendente até a camada chegar, e o botão espera\npor ela.\n\nCaça de 30 DEZ 2026: s15-10.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "f880c91",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/f880c91e0497096de2d350f3458155f119e03142",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:25.000Z",
+      "author": "Maj Diniz",
+      "message": "A segunda marca do filtro não some ao fechar o painel\n\nA repintura guardada com o painel aberto levava a seleção de quando a resposta chegou.\nO que a pessoa marca depois vale também para ela. O teste vem no commit seguinte, com o\nda Busca.\n\nCaça de 30 DEZ 2026: s15-12.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "3c87115",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/3c871155f5444f601043514a1d6d28aa71cfb373",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:23.000Z",
+      "author": "Maj Diniz",
+      "message": "O formulário de quem perdeu a sessão não grava em nome de outra pessoa\n\nA sessão vencida com trabalho não salvo fazia a aba esquecer de quem ela era, e a conta\nque entrasse em outra aba gravava o formulário. A aba agora guarda a conta enquanto há\nformulário, e a tela de login a esquece.\n\nCaça de 30 DEZ 2026: s15-2.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "f0bed97",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/f0bed97d0bcf70d9bb9f2869566dfa9a3acfc4fb",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:25:20.000Z",
+      "author": "Maj Diniz",
+      "message": "A meta do PIT escolhida por engano volta a nenhuma\n\nO combo opcional não tinha como voltar a vazio: apagar o texto e sair devolvia a\nescolha anterior. createComboBoxField ganha opcaoVazia, que abre a lista e vale também\nquando a pessoa apaga o texto, e a usam a meta do item do pedido, da capacitação, da\nversão e da promessa de folhas.\n\ncapacitacao-dialog.test.js muda porque afirmava a lista sem a opção vazia e escolhia a\nmeta pela posição.\n\nCaça de 30 DEZ 2026: s15-1.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "ed65f8c",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/ed65f8c062b0339fd90554d6ba5d292249ab82e9",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:24:39.000Z",
+      "author": "Maj Diniz",
+      "message": "O CLI da mapoteca não repete o item avulso e confere o campo numérico\n\ns16-3: a segunda rodada do mesmo plano casava o item só pela versão, e o avulso entrava em dobro. Ele agora casa por nome e mídia, um por um.\ns16-6: 'pedido corrigir' converte para número o campo que o Joi declara numérico, e o exemplo da própria ajuda (meta_pit_id=8) deixa de ser recusado.\ns16-7: a conferência compara com o valor enviado, e o que gravou certo não sai mais como falha.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "83c951d",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/83c951d4c770bd1ca68e94af902c89f1176d33b6",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:24:37.000Z",
+      "author": "Maj Diniz",
+      "message": "Repetir a configuração do lote pelo CLI não duplica unidade de trabalho\n\ns16-1: o 'lote fase criar' que parava nas etapas deixava a unidade de trabalho gravada, e a segunda tentativa a criava de novo. A subfase que já tem as unidades do molde agora as reaproveita, a que tem outras é recusada, e a fase que já tem etapa no lote é recusada antes de qualquer escrita.\ns16-2: a falha no meio de 'configurar' e de 'fase criar' diz em que passo parou, o que já foi gravado e como retomar. O 'configurar' repetido inteiro é recusado quando a área do passo 1 já é unidade da subfase.\ns16-5: o plano que traz outro lote nos passos é recusado no pré-voo, inclusive no dry-run.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "95af7f9",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/95af7f95d8979e57df147a65d887abb5b3467ea6",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:24:05.000Z",
+      "author": "Maj Diniz",
+      "message": "Os insumos necessários vão no pacote e na cópia entre lotes\n\nCopiar a configuração de um lote, ou salvá-lo como pacote, levava treze grupos e\ndeixava de fora os insumos necessários à subfase: o lote novo parava de acusar a\nfalta de insumo sem avisar. O grupo entra nas duas listas, no CHECK de\npacote_item e no editor de pacotes. O interruptor copiar_insumo é opcional, e o\ncliente que não o manda recebe o grupo em nao_copiado. O grupo de insumos exigido\npor um pacote não se apaga (caça s02-3).\n\nOs testes de lista passam de treze para catorze grupos. O caso que compara o CHECK\ncom a última migração só passa com a migração desta mudança em banco/migrations.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "b750576",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/b7505762d06d4decfa46484afd17893ef1f54dc9",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:24:03.000Z",
+      "author": "Maj Diniz",
+      "message": "O dia do XML do metadado é o de Brasília em qualquer servidor\n\nAs datas usavam o fuso do processo, e no contêiner em UTC a fase concluída à\nnoite saía com o dia seguinte. O dia passa a ser o de Brasília, por nome, e a\nimagem de produção sobe com esse fuso.\n\nCaça de 2026-12-30: s08-4.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "bea9810",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/bea9810f90ebc57019a72dea1d2737566b533272",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:24:01.000Z",
+      "author": "Maj Diniz",
+      "message": "A ortoimagem militar não leva XML do BDGEx\n\nA regra olhava só a família, que a ortoimagem não tem. Nela quem diz militar\né a ficha, como no JSON de edição. O CDGV do lote militar segue com XML.\nDecisão do chefe de 2026-12-30.\n\nCaça de 2026-12-30: s08-3. O teste guarda também o s08-2.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "5ab2947",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/5ab294785ea405900701d3e8f28a16ba6b77ee8e",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:24:00.000Z",
+      "author": "Maj Diniz",
+      "message": "A correção só das maiúsculas de uma palavra-chave chega ao XML\n\nO par se compara sem olhar a caixa, e a linha que já existia ficava com a\ngrafia velha enquanto a versão recebia a nova. Agora o nome se atualiza, com\nauditoria, também no outro tipo do mesmo termo.\n\nCaça de 2026-12-30: s08-2. O teste vem no commit seguinte.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "6ad576e",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/6ad576e9ca41c0f274218921e52695c0aea6a3be",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:23:58.000Z",
+      "author": "Maj Diniz",
+      "message": "O JSON de edição não cobra o PEC da carta militar\n\nDados da carta não o pede na militar, e a folha dela não o imprime.\n\nCaça de 2026-12-30: s08-6. O teste guarda também o s03-2 e o s03-4.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "4e4e763",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/4e4e7637f944fc7d2be6e9ac08a0c4cc2eac31a6",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:23:56.000Z",
+      "author": "Maj Diniz",
+      "message": "A equidistância e a curva auxiliar escritas chegam à carta gerada\n\nO JSON de edição não levava as duas, e o PDF do SAP saía com a equidistância\nda escala. Elas vêm da mesma montagem do bloco do operador. A do lote com\nfolhas de várias escalas não vai, e o JSON a acusa, como o XML.\n\nCaça de 2026-12-30: s03-2. O teste vem no commit seguinte.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "7c10852",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/7c10852e813d8a0284aa2e7283c5647dd6be45f2",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:23:55.000Z",
+      "author": "Maj Diniz",
+      "message": "A militar sem o quadro de atualidade não sai com o das fases no lugar\n\nO quadro é o DSGEdit do operador que calcula, e o SAP só tem o que ele\ncorrigiu. Sem o quadro no JSON, a folha modelo põe o das fases, e o\nexportador não acusa. A entrega para e diz o que falta. O campo continua\nfora das faltas do JSON de edição, como em docs/decisoes.md.\n\nCaça de 2026-12-30: s03-4. O teste vem com o s08-6.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "a876413",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/a8764132ab7b76c9d3a97bd45c63e8a263f4c238",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:23:54.000Z",
+      "author": "Maj Diniz",
+      "message": "O insumo citado pela pasta configurada vale quando ela é uma ligação\n\nA raiz se resolvia antes, e o caminho absoluto da ficha se comparava com a\nverdadeira. Agora ele se confere contra a escrita ou a verdadeira, e o\nresolvido, só contra a verdadeira: a ligação que sai da raiz segue barrada.\n\nCaça de 2026-12-30: s03-3.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "53521bc",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/53521bcbda568967a4c176b39c9a8fb40aa2deb1",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:23:52.000Z",
+      "author": "Maj Diniz",
+      "message": "O lote com edição já salva não trava mais a entrega\n\nA entrega recusava a origem com `dirty_identities`, que conta as feições\npróprias já salvas do clone e nunca volta a zero. Quem diz o que está por\nsalvar é `pending_events`, e só ele recusa.\n\nCaça de 2026-12-30: s03-1. O teste vem no commit seguinte.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "6883654",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/6883654f860ba940ad9d1657477d362ffa394f5d",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
       "repo": "1cgeo/ebgeo_web",
       "date": "2026-12-30T12:23:36.000Z",
       "author": "Maj Diniz",
@@ -736,6 +1771,123 @@
       "sha": "80600ac",
       "htmlUrl": "https://github.com/1cgeo/ebgeo_web/commit/80600acd3c06e791a7f3e3ed58907782636bb411",
       "repoUrl": "https://github.com/1cgeo/ebgeo_web"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:20:22.000Z",
+      "author": "Maj Diniz",
+      "message": "O Catálogo pergunta antes de perder o que o editor guarda em memória\n\nA regra e o passo recolhidos, a ordem dos botões do menu e as camadas do tema não\nmoram em campo, e o diálogo fechava sem pergunta. Cada um desses editores diz se está sujo.\n\nCaça s14-10 e s18-7.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "9271fbc",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/9271fbcbe825a4d0357921c36b562a4019c580c8",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:20:21.000Z",
+      "author": "Maj Diniz",
+      "message": "No editor de menu, o seletor Aba acompanha as abas, e o nome gravado é o do Salvar\n\nO seletor do botão aberto guardava a posição da aba de antes da mudança de ordem, e o\nbotão ia para outra aba. E baixar o arquivo fixava no conteúdo o nome daquele\nmomento, no menu (menuName) e no workflow (displayName).\n\nCaça s18-4 e s18-5.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "97b4a06",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/97b4a0699f08d9fc6ae4a6b9fb9860a78b21541f",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:20:19.000Z",
+      "author": "Maj Diniz",
+      "message": "Mudar a ordem em que a pessoa recebe conta como alteração não salva\n\nA ordem mora em memória, e a guarda de descarte do diálogo só compara campos.\n\nCaça s18-6.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "b01d78d",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/b01d78df587604c630b0412e2a308c634e3f957c",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:20:18.000Z",
+      "author": "Maj Diniz",
+      "message": "O balão da folha volta a dizer a fase não iniciada\n\nO MapLibre recodifica o GeoJSON e tira a propriedade nula, que é a data da fase\nnão iniciada. O balão lê da coleção que o servidor mandou.\n\nCaça s18-9.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "ac8b915",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/ac8b91515df03f6f38def0cc552e0c6b3d284817",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:20:16.000Z",
+      "author": "Maj Diniz",
+      "message": "Tirar da fila só alcança o que a busca mostra, e o botão diz quantas\n\nA linha marcada antes da busca saía junto sem estar na tela. A tabela passa a\ndevolver também as marcadas que a busca não esconde.\n\nCaça s14-5.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "d830895",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/d830895f2208cfee77b3c8eb981200f5f2b886d4",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:20:15.000Z",
+      "author": "Maj Diniz",
+      "message": "A resposta em redação atravessa a releitura da lista de decisões\n\nToda releitura fechava o painel Decidir aberto, com o texto dentro. Ele agora passa\npara a linha nova do mesmo relato, e só fecha quando o relato sai da espera.\n\nCaça s14-4.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "7b67e23",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/7b67e23fd145842c46f308d4f17f6df04ee24663",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:20:13.000Z",
+      "author": "Maj Diniz",
+      "message": "A liberação confirmada não some quando a lista se relê\n\nA cópia anterior terminava com a confirmação seguinte aberta, a lista do mesmo\nlote se recarregava, e o clique em Liberar cartas não fazia nada. Agora o pedido\nsegue, e com outro lote na tela ela avisa que nada foi liberado.\n\nCaça s14-2.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "4009f2f",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/4009f2ffabf19f5bb513f669ed817228e6a6e5a2",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:20:12.000Z",
+      "author": "Maj Diniz",
+      "message": "Quem perdeu o perfil sai da equipe do lote, e a tela diz quem\n\nA limpeza só rodava na linha de carta. Nas outras, a pessoa habilitada que perdeu\no perfil ia na equipe sem aparecer na tabela, e o servidor recusava a prévia sem\nhaver onde a desmarcar.\n\nCaça s14-1.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "158e662",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/158e662fe37a9f26e23fd5e50076caaef115a5d7",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:20:10.000Z",
+      "author": "Maj Diniz",
+      "message": "O pacote alterado pergunta antes de se perder, e a lista segue o filtro escolhido\n\nO editor de pacote é página, e não diálogo: trocar de aba, usar o menu, F5 ou\nCancelar descartava o formulário calado. A lista e o pacote pedido antes, que\nchegavam depois, também não cobrem mais o que está na tela.\n\nCaça s14-7 e s14-8.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "e02c3b9",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/e02c3b9b2effe648badf7f3d2bafba8a79dd71fe",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:20:08.000Z",
+      "author": "Maj Diniz",
+      "message": "Criar atividades não põe Execução na unidade da integração\n\nCriar as atividades do lote, pela rota, pelo CLI ou ao reabrir o assistente,\ndava Execução, Revisão e Correção à unidade que o versionamento abre para\nresolver o conflito. A área do lote inteiro voltava como trabalho novo, e a\npessoa deixava de receber a integração. A criação em lote pula essa unidade, e a\ncriação por unidade escolhida a recusa, como a tela já fazia (caça s02-2).\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "dccd33a",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/dccd33abe89a94dde83b50004d0ac0cacde6e1a9",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:20:08.000Z",
+      "author": "Maj Diniz",
+      "message": "A aba Agora fica com a última leitura pedida\n\nA leitura pedida antes de pausar ou devolver podia chegar depois da nova e\ntrazer de volta a atividade que saiu. O número de vez mora em\nutils/leitura-da-vez.js, para as outras telas que leem por conta própria.\n\nCaça s14-6.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "bfb3796",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/bfb37969f211a915740b00836cbf48efde2a05c0",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:20:07.000Z",
+      "author": "Maj Diniz",
+      "message": "Unir unidades com etapas diferentes é recusado também na rota e no CLI\n\nA unidade que sobra fica com as etapas da primeira. A revisão ou a correção por\nfazer que só a segunda tinha sumia com resposta de sucesso. A tela já recusava,\ne a conferência agora está em mergeUnidadeTrabalho, que serve às três portas\n(caça s02-6 e s17-6).\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "a33cc73",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/a33cc7303d80ff0414e6f86b86d2dcc6b0221a5e",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
+    },
+    {
+      "repo": "1cgeo/controle_acervo",
+      "date": "2026-12-30T12:20:05.000Z",
+      "author": "Maj Diniz",
+      "message": "Unir unidades derruba a completude da execução que a união reabre\n\nUnir uma unidade pronta com a vizinha que nem começou devolve a execução a Não\niniciada. O retrato de qualidade só caía quando a pronta era a segunda da\nlista: com ela em primeiro, a MI continuava atestada com a área por fazer, e a\ntela só aceita essa ordem. Agora a finalizada da unidade que sobra também entra\nna conta (caça s02-1 e s17-3).\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018J7V3RyoJxH9J8ph6zLcQL",
+      "sha": "0a8ad92",
+      "htmlUrl": "https://github.com/1cgeo/sap3/commit/0a8ad9218f6f298f9a42e8e60ed5a4d9416227a7",
+      "repoUrl": "https://github.com/1cgeo/controle_acervo"
     },
     {
       "repo": "1cgeo/ebgeo_web",
